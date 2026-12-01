@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-01",
+  "dateLabel": "Tuesday, December 1, 2026",
+  "generatedAt": "2026-12-01T11:01:33.861Z",
+  "articles": [
+    {
+      "category": "HEART HEALTH",
+      "topic": "genetic heart disease risk coronary arteries",
+      "headline": "Your Genes Predict Heart Disease Risk. Scientists Just Mapped How.",
+      "body": "Researchers at Washington University mapped how inherited genetic variants actually affect your coronary arteries at the cellular level. The study, published in Nature, identified over 350 genetic changes linked to heart disease risk. What's striking: much of this inherited risk works through noncoding DNA regions that control genes in arterial smooth muscle cells. The findings suggest therapies beyond cholesterol drugs might prevent disease if targeted at the right genetic pathways. This isn't about whether you're doomed—it's about understanding the specific mechanical levers genetics pulls.",
+      "takeaway": "Your heart health trajectory may diverge from others decades early. Knowing your genetic risk means doctors can personalize prevention strategies before symptoms emerge.",
+      "source": "Nature, Washington University School of Medicine",
+      "sourceUrl": "https://source.washu.edu/2026/11/genetic-study-of-heart-disease-reveals-new-routes-to-therapies/",
+      "pexelsQuery": "heart anatomy blood vessel artery medical illustration",
+      "photo": {
+        "url": "https://images.pexels.com/photos/9228393/pexels-photo-9228393.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/9228393/pexels-photo-9228393.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "DS stories",
+        "photographerUrl": "https://www.pexels.com/@ds-stories",
+        "photoPageUrl": "https://www.pexels.com/photo/photograph-of-a-lit-red-heart-candle-9228393/",
+        "avgColor": "#EEC9AF"
+      }
+    },
+    {
+      "category": "HORMONES",
+      "topic": "menopause hormone therapy guidelines 2026",
+      "headline": "New Medical Guidelines Flip the Script on Hormone Therapy",
+      "body": "In October 2026, the American College of Obstetricians and Gynecologists released its most comprehensive menopause guidance in a decade. The shift is dramatic: hormone therapy is now first-line treatment for hot flashes, night sweats, and sleep disruption—not a last resort. Modern evidence shows contemporary HRT doesn't increase heart disease risk in women under 60 or within 10 years of menopause, contrary to decades-old fears. The guidelines emphasize individualized decision-making rather than rigid rules, letting women and doctors weigh benefits and risks together based on actual age and health history. The change reflects how medical science updates when old conclusions don't hold up.",
+      "takeaway": "If menopause symptoms are disrupting your sleep and performance, talk to your doctor about hormone therapy. The safety profile is better than you've likely heard.",
+      "source": "American College of Obstetricians and Gynecologists",
+      "sourceUrl": "https://www.wbur.org/hereandnow/2026/11/17/menopause-symptoms-hormones",
+      "pexelsQuery": "woman health menopause wellness confident",
+      "product": {
+        "id": "book-010",
+        "name": "Why We Sleep - Matthew Walker Audiobook",
+        "brand": "Matthew Walker",
+        "asin": "B0752XRB5F",
+        "url": "https://www.amazon.com/dp/B0752XRB5F?tag=chrisolson04-20",
+        "category": "books",
+        "price_range": "$$",
+        "keywords": [
+          "sleep",
+          "book",
+          "audiobook",
+          "health",
+          "brain",
+          "memory",
+          "insomnia",
+          "recovery",
+          "longevity"
+        ],
+        "blurb": "Read this and you will never deprioritize sleep again."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/9064740/pexels-photo-9064740.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/9064740/pexels-photo-9064740.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "RDNE Stock project",
+        "photographerUrl": "https://www.pexels.com/@rdne",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-of-woman-smiling-and-holding-a-glass-of-water-9064740/",
+        "avgColor": "#7A8780"
+      }
+    },
+    {
+      "category": "GENETICS",
+      "topic": "biological aging markers telomere epigenetic DNA",
+      "headline": "Your Aging Speed Isn't Written in Stone. It's Readable.",
+      "body": "New research from December 2026 shows biological aging markers—telomere length, epigenetic age, and mitochondrial DNA—work together to predict cognitive decline and Alzheimer's risk years before symptoms. The study examined 640 adults aged 75 and older using whole-genome sequencing. The important finding: these markers aren't isolated indicators of aging but interconnected components that reveal real-time aging trajectories. Mitochondrial DNA appears to function as a compensatory response to other aging signals, suggesting your body adapts dynamically. Understanding these markers provides earlier warning than traditional memory testing alone.",
+      "takeaway": "Blood biomarkers can reveal your aging trajectory and cognitive risk decades early. This opens the door to preventive interventions timed before damage accelerates.",
+      "source": "Neurology: Genetics, NIH",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811424/",
+      "pexelsQuery": "DNA laboratory scientist blood test genetics",
+      "photo": {
+        "url": "https://images.pexels.com/photos/8442533/pexels-photo-8442533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8442533/pexels-photo-8442533.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Pavel Danilyuk",
+        "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-in-white-protective-suit-using-computer-8442533/",
+        "avgColor": "#A4AEB0"
+      }
+    },
+    {
+      "category": "BRAIN HEALTH",
+      "topic": "brain patterns predict Alzheimer's disease early",
+      "headline": "Hidden Brain Patterns Signal Alzheimer's Years Before Memory Fails",
+      "body": "Stanford researchers discovered that subtle patterns of brain activity can reveal Alzheimer's risk years before memory problems develop. The study examined older adults aged 75 and over using brain imaging to look at communication patterns between brain regions. They found striking connections between certain brain activity signatures and future cognitive health that standard memory tests miss. The patterns suggest opportunities for intervention—cognitive training or magnetic brain stimulation—before cognitive decline takes hold. The research is early, but it shows brain imaging may become a valuable tool for predicting who will develop cognitive problems.",
+      "takeaway": "If you have brain imaging done, hidden activity patterns might reveal cognitive risk years early. This could change when preventive interventions begin.",
+      "source": "Science Advances, Stanford Medicine",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261112230444.htm",
+      "pexelsQuery": "brain scan MRI neural patterns thinking",
+      "photo": {
+        "url": "https://images.pexels.com/photos/10827984/pexels-photo-10827984.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/10827984/pexels-photo-10827984.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Merlin Lightpainting",
+        "photographerUrl": "https://www.pexels.com/@merlin",
+        "photoPageUrl": "https://www.pexels.com/photo/neon-abstract-wallpaper-10827984/",
+        "avgColor": "#0F3073"
+      }
+    }
+  ],
+  "quote": {
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "context": "Co-founder of Apple; emphasizes finding purpose and passion as the foundation for peak performance and longevity."
+  },
+  "workout": {
+    "id": "f449c89b-0431-408d-b2e5-781a6f1fa096",
+    "todayType": "RUN",
+    "type": "RUN",
+    "sport": "run",
+    "workoutType": "easy",
+    "title": "Conversational 20-Minute Continuous: The First Milestone",
+    "difficulty": "Beginner",
+    "duration": "30 min",
+    "equipment": [],
+    "trainingZone": "z2",
+    "tags": [
+      "beginner_friendly",
+      "cardio",
+      "no_equipment",
+      "outdoor",
+      "under_30_min"
+    ],
+    "tip": "Aim to maintain a cadence of 160–170 steps per minute throughout. If you need to slow down to stay conversational, that's perfect—slowing pace is not failure, it's execution.",
+    "warmup": "3 min easy walk, 10 leg swings each leg, 10 arm circles each direction, 5 bodyweight lunges each side",
+    "exercises": [
+      {
+        "name": "Continuous Easy Run",
+        "sets": "1",
+        "reps": "20 minutes",
+        "notes": "Run at a pace where you can speak in short sentences without gasping. Focus on relaxed shoulders, steady breathing (in for 2–3 steps, out for 2–3), and forward gaze. If fatigue sets in, slow down—there is no finish line to race. This is endurance building, not speed work."
+      },
+      {
+        "name": "Walk-Down Transition",
+        "sets": "1",
+        "reps": "5 min easy walk",
+        "notes": "Gradually lower intensity, let heart rate recover, celebrate this milestone."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "2 min quad stretch each leg, 2 min hamstring fold, 1 min each calf stretch, 1 min child's pose breathing",
+    "description": "Your breakthrough session: 20 unbroken minutes at easy conversational pace, marking the shift from run-walk to continuous aerobic running. This foundational milestone builds fat-loss momentum and 5K base fitness while reinforcing relaxed, sustainable effort. No intervals, no pressure—just steady, rhythmic movement."
+  },
+  "meal": {
+    "id": "e0e13450-d980-4510-823a-d46b38e4eaa4",
+    "title": "Cod & Potato Hash with Dill",
+    "description": "A hearty, carb-driven dinner that combines lean white fish with starchy potatoes for sustained energy storage before endurance events. The quick-digesting carbs refill glycogen while omega-3s support recovery.",
+    "meal_type": "dinner",
+    "macro_profile": "high_carb",
+    "difficulty": "easy",
+    "cuisine": "american",
+    "calories": 422,
+    "protein_g": 32,
+    "carbs_g": 41,
+    "fat_g": 15,
+    "fiber_g": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "ingredients": [
+      "150g cod fillet",
+      "200g diced potatoes",
+      "1 cup diced bell peppers",
+      "1 tbsp olive oil",
+      "1 tsp fresh dill",
+      "½ tsp salt",
+      "Lemon juice",
+      "Black pepper"
+    ],
+    "instructions": "1. Heat olive oil in a large skillet over medium-high heat.\n2. Add diced potatoes and cook for 8–10 minutes until starting to soften and brown.\n3. Add bell peppers and cook for 3 more minutes.\n4. Push vegetables to the side and add cod fillet; cook for 6–8 minutes until opaque.\n5. Break cod into chunks, mix with vegetables, and season with salt, pepper, dill, and lemon juice.\n6. Serve hot.",
+    "tip": "Prep the potatoes and peppers the night before and store in the fridge. This meal is glycogen-loading friendly—perfect the night before a long training run or race.",
+    "goal_affinity": [
+      "endurance",
+      "recovery"
+    ],
+    "image_url": ""
+  }
+}
