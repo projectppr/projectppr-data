@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-04",
+  "dateLabel": "Friday, December 4, 2026",
+  "generatedAt": "2026-12-04T11:01:38.837Z",
+  "articles": [
+    {
+      "category": "BRAIN HEALTH",
+      "topic": "20-minute workout boosts memory circuits",
+      "headline": "One Quick Workout Changes How Your Brain Remembers",
+      "body": "Here's something that'll make your lunch-break gym session feel even more worth it: a single 20-minute workout can immediately fire up the brain networks tied to memory and learning. Researchers at the University of Iowa directly recorded brain activity and found that exercise triggers more ripples—high-frequency electrical bursts originating in the hippocampus that then spread to regions responsible for learning and recall. This is the first time scientists have shown this happening in humans. The takeaway? You don't need a marathon session. Even brief exercise appears to put your brain into a state where it's primed to absorb and retain information.",
+      "takeaway": "Hit 20 minutes of moderate exercise before studying or tackling cognitively demanding work to give your brain an immediate memory edge.",
+      "source": "University of Iowa research published in Brain Communications, December 3, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+      "pexelsQuery": "person cycling stationary bike gym",
+      "product": {
+        "id": "watch-001",
+        "name": "Garmin Forerunner 255",
+        "brand": "Garmin",
+        "asin": "B09WTYT878",
+        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
+        "category": "wearables",
+        "price_range": "$$$",
+        "keywords": [
+          "triathlon",
+          "running",
+          "cycling",
+          "swimming",
+          "gps",
+          "watch",
+          "heart rate",
+          "training load",
+          "garmin"
+        ],
+        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4162580/pexels-photo-4162580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4162580/pexels-photo-4162580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ivan S",
+        "photographerUrl": "https://www.pexels.com/@ivan-s",
+        "photoPageUrl": "https://www.pexels.com/photo/man-on-an-exercise-bike-at-the-gym-4162580/",
+        "avgColor": "#36352F"
+      }
+    },
+    {
+      "category": "SUPPLEMENTS",
+      "topic": "Vitamin D levels linked to better sleep",
+      "headline": "Your Sleep Is Missing Vitamin D",
+      "body": "If you're one of the millions waking up tired, low vitamin D might be the culprit nobody's checking. A study of 460 adults found that people with the highest vitamin D levels slept nearly 20 minutes longer each night and had shorter periods of wakefulness. Those with vitamin D deficiency consistently got less sleep. The relationship is particularly important for older adults, who often have both low vitamin D and poor sleep. Researchers examined blood samples and sleep recordings over time, suggesting that vitamin D plays a measurable role in sleep quality as we age. The good news: it's testable and fixable.",
+      "takeaway": "Get your vitamin D levels checked. If you're deficient, supplementing could add meaningful sleep time—especially important as you get older.",
+      "source": "Journal of Gerontology: Medical Sciences, December 2, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+      "pexelsQuery": "vitamin D supplement bottle sunlight window",
+      "product": {
+        "id": "sup-003",
+        "name": "Thorne Vitamin D3/K2",
+        "brand": "Thorne",
+        "asin": "B0797N3F9T",
+        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "vitamin d",
+          "bone health",
+          "immune system",
+          "supplement",
+          "deficiency",
+          "longevity",
+          "sun",
+          "endurance"
+        ],
+        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/3850722/pexels-photo-3850722.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3850722/pexels-photo-3850722.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "ready made",
+        "photographerUrl": "https://www.pexels.com/@readymade",
+        "photoPageUrl": "https://www.pexels.com/photo/medicines-on-the-table-3850722/",
+        "avgColor": "#8A8574"
+      }
+    },
+    {
+      "category": "SLEEP",
+      "topic": "Pink noise amplifies brain's nighttime cleaning",
+      "headline": "Sounds During Sleep Could Guard Your Brain",
+      "body": "Your brain is literally taking out the trash while you sleep, and MIT researchers just found a way to turbocharge that process. Scientists discovered that carefully timed bursts of gentle pink noise during sleep can amplify the brain's natural cleaning waves—those flows of cerebrospinal fluid that flush out waste buildup. This matters because waste accumulation in the brain is linked to cognitive decline and diseases like Alzheimer's. The technique is non-invasive and worked in research settings, suggesting future potential for protecting brain health. For busy parents and professionals, this is hopeful: better sleep hygiene through sound might be a practical tool for long-term brain protection.",
+      "takeaway": "Create a consistent sleep environment with soft background noise. Quality sleep isn't a luxury—it's your brain's nightly maintenance cycle.",
+      "source": "MIT Neuroscience Lab research, November 15, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261115085533.htm",
+      "pexelsQuery": "person sleeping peacefully dark bedroom",
+      "product": {
+        "id": "slp-001",
+        "name": "LectroFan White Noise Machine",
+        "brand": "LectroFan",
+        "asin": "B00E6D6LQY",
+        "url": "https://www.amazon.com/dp/B00E6D6LQY?tag=chrisolson04-20",
+        "category": "sleep",
+        "price_range": "$",
+        "keywords": [
+          "sleep",
+          "white noise",
+          "sound machine",
+          "insomnia",
+          "sleep quality",
+          "recovery",
+          "deep sleep"
+        ],
+        "blurb": "Blocks ambient noise so your sleep is actually restorative."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/8591494/pexels-photo-8591494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8591494/pexels-photo-8591494.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "cottonbro studio",
+        "photographerUrl": "https://www.pexels.com/@cottonbro",
+        "photoPageUrl": "https://www.pexels.com/photo/high-angle-shot-of-a-woman-lying-on-bed-8591494/",
+        "avgColor": "#41270E"
+      }
+    },
+    {
+      "category": "STRESS",
+      "topic": "Mindfulness interventions reduce daily stress significantly",
+      "headline": "Mindfulness Actually Works. Here's the Science.",
+      "body": "Stress is the new normal for most adults, but a 2026 systematic review of 17 randomized trials involving 1,641 people offers real evidence that mindfulness-based interventions work. Participants who engaged in mindfulness practices reported significantly lower perceived stress compared to control groups. The research, published in npj Mental Health Research, confirms what many already suspected: intentional mind-training changes how you experience pressure. The sweet part? You don't need hours of meditation. Brief practices—even just minutes daily—show measurable impact on stress perception and nervous system response.",
+      "takeaway": "Start with 3-5 minutes of daily mindfulness or breathing practice. It's one of the few stress tools with solid clinical backing.",
+      "source": "npj Mental Health Research systematic review, February 2026, confirmed December 4, 2026",
+      "sourceUrl": "https://www.cambridgenetwork.co.uk/news/new-2026-research-can-mindfulness-help-us-manage-everyday-stress",
+      "pexelsQuery": "person meditating peaceful calm sitting",
+      "product": {
+        "id": "book-005",
+        "name": "How Bad Do You Want It - Matt Fitzgerald Audiobook",
+        "brand": "Matt Fitzgerald",
+        "asin": "B01B6KWGFE",
+        "url": "https://www.amazon.com/dp/B01B6KWGFE?tag=chrisolson04-20",
+        "category": "books",
+        "price_range": "$$",
+        "keywords": [
+          "mental toughness",
+          "endurance",
+          "running",
+          "triathlon",
+          "mindset",
+          "book",
+          "audiobook",
+          "performance"
+        ],
+        "blurb": "The psychology of champions. Why mental fitness is the real limiter."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/14252501/pexels-photo-14252501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/14252501/pexels-photo-14252501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Hatice Baran",
+        "photographerUrl": "https://www.pexels.com/@hatice-baran-153179658",
+        "photoPageUrl": "https://www.pexels.com/photo/a-back-view-of-a-woman-meditating-at-the-park-14252501/",
+        "avgColor": "#B0B4A5"
+      }
+    }
+  ],
+  "quote": {
+    "text": "Sleep is the foundation of mental health, physical health, and performance.",
+    "author": "Andrew Huberman",
+    "context": "Neuroscientist and Stanford associate professor, host of Huberman Lab podcast"
+  },
+  "workout": {
+    "id": "72d14c44-56b9-4b10-97c9-c1eaada80b30",
+    "todayType": "RUN",
+    "type": "RUN",
+    "sport": "run",
+    "workoutType": "easy",
+    "title": "Steady State Foundation: 40-Minute Conversational Base Run",
+    "difficulty": "Intermediate",
+    "duration": "40 min",
+    "equipment": [],
+    "trainingZone": "z2",
+    "tags": [
+      "cardio",
+      "low_impact",
+      "no_equipment",
+      "outdoor"
+    ],
+    "tip": "If you can't say a full sentence, you're too fast. Zone 2 feels *easy*—embrace the lack of urgency. This builds the aerobic engine that makes race paces feel sustainable.",
+    "warmup": "5 min easy jog + 3 × 20 sec dynamic leg swings (forward/back, side-to-side), 10 walking lunges",
+    "exercises": [
+      {
+        "name": "Continuous Zone 2 Run",
+        "sets": "1",
+        "reps": "40 min",
+        "notes": "Maintain conversational pace (120–140 bpm estimated). Focus on nasal breathing when possible; if mouth breathing becomes necessary, you're above Z2. Cadence should feel relaxed, around 170–180 steps per minute. This is aerobic base work—no speed goals, only consistency."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "3 min easy walking + standing quad stretch 30 sec each leg, forward fold 45 sec, calf stretch 30 sec each leg",
+    "description": "A pure Zone 2 aerobic run at conversational pace—the cornerstone of endurance fitness for 5K, 10K, half-marathon, and marathon athletes. This \"boring\" work builds aerobic capacity, improves fat oxidation, and accelerates recovery between harder sessions. Intermediate runners will target 120–140 bpm (or a pace where you can speak in full sentences) for the entire 40 minutes."
+  },
+  "meal": {
+    "id": "fc0be9e0-ea5b-4722-9d81-198f551a0d4a",
+    "title": "Beef Jerky & Sharp Cheddar Snack Pack",
+    "description": "Portable, shelf-stable protein and fat combo designed to fuel strength athletes between workouts or as a quick desk snack. The combination of beef jerky's concentrated protein and aged cheddar's calcium supports muscle maintenance and bone density.",
+    "meal_type": "snack",
+    "macro_profile": "high_protein",
+    "difficulty": "easy",
+    "cuisine": "american",
+    "calories": 180,
+    "protein_g": 22,
+    "carbs_g": 2,
+    "fat_g": 9,
+    "fiber_g": 0,
+    "prep_minutes": 0,
+    "cook_minutes": 0,
+    "ingredients": [
+      "50g beef jerky (3-4 strips)",
+      "30g sharp aged cheddar (1 oz)"
+    ],
+    "instructions": "1. Open jerky package.\n2. Portion cheddar into a small container or wrap in parchment.\n3. Pack together for a grab-and-go snack.",
+    "tip": "Buy jerky in bulk from Costco or online to cut costs. Choose low-sugar varieties (under 4g per serving) to avoid unnecessary carbs between meals.",
+    "goal_affinity": [
+      "strength",
+      "general_fitness"
+    ],
+    "image_url": ""
+  }
+}
