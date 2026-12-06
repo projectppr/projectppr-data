@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-06",
+  "dateLabel": "Sunday, December 6, 2026",
+  "generatedAt": "2026-12-06T11:01:42.486Z",
+  "articles": [
+    {
+      "category": "RECOVERY",
+      "topic": "Light therapy cuts muscle soreness faster",
+      "headline": "Photobiomodulation Works Best for DOMS, Study Finds",
+      "body": "New research comparing recovery methods for delayed-onset muscle soreness found that photobiomodulation and whole-body cryotherapy delivered the largest reductions in soreness at both 24 and 48 hours post-exercise. The study analyzed 11 different recovery strategies across multiple trials, using network meta-analysis to rank their effectiveness. Active recovery worked well for endurance athletes, while compression and light therapy proved most effective following resistance training. The takeaway: your recovery tool matters less than matching it to your workout type.",
+      "takeaway": "Light therapy and cold plunges both cut soreness effectively, but pick based on your training style—light for lifting, active recovery for endurance.",
+      "source": "Frontiers in Bioengineering and Biotechnology",
+      "sourceUrl": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1956053/full",
+      "pexelsQuery": "light therapy phototherapy muscle recovery",
+      "product": {
+        "id": "rec-001",
+        "name": "TriggerPoint GRID Foam Roller",
+        "brand": "TriggerPoint",
+        "asin": "B0040EGNIU",
+        "url": "https://www.amazon.com/dp/B0040EGNIU?tag=chrisolson04-20",
+        "category": "recovery",
+        "price_range": "$",
+        "keywords": [
+          "foam roller",
+          "recovery",
+          "muscle soreness",
+          "flexibility",
+          "mobility",
+          "IT band",
+          "running",
+          "triathlon"
+        ],
+        "blurb": "Five minutes of rolling saves hours of stiffness. Non-negotiable on hard training days."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/5327481/pexels-photo-5327481.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/5327481/pexels-photo-5327481.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Tima Miroshnichenko",
+        "photographerUrl": "https://www.pexels.com/@tima-miroshnichenko",
+        "photoPageUrl": "https://www.pexels.com/photo/a-man-using-a-massager-at-the-gym-5327481/",
+        "avgColor": "#353435"
+      }
+    },
+    {
+      "category": "HYDRATION",
+      "topic": "Sodium management wins triathlon races",
+      "headline": "Electrolytes Beat Water. Race Data Proves It.",
+      "body": "A systematic review of IRONMAN 70.3 performance identified hydration and sodium management as the most consistent physiological factors determining finishing time across all experience levels. Research on football players under hot conditions showed fluid plus electrolyte replacement was significantly more effective than water alone at maintaining sprint capacity and decision-making in the second half. Real-time wearable sweat sensors now predict fatigue more accurately than hydration status alone. The lesson: athletes who start races euhydrated with normal sodium consistently outperform those starting even modestly dehydrated, regardless of mid-race fueling.",
+      "takeaway": "Start your race with normal sodium levels and fluid balance. Combined electrolyte-fluid replacement works better than water alone.",
+      "source": "PLOS ONE / Nutrients",
+      "sourceUrl": "https://truehealthcarehub.com/post/how-electrolytes-fuel-athletic-performance",
+      "pexelsQuery": "electrolyte drink sports hydration athlete",
+      "product": {
+        "id": "nut-001",
+        "name": "Skratch Labs Hydration Mix",
+        "brand": "Skratch Labs",
+        "asin": "B075NDRY1C",
+        "url": "https://www.amazon.com/dp/B075NDRY1C?tag=chrisolson04-20",
+        "category": "nutrition",
+        "price_range": "$$",
+        "keywords": [
+          "hydration",
+          "electrolytes",
+          "running",
+          "cycling",
+          "triathlon",
+          "endurance",
+          "sports drink",
+          "fueling"
+        ],
+        "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4720497/pexels-photo-4720497.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4720497/pexels-photo-4720497.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ketut Subiyanto",
+        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
+        "photoPageUrl": "https://www.pexels.com/photo/man-in-black-tank-top-and-blue-shorts-sitting-on-wooden-block-holding-a-cold-drink-4720497/",
+        "avgColor": "#5B5343"
+      }
+    },
+    {
+      "category": "WEARABLES & TECH",
+      "topic": "FDA-cleared smartwatches detect cardiac health",
+      "headline": "Your Smartwatch Just Got Clinical Powers",
+      "body": "In 2026, leading smartwatches now offer FDA-cleared capabilities for detecting atrial fibrillation, tracking blood pressure continuously, and recording ECGs. Smart rings like Oura Gen 4 bring FDA-cleared sleep apnea detection into a wearable you'll actually wear 24/7. Continuous glucose monitors like Dexcom G7 and new minimally invasive options like Biolinq Shine are redefining metabolic tracking beyond diabetes management. These advances shift wearables from fitness gadgets to legitimate clinical monitoring tools. WHOOP 5.0 provides continuous cardiac strain monitoring, while devices like Apple Watch Series 11 deliver comprehensive health tracking in everyday formats.",
+      "takeaway": "Smartwatches and rings now detect serious conditions like AFib and sleep apnea—not just count steps. They're becoming actual medical devices.",
+      "source": "mindbowser.com / techacb.com",
+      "sourceUrl": "https://www.mindbowser.com/future-wearable-tech-healthcare/",
+      "pexelsQuery": "smartwatch wearable heart rate monitoring",
+      "product": {
+        "id": "watch-001",
+        "name": "Garmin Forerunner 255",
+        "brand": "Garmin",
+        "asin": "B09WTYT878",
+        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
+        "category": "wearables",
+        "price_range": "$$$",
+        "keywords": [
+          "triathlon",
+          "running",
+          "cycling",
+          "swimming",
+          "gps",
+          "watch",
+          "heart rate",
+          "training load",
+          "garmin"
+        ],
+        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4498483/pexels-photo-4498483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4498483/pexels-photo-4498483.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "kaboompics",
+        "photographerUrl": "https://www.pexels.com/@karola-g",
+        "photoPageUrl": "https://www.pexels.com/photo/anonymous-sportswoman-checking-smart-watch-and-sitting-on-mat-4498483/",
+        "avgColor": "#959BA1"
+      }
+    },
+    {
+      "category": "TRAINING",
+      "topic": "Core strength boosts speed and jumping",
+      "headline": "Core Work Actually Makes You Faster",
+      "body": "A meta-analysis of 25 studies examining core training across different sports found that core stabilization work produces meaningful improvements in both speed and jumping performance. Researchers tested athletes in various disciplines and found consistent benefits when core training was implemented properly. The effect was strongest in sports requiring explosive movement and change of direction. Core strength forms the foundation for every power movement your body makes—it's not just about looking good. Studies show trained cores improve athletic performance, balance, and reduce injury risk. Training your core alongside sport-specific work amplifies everything else you're doing in the gym.",
+      "takeaway": "Core training significantly improves speed and jumping performance across sports. Build it alongside your main training, not instead of it.",
+      "source": "Frontiers in Physiology",
+      "sourceUrl": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1946447/full",
+      "pexelsQuery": "core training abdominal strength exercise",
+      "product": {
+        "id": "str-001",
+        "name": "Gymnastic Rings - Double Circle Wood",
+        "brand": "Double Circle",
+        "asin": "B076X32LFY",
+        "url": "https://www.amazon.com/dp/B076X32LFY?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$",
+        "keywords": [
+          "gymnastics",
+          "rings",
+          "strength",
+          "bodyweight",
+          "upper body",
+          "pull-ups",
+          "dips",
+          "core",
+          "home gym"
+        ],
+        "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/8033079/pexels-photo-8033079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8033079/pexels-photo-8033079.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "MART  PRODUCTION",
+        "photographerUrl": "https://www.pexels.com/@mart-production",
+        "photoPageUrl": "https://www.pexels.com/photo/a-man-doing-an-ab-workout-8033079/",
+        "avgColor": "#A49D95"
+      }
+    }
+  ],
+  "quote": {
+    "text": "I really think a champion is defined not by their wins but by how they can recover when they fall.",
+    "author": "Serena Williams",
+    "context": "Tennis legend and 23-time Grand Slam champion on what separates elite performers from everyone else."
+  },
+  "workout": {
+    "id": "0ce0d4ad-7dc1-4d0b-b0df-4489192f152a",
+    "todayType": "RECOVERY",
+    "type": "RECOVERY",
+    "sport": "recovery",
+    "workoutType": "active_recovery",
+    "title": "Gentle Flow Walk & Breathwork Recovery",
+    "difficulty": "Beginner",
+    "duration": "20 min",
+    "equipment": [],
+    "trainingZone": "z1",
+    "tags": [
+      "beginner_friendly",
+      "joint_friendly",
+      "low_impact",
+      "mobility_focused",
+      "no_equipment",
+      "outdoor",
+      "senior_friendly",
+      "under_30_min"
+    ],
+    "tip": "Match your breath to your steps: inhale for 4 steps, exhale for 4 steps. This pacing naturally slows your cadence and keeps intensity conversational — you should be able to speak full sentences without breathing hard.",
+    "warmup": "2 min: gentle arm circles (10 each direction), ankle circles (10 each direction), 5 bodyweight squats, 5 inchworms",
+    "exercises": [
+      {
+        "name": "Continuous Easy Walk",
+        "sets": "1",
+        "reps": "18 minutes",
+        "notes": "Walk at a comfortable pace (2.5–3.5 mph equivalent). Maintain upright posture, relax shoulders, and keep gaze forward. Aim for a conversational pace where you could chat with a friend without gasping."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "Standing quad stretch 30 sec each leg, standing hamstring fold 45 sec, standing hip circles 10 each direction, deep breathing 5 breaths in place",
+    "description": "A 20-minute easy walking session paired with structured breathing to activate the parasympathetic nervous system and promote active recovery. Perfect for the day after hard strength or interval training, this low-impact movement maintains blood flow without metabolic stress and resets heart rate variability."
+  },
+  "meal": {
+    "id": "e99d6915-c746-4147-bf5a-577f94f318c6",
+    "title": "Cottage Cheese, Pineapple & Toast",
+    "description": "Cottage cheese with juicy pineapple and honey-drizzled toast. High protein, no cooking.",
+    "meal_type": "breakfast",
+    "macro_profile": "high_carb",
+    "difficulty": "easy",
+    "cuisine": "",
+    "calories": 354,
+    "protein_g": 30,
+    "carbs_g": 45,
+    "fat_g": 6,
+    "fiber_g": 0,
+    "prep_minutes": 3,
+    "cook_minutes": 0,
+    "ingredients": [
+      "1 cup 2% cottage cheese",
+      "¾ cup pineapple chunks",
+      "1 slice whole-wheat toast",
+      "1 tsp honey"
+    ],
+    "instructions": "1. Spoon the cottage cheese into a bowl and top with pineapple. 2. Toast the bread and drizzle with honey.",
+    "tip": "",
+    "goal_affinity": [
+      "general_fitness",
+      "endurance"
+    ],
+    "image_url": ""
+  }
+}
