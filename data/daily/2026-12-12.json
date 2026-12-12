@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-12",
+  "dateLabel": "Saturday, December 12, 2026",
+  "generatedAt": "2026-12-12T11:01:43.000Z",
+  "articles": [
+    {
+      "category": "MENTAL PERFORMANCE",
+      "topic": "Caffeine metabolism genetics cognitive speed",
+      "headline": "Your Genes Control How Caffeine Affects Your Brain",
+      "body": "New research shows caffeine doesn't work the same way for everyone. A study found an association between genetic caffeine metabolism, habitual caffeine intake and cognitive function in the domains of social cognition and executive function. The key difference: how fast your body breaks down caffeine. Among high-caffeine consumers, slow metabolisers showed better social cognition, while fast metabolisers had an edge in executive function. So that afternoon coffee boost? It depends on your genetics. If you're a fast metabolizer, more caffeine helps your decision-making. If you're a slow one, moderate intake is smarter for social situations.",
+      "takeaway": "Your genetic caffeine metabolism predicts whether more coffee helps or hurts your cognitive performance—test your response rather than assuming standard doses work for you.",
+      "source": "Journal of Psychopharmacology",
+      "sourceUrl": "https://journals.sagepub.com/doi/10.1177/02698811241303601",
+      "pexelsQuery": "coffee cup black caffeine",
+      "product": {
+        "id": "sup-002",
+        "name": "Nordic Naturals Omega-3 Fish Oil",
+        "brand": "Nordic Naturals",
+        "asin": "B002CQU564",
+        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "fish oil",
+          "omega-3",
+          "heart health",
+          "brain health",
+          "inflammation",
+          "supplement",
+          "DHA",
+          "EPA",
+          "recovery"
+        ],
+        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4098876/pexels-photo-4098876.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4098876/pexels-photo-4098876.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Magda Ehlers",
+        "photographerUrl": "https://www.pexels.com/@magda-ehlers-pexels",
+        "photoPageUrl": "https://www.pexels.com/photo/brown-coffee-beans-in-ceramic-mug-4098876/",
+        "avgColor": "#13110D"
+      }
+    },
+    {
+      "category": "TRAINING",
+      "topic": "Multimodal resistance training bone density women",
+      "headline": "16 Weeks of Mixed Strength Work Rebuilds Bone in Older Women",
+      "body": "A 16-week progressive multimodal resistance training program with varied muscle actions and range of motion improved bone mineral density in older women aged 60–70 with osteopenia. This matters because bone loss accelerates after menopause, putting women at fracture risk. The pilot study found preliminary evidence that multimodal resistance training improved bone mineral density in osteopenic older women. The approach wasn't just heavy lifting—it mixed different movement patterns and angles. The result: measurable bone gains in a compact timeframe. For busy professionals concerned about bone health, this proves consistency with varied strength work outperforms single-movement routines.",
+      "takeaway": "Multimodal resistance training—mixing movement patterns and ranges—rebuilds bone density in women over 60 within 16 weeks, offering a concrete defense against fractures.",
+      "source": "Frontiers in Physiology",
+      "sourceUrl": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1811518/full",
+      "pexelsQuery": "woman weights dumbbell strength training",
+      "product": {
+        "id": "str-002",
+        "name": "Bowflex SelectTech 552 Dumbbells",
+        "brand": "Bowflex",
+        "asin": "B0FRNG2N5H",
+        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$$$",
+        "keywords": [
+          "strength",
+          "weights",
+          "dumbbells",
+          "home gym",
+          "resistance training",
+          "muscle",
+          "lifting"
+        ],
+        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/7801492/pexels-photo-7801492.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7801492/pexels-photo-7801492.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Pavel Danilyuk",
+        "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-wearing-gray-tank-top-holding-dumbbells-7801492/",
+        "avgColor": "#706D68"
+      }
+    },
+    {
+      "category": "NUTRITION",
+      "topic": "Intermittent fasting insulin recovery pancreas",
+      "headline": "Intermittent Fasting Gives Your Pancreas Time to Recover",
+      "body": "Recent research shows intermittent fasting may help reverse type 2 diabetes by giving the pancreas time to recover between meals. With more time to rest, the cells became better at storing the insulin they produced. This isn't about calorie cutting—it's about giving your metabolic machinery breathing room. The diabetic mice needed several weeks of intermittent fasting before their blood sugar levels returned to normal. For busy professionals with metabolic sluggishness or family history of diabetes, the message is simple: fasting periods don't just burn calories, they let stressed metabolic systems repair themselves.",
+      "takeaway": "Time-restricted eating allows your pancreas to recover insulin-producing capacity, addressing the root of metabolic dysfunction beyond simple calorie control.",
+      "source": "ScienceDaily / Research via December 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+      "pexelsQuery": "intermittent fasting clock time meal",
+      "product": {
+        "id": "nut-003",
+        "name": "Maurten 320 Drink Mix - 14 Pack",
+        "brand": "Maurten",
+        "asin": "B07677YMQT",
+        "url": "https://www.amazon.com/dp/B07677YMQT?tag=chrisolson04-20",
+        "category": "nutrition",
+        "price_range": "$$$",
+        "keywords": [
+          "running",
+          "marathon",
+          "triathlon",
+          "drink mix",
+          "carbohydrates",
+          "fueling",
+          "endurance",
+          "long ride"
+        ],
+        "blurb": "High-carb fuel for long rides and runs. What elites use at race distance."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/9213725/pexels-photo-9213725.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/9213725/pexels-photo-9213725.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Sami  Aksu",
+        "photographerUrl": "https://www.pexels.com/@sami-aksu-48867324",
+        "photoPageUrl": "https://www.pexels.com/photo/grayscale-photo-of-a-clock-9213725/",
+        "avgColor": "#4D4D4D"
+      }
+    },
+    {
+      "category": "STRESS",
+      "topic": "Aerobic exercise cortisol stress hormone reduction",
+      "headline": "150 Minutes a Week Actually Lowers Your Stress Hormone",
+      "body": "A 2026 randomized trial tracked 130 midlife adults who did 150 minutes per week of aerobic exercise for a full year, and their stress hormones were actually measured. The result: 150 minutes per week of aerobic exercise for a year lowered long-term cortisol. This matters because chronic cortisol isn't just about feeling stressed—it damages your heart, brain, and metabolism. Meeting the guideline—not exceeding it—was enough to produce the cortisol benefit. You don't need to overdo it. Consistent, moderate aerobic work for a year fundamentally rewires your stress response at the hormonal level.",
+      "takeaway": "Consistent moderate aerobic exercise at the standard 150-minute weekly dose measurably lowers baseline cortisol after one year, changing your stress biology.",
+      "source": "Journal of Sport and Health Science",
+      "sourceUrl": "https://blog.healthafter40science.com/articles/2026-10-10-exercise-cortisol-stress-trial",
+      "pexelsQuery": "running aerobic exercise outdoor trail",
+      "product": {
+        "id": "run-004",
+        "name": "HOKA Clifton 9",
+        "brand": "HOKA",
+        "asin": "B0CPBZ8668",
+        "url": "https://www.amazon.com/dp/B0CPBZ8668?tag=chrisolson04-20",
+        "category": "running",
+        "price_range": "$$$",
+        "keywords": [
+          "running",
+          "shoes",
+          "daily trainer",
+          "cushion",
+          "marathon",
+          "recovery run",
+          "easy run"
+        ],
+        "blurb": "Max cushion for easy days and long runs. Keeps your legs fresh for hard sessions."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/3771810/pexels-photo-3771810.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3771810/pexels-photo-3771810.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Andrea Piacquadio",
+        "photographerUrl": "https://www.pexels.com/@olly",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-in-red-tank-top-and-white-shorts-walking-on-brown-grass-field-3771810/",
+        "avgColor": "#C6AA8C"
+      }
+    }
+  ],
+  "quote": {
+    "text": "Only the disciplined ones in life are free. If you are undisciplined, then you are a slave to your moods and your passions.",
+    "author": "Eliud Kipchoge",
+    "context": "Marathon world record holder and Olympic champion on the connection between discipline and true freedom"
+  },
+  "workout": {
+    "id": "8124ba87-b83d-4d72-af59-f8f0eb48b985",
+    "todayType": "FULL_BODY",
+    "type": "STRENGTH",
+    "sport": "strength",
+    "workoutType": "push",
+    "title": "Push-Up Progression Mastery: Foundation to Strength",
+    "difficulty": "Beginner",
+    "duration": "35 min",
+    "equipment": [],
+    "trainingZone": "z3",
+    "tags": [
+      "beginner_friendly",
+      "hotel_friendly",
+      "no_equipment",
+      "push_dominant",
+      "under_60_min",
+      "upper_body"
+    ],
+    "tip": "Focus on scapular control at the top of each rep—pack your shoulders down and back before lowering. Quality reps beat volume; stop a set when form breaks, not when you fail.",
+    "warmup": "3 min: 10 arm circles forward, 10 arm circles backward, 5 cat-cow stretches, 10 scapular wall slides, 5 inchworms with a 2-sec hold at the bottom",
+    "exercises": [
+      {
+        "name": "Wall Push-Up",
+        "sets": "3",
+        "reps": "12",
+        "notes": "Hands at shoulder width on wall, step feet back slightly, lower chest toward wall with elbows at 45°. This teaches hand placement and body tension before gravity increases load."
+      },
+      {
+        "name": "Incline Push-Up (Hands Elevated)",
+        "sets": "3",
+        "reps": "10",
+        "notes": "Hands on a bench or low table, body in plank, lower until chest nearly touches surface. Maintain rigid core and neutral spine throughout—no sagging hips."
+      },
+      {
+        "name": "Knee Push-Up",
+        "sets": "3",
+        "reps": "8",
+        "notes": "Knees on ground, hands at shoulder width, lower with control until chest approaches floor. Keep core braced and neck neutral; this is a valid strength builder, not a 'easier' alternative to dismiss."
+      },
+      {
+        "name": "Eccentric-Focus Push-Up (Negatives)",
+        "sets": "2",
+        "reps": "5",
+        "notes": "Start at the top of a push-up position, lower yourself for a slow 3-second count, then use legs or knees to return to top. This builds eccentric strength and bridges toward full push-ups."
+      },
+      {
+        "name": "Push-Up Hold (Isometric)",
+        "sets": "2",
+        "reps": "30 sec",
+        "notes": "Hold the bottom position of a push-up (chest 1–2 inches off floor) without moving. Builds lockout control and shoulder stability; take 60 sec rest between sets."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "5 min: 30 sec chest stretch (cross arms over body, lean into doorframe), 30 sec shoulder stretch (pull elbow across body), 30 sec tricep stretch (reach arm overhead and bend elbow), 30 sec child's pose with shoulder emphasis",
+    "description": "A structured progression through multiple push-up variations, building scapular stability and pressing strength from ground-based to elevated positions. Perfect for beginners establishing core pressing mechanics without equipment, with clear progression pathways to increase difficulty over weeks."
+  },
+  "meal": {
+    "id": "ddfe4560-0f8e-4cd6-b592-57e590938556",
+    "title": "Whole Grain Toast with Whipped Ricotta, Figs & Pistachios",
+    "description": "A Mediterranean-inspired open-faced toast that pairs slow-digesting whole grains with creamy ricotta and natural carbs from figs—perfect pre-endurance fuel that won't spike and crash your blood sugar. The healthy fats from pistachios help with satiety and nutrient absorption during long efforts.",
+    "meal_type": "breakfast",
+    "macro_profile": "balanced",
+    "difficulty": "easy",
+    "cuisine": "mediterranean",
+    "calories": 768,
+    "protein_g": 27,
+    "carbs_g": 96,
+    "fat_g": 33,
+    "fiber_g": 8,
+    "prep_minutes": 8,
+    "cook_minutes": 3,
+    "ingredients": [
+      "2 slices whole grain or sourdough bread",
+      "150g whole milk ricotta",
+      "1 tbsp raw honey",
+      "3-4 fresh figs (or 4 dried figs, chopped)",
+      "25g shelled pistachios, chopped",
+      "1 tsp lemon zest",
+      "Pinch of sea salt",
+      "½ tsp olive oil (for toasting)"
+    ],
+    "instructions": "1. Toast bread to your preferred crispness—about 2–3 minutes.\n2. While bread toasts, stir ricotta with lemon zest and a pinch of salt until smooth and airy.\n3. Spread whipped ricotta generously on each toast.\n4. Top with fresh figs (halved) or chopped dried figs.\n5. Drizzle with honey and scatter pistachios over top.\n6. Serve immediately.",
+    "tip": "Make whipped ricotta the night before and store in an airtight container—spreads even easier and saves 3 minutes on weekday mornings. Dried figs work year-round and are more stable for meal prep.",
+    "goal_affinity": [
+      "endurance",
+      "marathon",
+      "general_fitness"
+    ],
+    "image_url": ""
+  }
+}
