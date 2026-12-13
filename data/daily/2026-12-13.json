@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-13",
+  "dateLabel": "Sunday, December 13, 2026",
+  "generatedAt": "2026-12-13T11:01:52.499Z",
+  "articles": [
+    {
+      "category": "TRAINING",
+      "topic": "velocity-based resistance training performance",
+      "headline": "Velocity Training Works. Here's What Tennis Players Actually Gained.",
+      "body": "A recent study compared velocity-based and percentage-based resistance training in collegiate tennis players over eight weeks. The findings are straightforward: both methods improved performance, but velocity-based training let athletes manage their effort more precisely. This matters because velocity-based resistance training uses movement velocity to individualize training load and regulate training effort. For busy adults balancing work and training, that precision means you're not guessing at weights. You're training smart, not just hard.",
+      "takeaway": "If you're doing strength work, tracking bar speed tells you more about your readiness than percentages. It's how pros adjust on the fly.",
+      "source": "BMC Sports Science, Medicine and Rehabilitation",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s13102-026-02313-4",
+      "pexelsQuery": "dumbbell resistance training gym weights",
+      "product": {
+        "id": "str-002",
+        "name": "Bowflex SelectTech 552 Dumbbells",
+        "brand": "Bowflex",
+        "asin": "B0FRNG2N5H",
+        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$$$",
+        "keywords": [
+          "strength",
+          "weights",
+          "dumbbells",
+          "home gym",
+          "resistance training",
+          "muscle",
+          "lifting"
+        ],
+        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/3931367/pexels-photo-3931367.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3931367/pexels-photo-3931367.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Andrea Piacquadio",
+        "photographerUrl": "https://www.pexels.com/@olly",
+        "photoPageUrl": "https://www.pexels.com/photo/black-and-silver-dumbbells-3931367/",
+        "avgColor": "#8E9399"
+      }
+    },
+    {
+      "category": "SUPPLEMENTS",
+      "topic": "creatine muscle gain middle-aged adults",
+      "headline": "Creatine Builds Muscle Even Without the Gym. The Study Changes Everything.",
+      "body": "Researchers at Texas A&M University found that creatine can help adults gain lean tissue and improve muscular strength, even without following a structured workout routine, in a 12-week study published in the Journal of the International Society of Sports Nutrition. Among participants who remained outside of a formal exercise program, those receiving creatine gained approximately 2.4 pounds of lean tissue. The practical win: for people over 40 fighting age-related muscle loss, creatine works as a foundation whether or not you're hitting the gym hard. Combine it with actual training, and the benefits compound.",
+      "takeaway": "If you're 45 or older and worried about losing muscle, creatine is cheap, safe, and proven. Start with 10 grams daily.",
+      "source": "Journal of the International Society of Sports Nutrition",
+      "sourceUrl": "http://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+      "pexelsQuery": "supplement powder creatine monohydrate container",
+      "product": {
+        "id": "sup-001",
+        "name": "Thorne Creatine Monohydrate",
+        "brand": "Thorne",
+        "asin": "B0013OQGO6",
+        "url": "https://www.amazon.com/dp/B0013OQGO6?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "creatine",
+          "strength",
+          "muscle",
+          "performance",
+          "supplement",
+          "brain",
+          "cognitive",
+          "aging",
+          "endurance"
+        ],
+        "blurb": "The most researched supplement in history. Works for strength, brain health, and endurance."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/17820735/pexels-photo-17820735.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/17820735/pexels-photo-17820735.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Jonathan Borba",
+        "photographerUrl": "https://www.pexels.com/@jonathanborba",
+        "photoPageUrl": "https://www.pexels.com/photo/multi-colored-capsules-and-bottle-17820735/",
+        "avgColor": "#D19E1F"
+      }
+    },
+    {
+      "category": "WEARABLES & TECH",
+      "topic": "wearables performance tracking continuous monitoring",
+      "headline": "Your Watch Just Became Your Coach. Here's What It Actually Tracks Now.",
+      "body": "In 2026, wearable fitness tech has transcended passive counting, with continuous metabolic and autonomic tracking moving from reactive logging to real-time personal optimization. Garmin's \"Morning Report\" feature on flagship devices provides a daily briefing on sleep, HRV, and training readiness. GPS wearables help athletes improve performance by providing objective measurement of physical output that replaces subjective coach assessment and enables data-driven training load management. The shift matters: wearables stopped counting steps years ago. Now they predict recovery, spot overtraining, and tell you when to push or rest.",
+      "takeaway": "If you own a smartwatch or ring, check if it tracks HRV and resting heart rate. Those two metrics tell you more about readiness than any workout app.",
+      "source": "Wearable Technology Research & Trends 2026",
+      "sourceUrl": "https://roid.app/news/ai-fitness-wearables-revolution-2026",
+      "pexelsQuery": "smartwatch fitness tracker wrist technology",
+      "product": {
+        "id": "watch-001",
+        "name": "Garmin Forerunner 255",
+        "brand": "Garmin",
+        "asin": "B09WTYT878",
+        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
+        "category": "wearables",
+        "price_range": "$$$",
+        "keywords": [
+          "triathlon",
+          "running",
+          "cycling",
+          "swimming",
+          "gps",
+          "watch",
+          "heart rate",
+          "training load",
+          "garmin"
+        ],
+        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/18078945/pexels-photo-18078945.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/18078945/pexels-photo-18078945.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Anastasiya Badun",
+        "photographerUrl": "https://www.pexels.com/@badun",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-of-a-watch-18078945/",
+        "avgColor": "#6F634D"
+      }
+    },
+    {
+      "category": "RECOVERY",
+      "topic": "exercise vagus nerve brain health",
+      "headline": "Exercise Literally Rewires Your Nervous System. The Mechanism Just Got Clearer.",
+      "body": "Scientists found that exercise increases the activity of nerve cells that form the vagus nerve, doubling their firing rate at rest. Increased vagus nerve activity is linked to a slower heart rate, improved glucose control and reduced inflammation. Research suggests that electrical devices are being investigated for vagus nerve stimulation, but the data suggests that the best form of vagus nerve stimulation is physical exercise, with the researchers testing effects of six weeks of exercise training. Translation: your workouts aren't just building muscle or burning calories. They're fundamentally rewiring the nervous system infrastructure that controls recovery, inflammation, and stress response.",
+      "takeaway": "Six weeks of regular exercise physically changes how your vagus nerve functions. That's why consistency matters more than intensity.",
+      "source": "Circulation Research, University College London",
+      "sourceUrl": "https://www.ucl.ac.uk/news/2026/dec/exercise-supports-health-training-vagus-nerve",
+      "pexelsQuery": "runner exercising outdoor trail running",
+      "product": {
+        "id": "run-001",
+        "name": "Saucony Endorphin Speed 5",
+        "brand": "Saucony",
+        "asin": "B0DJWMR6YY",
+        "url": "https://www.amazon.com/dp/B0DJWMR6YY?tag=chrisolson04-20",
+        "category": "running",
+        "price_range": "$$$",
+        "keywords": [
+          "running",
+          "shoes",
+          "marathon",
+          "5k",
+          "10k",
+          "half marathon",
+          "race",
+          "speed",
+          "carbon"
+        ],
+        "blurb": "The shoe Chris trains and races in. Fast, light, built for people who take running seriously."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/32282253/pexels-photo-32282253.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/32282253/pexels-photo-32282253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Tom Fisk",
+        "photographerUrl": "https://www.pexels.com/@tomfisk",
+        "photoPageUrl": "https://www.pexels.com/photo/jogger-on-forest-path-in-stockholm-greenery-32282253/",
+        "avgColor": "#545B53"
+      }
+    }
+  ],
+  "quote": {
+    "text": "Strength does not come from winning. Your struggles develop your strengths. When you go through hardships and decide not to surrender, that is strength.",
+    "author": "Arnold Schwarzenegger",
+    "context": "Legendary bodybuilder and actor who built an empire from discipline and resistance training."
+  },
+  "workout": {
+    "id": "f02f82c6-e510-4f9f-8ca9-25d46544f4b2",
+    "todayType": "RECOVERY",
+    "type": "RECOVERY",
+    "sport": "recovery",
+    "workoutType": "mobility",
+    "title": "Thoracic Spiral & Shoulder Sequencing: Upper-Body Restriction Release",
+    "difficulty": "Intermediate",
+    "duration": "35 min",
+    "equipment": [],
+    "trainingZone": "z1",
+    "tags": [
+      "functional",
+      "joint_friendly",
+      "low_impact",
+      "mobility_focused",
+      "no_equipment",
+      "under_60_min",
+      "upper_body"
+    ],
+    "tip": "During rotations, initiate movement from your mid-spine, not your arms. Imagine your ribs rotating first, then your shoulder follows. This trains the thoracic spine to move independently from the lumbar spine.",
+    "warmup": "3 min: 10 arm circles each direction, 8 shoulder rolls, 5 quadruped rocks, 5 cat-cow cycles",
+    "exercises": [
+      {
+        "name": "Quadruped Thoracic Rotation Flow",
+        "sets": "3",
+        "reps": "8 reps each side",
+        "notes": "Hands and knees, one hand behind head. Rotate torso toward raised elbow, hold 2 sec, return. This is the foundation movement for thoracic mobility. Cyclists and swimmers show massive restriction here—this undoes it."
+      },
+      {
+        "name": "Thread the Needle (Supine Rotation)",
+        "sets": "2",
+        "reps": "12 reps each side",
+        "notes": "Supine, knees bent, thread one arm under body and across. Follow with eyes. Restores internal rotation in a controlled, accessible position. Ideal for swimmers and strength athletes with tight shoulders."
+      },
+      {
+        "name": "Tall-Kneeling Pallof Breathing Hold",
+        "sets": "2",
+        "reps": "30 sec each side",
+        "notes": "Tall kneel, arms extended at chest level, press one palm into opposite shoulder. Resist rotation while breathing. Trains anti-rotation stability while opening the thorax. Functional for all endurance athletes."
+      },
+      {
+        "name": "Half-Kneeling Shoulder External Rotation Opener",
+        "sets": "2",
+        "reps": "45 sec each side",
+        "notes": "Half kneel, reach arm out and rotate torso toward that arm, holding light tension. Opens chest and restores external rotation. Critical for swimmers and cyclists with rounded shoulders."
+      },
+      {
+        "name": "Prone I-Y-T Shoulder Activation",
+        "sets": "2",
+        "reps": "8 reps each position (I, Y, T)",
+        "notes": "Prone, arms overhead in I position, lift arms 2 inches for 3 sec. Repeat in Y (45° angle), then T (90° abduction). Activates posterior shoulder and upper back while reinforcing extension."
+      },
+      {
+        "name": "Doorway Chest & Shoulder Stretch",
+        "sets": "2",
+        "reps": "60 sec each side",
+        "notes": "In doorway, forearm vertical on frame, gentle torso rotation forward. Stretches anterior shoulder and chest. Counteracts the rounded-shoulder posture from cycling and swimming."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "2 min: supine arm slides on floor (5 each arm), gentle neck stretches, 5 deep breaths",
+    "description": "A 35-minute dynamic mobility sequence designed to reverse the kyphotic posture and shoulder internal rotation caused by cycling, swimming, and prolonged desk work. This intermediate flow progresses from quadruped rotations to tall-kneeling patterns, restoring thoracic extension and external rotation critical for efficient stroking and pressing in strength training. Perfect for triathlon and strength-focused athletes."
+  },
+  "meal": {
+    "id": "eccffb3d-6e40-40c0-8689-15483d7a0ab1",
+    "title": "Chicken & White Rice Bowl with Steamed Carrots",
+    "description": "A bland, easy-to-digest pre-race meal designed to fuel without shocking your gut. The soft carbs and lean protein give you glycogen without fiber or fat that slow digestion.",
+    "meal_type": "race_day",
+    "macro_profile": "performance",
+    "difficulty": "easy",
+    "cuisine": "american",
+    "calories": 582,
+    "protein_g": 41,
+    "carbs_g": 80,
+    "fat_g": 9,
+    "fiber_g": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "ingredients": [
+      "150g skinless chicken breast",
+      "1.5 cups cooked white rice",
+      "1 cup steamed carrots",
+      "1 tsp salt",
+      "1 tsp light olive oil",
+      "black pepper to taste"
+    ],
+    "instructions": "1. Boil or steam carrots until tender, about 8 minutes.\n2. Pan-sear chicken breast in olive oil over medium-high heat for 6–7 minutes per side until internal temp reaches 165°F.\n3. Slice chicken and arrange over warm white rice.\n4. Add steamed carrots to the side.\n5. Season lightly with salt and pepper; eat 2–3 hours before race start.",
+    "tip": "White rice and carrots are low-FODMAP and low-fiber, making them ideal for race morning. Cook rice the night before and reheat, or use microwaveable rice packs for zero stress.",
+    "goal_affinity": [
+      "endurance",
+      "triathlon"
+    ],
+    "image_url": ""
+  }
+}
