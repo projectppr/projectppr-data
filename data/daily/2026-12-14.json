@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-14",
+  "dateLabel": "Monday, December 14, 2026",
+  "generatedAt": "2026-12-14T11:01:48.709Z",
+  "articles": [
+    {
+      "category": "LONGEVITY",
+      "topic": "Physical activity reverses aging markers in older adults",
+      "headline": "Move More, Age Less: Exercise Rewrites Your Cellular Age",
+      "body": "New research shows that consistent physical activity produces measurable improvements in aging markers in older adults, suggesting the aging process itself isn't inevitable. Studies tracking 1,090 children into adolescence found that sustained cardiovascular health during youth predicts significantly lower risk of heart changes later. The benefits appear across the board regardless of age, sex, or starting fitness level. The takeaway: staying active throughout life builds a reserve of protection that your future self will thank you for.",
+      "takeaway": "Regular physical activity improves measurable markers of aging in older adults, with benefits accumulating over time.",
+      "source": "JAMA Network Open",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849396",
+      "pexelsQuery": "older adults exercising walking fitness",
+      "product": {
+        "id": "book-002",
+        "name": "Endure - Alex Hutchinson Audiobook",
+        "brand": "Alex Hutchinson",
+        "asin": "B078PMQPH7",
+        "url": "https://www.amazon.com/dp/B078PMQPH7?tag=chrisolson04-20",
+        "category": "books",
+        "price_range": "$$",
+        "keywords": [
+          "endurance",
+          "running",
+          "performance",
+          "mind",
+          "limits",
+          "book",
+          "audiobook",
+          "triathlon",
+          "marathon"
+        ],
+        "blurb": "The science of pushing past your limits. Changed how I think about hard workouts."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/11823080/pexels-photo-11823080.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/11823080/pexels-photo-11823080.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Bryce Carithers",
+        "photographerUrl": "https://www.pexels.com/@bryce-carithers-11680701",
+        "photoPageUrl": "https://www.pexels.com/photo/three-women-walking-together-11823080/",
+        "avgColor": "#60694C"
+      }
+    },
+    {
+      "category": "NUTRITION",
+      "topic": "Whole dietary patterns beat individual nutrient focus",
+      "headline": "Stop Counting Single Foods. Your Diet Pattern Is What Matters",
+      "body": "Nutrition research is shifting away from obsessing over individual foods toward what your overall eating pattern actually looks like. A major editorial in Frontiers in Nutrition confirms that how your meals fit together matters far more than chasing one superfood. Plant-rich patterns consistently outperform Western diets high in processed foods and red meat. The science is clear: focus on building a sustainable dietary pattern you enjoy, not perfecting isolated nutrients. That's where real health change happens.",
+      "takeaway": "Your overall eating pattern predicts health outcomes better than obsessing over individual foods or nutrients.",
+      "source": "Frontiers in Nutrition",
+      "sourceUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1944052/full",
+      "pexelsQuery": "healthy food meal plate vegetables",
+      "product": {
+        "id": "nut-001",
+        "name": "Skratch Labs Hydration Mix",
+        "brand": "Skratch Labs",
+        "asin": "B075NDRY1C",
+        "url": "https://www.amazon.com/dp/B075NDRY1C?tag=chrisolson04-20",
+        "category": "nutrition",
+        "price_range": "$$",
+        "keywords": [
+          "hydration",
+          "electrolytes",
+          "running",
+          "cycling",
+          "triathlon",
+          "endurance",
+          "sports drink",
+          "fueling"
+        ],
+        "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/1516415/pexels-photo-1516415.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/1516415/pexels-photo-1516415.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Valeria Boltneva",
+        "photographerUrl": "https://www.pexels.com/@valeriya",
+        "photoPageUrl": "https://www.pexels.com/photo/salmon-dish-with-vegetables-1516415/",
+        "avgColor": "#9B946B"
+      }
+    },
+    {
+      "category": "MOBILITY",
+      "topic": "Static stretching works across all ages and fitness levels",
+      "headline": "You're Not Too Old to Get Flexible. The Data Proves It.",
+      "body": "A new 2026 meta-analysis pooling 79 randomized controlled trials and 3,287 participants destroys the myth that flexibility is locked in by age or genetics. Static stretching produced moderate, real improvements in range of motion regardless of whether you're over 65, male, an athlete, or someone who starts out tight. The improvements weren't moderated by age, sex, training status, or baseline flexibility. Six weeks of consistent stretching works for everyone. Stop telling yourself you're just not built for flexibility.",
+      "takeaway": "Static stretching produces measurable flexibility gains in every demographic. Age, sex, and baseline fitness don't predict who benefits.",
+      "source": "Sports Medicine Open",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42435098/",
+      "pexelsQuery": "person stretching flexibility training",
+      "product": {
+        "id": "rec-001",
+        "name": "TriggerPoint GRID Foam Roller",
+        "brand": "TriggerPoint",
+        "asin": "B0040EGNIU",
+        "url": "https://www.amazon.com/dp/B0040EGNIU?tag=chrisolson04-20",
+        "category": "recovery",
+        "price_range": "$",
+        "keywords": [
+          "foam roller",
+          "recovery",
+          "muscle soreness",
+          "flexibility",
+          "mobility",
+          "IT band",
+          "running",
+          "triathlon"
+        ],
+        "blurb": "Five minutes of rolling saves hours of stiffness. Non-negotiable on hard training days."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4804319/pexels-photo-4804319.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4804319/pexels-photo-4804319.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ketut Subiyanto",
+        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
+        "photoPageUrl": "https://www.pexels.com/photo/man-sitting-stretching-his-legs-and-arms-4804319/",
+        "avgColor": "#686D6B"
+      }
+    },
+    {
+      "category": "HORMONES",
+      "topic": "Hormone shifts during perimenopause affect mental health",
+      "headline": "Perimenopause Isn't Just Hot Flashes. Your Brain Feels It Too.",
+      "body": "A new $3.7 million NIH-funded study reveals how hormonal changes during perimenopause influence mental health and psychosis risk. Researchers tracked daily fluctuations in psychotic symptoms and hormones over 35 days, discovering that the interaction between genetic vulnerability and unstable ovarian hormones matters. Women with genetic predisposition to psychosis faced highest risk during the perimenopausal hormone fluctuations. This isn't about overblown menopause narratives. It's about understanding how biological reality affects mental health so women can get proper support.",
+      "takeaway": "Perimenopause hormonal shifts significantly impact mental health, especially for genetically vulnerable women. Recognition and support matter.",
+      "source": "Michigan State University Research",
+      "sourceUrl": "https://msutoday.msu.edu/news/2026/12/psychosis-during-perimenopause",
+      "pexelsQuery": "woman health wellness midlife",
+      "product": {
+        "id": "slp-002",
+        "name": "Manta Sleep Mask",
+        "brand": "Manta",
+        "asin": "B07PRG2CQY",
+        "url": "https://www.amazon.com/dp/B07PRG2CQY?tag=chrisolson04-20",
+        "category": "sleep",
+        "price_range": "$",
+        "keywords": [
+          "sleep",
+          "light blocking",
+          "blackout",
+          "travel",
+          "sleep quality",
+          "melatonin",
+          "recovery"
+        ],
+        "blurb": "Total darkness is one of the highest-leverage sleep improvements you can make."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/8417518/pexels-photo-8417518.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8417518/pexels-photo-8417518.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "SHVETS production",
+        "photographerUrl": "https://www.pexels.com/@shvets-production",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-in-purple-and-white-sweater-and-purple-leggings-standing-8417518/",
+        "avgColor": "#6E6E62"
+      }
+    }
+  ],
+  "quote": {
+    "text": "The greatest wealth is health.",
+    "author": "Ralph Waldo Emerson",
+    "context": "American philosopher and essayist who emphasized the relationship between physical well-being and life's richness."
+  },
+  "workout": {
+    "id": "1c559e4c-6320-465a-a474-47bd0d1eed49",
+    "todayType": "PUSH",
+    "type": "STRENGTH",
+    "sport": "strength",
+    "workoutType": "push",
+    "title": "Overhead Press Ladder: Vertical Pressing Power & Shoulder Hypertrophy",
+    "difficulty": "Intermediate",
+    "duration": "48 min",
+    "equipment": [
+      "barbell",
+      "dumbbells",
+      "bench"
+    ],
+    "trainingZone": "z4",
+    "tags": [
+      "barbell_required",
+      "gym_required",
+      "muscle_gain",
+      "push_dominant",
+      "under_60_min",
+      "upper_body"
+    ],
+    "tip": "Pack your shoulders before each rep—depress the scapula and create tension through your lats. Press in a straight line, not in front of your face. Engage your core as if bracing for a punch.",
+    "warmup": "6 min: 15 band pull-aparts, 10 scapular wall slides, 5 inchworms, 8 empty-bar presses, 3 reps @ 60% working weight",
+    "exercises": [
+      {
+        "name": "Barbell Overhead Press (Strict Form)",
+        "sets": "4",
+        "reps": "3, 5, 7, 10",
+        "notes": "Start @ 82% 1RM for 3 reps, drop to 75% for 5 reps, 70% for 7 reps, 65% for 10 reps. Rest 2 min between sets. Each rep should be a grind—no explosive bouncing."
+      },
+      {
+        "name": "Dumbbell Single-Arm Shoulder Press",
+        "sets": "3",
+        "reps": "8 each side",
+        "notes": "Unilateral pressing builds stabilizer strength and exposes asymmetries. Anti-rotation work—brace obliques hard. Rest 90 sec."
+      },
+      {
+        "name": "Incline Dumbbell Press (Flat Bench, 30-Degree Angle)",
+        "sets": "3",
+        "reps": "9",
+        "notes": "Bridge the gap between flat and incline pressing. Upper-chest and front-delt hypertrophy. Tempo: 2 down, 1 pause, 1 up. Rest 75 sec."
+      },
+      {
+        "name": "Lateral Raise (Dumbbell)",
+        "sets": "3",
+        "reps": "12",
+        "notes": "Isolation for shoulder width. Slight elbow bend, raise to shoulder height, squeeze at the top. Light weight, high control. Rest 60 sec."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "5 min: overhead shoulder stretch 45 sec each side, thoracic extension over foam roller or bench 60 sec, wall angel holds 30 sec, neck rolls 30 sec",
+    "description": "This ascending-rep ladder builds shoulder strength and upper-back resilience through varied loading and volume density. Starting heavy and ascending to moderate weight keeps the nervous system engaged while flooding the shoulders with work—ideal for athletes building overhead press strength and chest-shoulder integration. Unilateral and stability work prevents imbalances common in pressing athletes."
+  },
+  "meal": {
+    "id": "d949f24a-4328-478c-8b7c-10b0946e5d95",
+    "title": "Chicken Fajitas with Flour Tortillas",
+    "description": "Sizzling chicken, peppers and onions in warm tortillas with salsa and a dollop of Greek yogurt.",
+    "meal_type": "dinner",
+    "macro_profile": "high_protein",
+    "difficulty": "easy",
+    "cuisine": "",
+    "calories": 595,
+    "protein_g": 47,
+    "carbs_g": 61,
+    "fat_g": 19,
+    "fiber_g": 0,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "ingredients": [
+      "5 oz boneless skinless chicken breast, sliced",
+      "1 red bell pepper, sliced",
+      "½ onion, sliced",
+      "1½ tsp olive oil",
+      "1 tsp chili powder (or fajita seasoning)",
+      "2 medium flour tortillas (8\")",
+      "2 tbsp salsa",
+      "2 tbsp plain nonfat Greek yogurt",
+      "Lime wedge, salt"
+    ],
+    "instructions": "1. Toss the chicken, peppers and onion with the oil and chili powder. 2. Cook in a hot skillet 8–10 minutes until the chicken is cooked through and the vegetables are charred at the edges. 3. Warm the tortillas, fill, and top with salsa and Greek yogurt.",
+    "tip": "",
+    "goal_affinity": [
+      "general_fitness",
+      "strength"
+    ],
+    "image_url": ""
+  }
+}
