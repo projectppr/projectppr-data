@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-15",
+  "dateLabel": "Tuesday, December 15, 2026",
+  "generatedAt": "2026-12-15T11:01:48.053Z",
+  "articles": [
+    {
+      "category": "SLEEP",
+      "topic": "Cannabis use and objective sleep quality",
+      "headline": "Your Cannabis Sleep Aid Might Be Silently Disrupting Your Rest",
+      "body": "A 35-year Northwestern study of 1,266 adults found that both recent and long-term cannabis use were linked to more fragmented, less efficient sleep—even though users didn't perceive it. Wearable trackers detected higher nighttime wakefulness and lower sleep quality, while participants rated their sleep just as favorably as non-users. Each additional year of cannabis use correlated with 10% higher odds of low sleep efficiency. The disconnect matters because millions rely on cannabis as a sleep aid, unaware their actual rest quality may be declining.",
+      "takeaway": "If you use cannabis thinking it helps you sleep, your wearable might tell a different story. Trust objective data over how rested you feel.",
+      "source": "Northwestern Medicine / JAMA Network Open",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+      "pexelsQuery": "cannabis marijuana joint smoke",
+      "photo": {
+        "url": "https://images.pexels.com/photos/7824268/pexels-photo-7824268.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7824268/pexels-photo-7824268.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Erik Mclean",
+        "photographerUrl": "https://www.pexels.com/@introspectivedsgn",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-of-a-person-holding-a-cigarette-7824268/",
+        "avgColor": "#677051"
+      }
+    },
+    {
+      "category": "GUT HEALTH",
+      "topic": "Gut bacteria molecules aging the brain",
+      "headline": "Two Gut Molecules Are Quietly Aging Your Brain. Here's What We Found.",
+      "body": "Stanford researchers identified two gut microbiome molecules—TMAO (a meat byproduct) and glycodeoxycholate (a bile acid)—that rise with age and disrupt brain gene activity in mice. TMAO scrambles how brain cells process genes and energy metabolism. The other shuts down genes cells need to recover from stress. Both metabolites appear elevated in people with Alzheimer's and Parkinson's disease. The finding reveals how aging guts chemically communicate with aging brains through the bloodstream, suggesting future targets for protecting cognitive health.",
+      "takeaway": "Your gut bacteria talk to your brain through molecules that accumulate with age. What you eat shapes which bacteria thrive.",
+      "source": "Stanford Medicine / Nature Microbiology",
+      "sourceUrl": "https://news.stanford.edu/stories/2026/12/aging-gut-microbiome-brain-molecules",
+      "pexelsQuery": "gut intestines digestive system",
+      "product": {
+        "id": "sup-002",
+        "name": "Nordic Naturals Omega-3 Fish Oil",
+        "brand": "Nordic Naturals",
+        "asin": "B002CQU564",
+        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "fish oil",
+          "omega-3",
+          "heart health",
+          "brain health",
+          "inflammation",
+          "supplement",
+          "DHA",
+          "EPA",
+          "recovery"
+        ],
+        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/39471342/pexels-photo-39471342.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/39471342/pexels-photo-39471342.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Stéf -b.",
+        "photographerUrl": "https://www.pexels.com/@titus-fr",
+        "photoPageUrl": "https://www.pexels.com/photo/nurse-handling-ostomy-pouch-in-medical-setting-39471342/",
+        "avgColor": "#837F73"
+      }
+    },
+    {
+      "category": "WEIGHT MANAGEMENT",
+      "topic": "Visceral fat and cardiovascular aging",
+      "headline": "Where Your Fat Sits Matters More Than How Much You Have",
+      "body": "A 2026 UK Biobank study of over 34,000 MRI scans found visceral fat—the deep abdominal fat around organs—showed the strongest link to accelerated heart aging and future cardiovascular disease. Separate research found people with pancreatic fat concentration showed more brain shrinkage and faster brain aging. The concern is visceral fat drives insulin resistance and inflammation directly. Good news: low-carb diets cut visceral fat by 22.8% in 8 weeks versus 1% on low-fat diets. High-intensity running outperformed cycling for visceral fat loss.",
+      "takeaway": "Losing belly fat has outsized benefits because it's metabolically toxic. HIIT and low-carb are your fastest routes.",
+      "source": "UK Biobank / Radiology",
+      "sourceUrl": "https://drjocelynforan.substack.com/p/december-2026-newsletter",
+      "pexelsQuery": "woman measuring waist abdominal fat belly",
+      "photo": {
+        "url": "https://images.pexels.com/photos/6516068/pexels-photo-6516068.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/6516068/pexels-photo-6516068.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Polina Tankilevitch",
+        "photographerUrl": "https://www.pexels.com/@polina-tankilevitch",
+        "photoPageUrl": "https://www.pexels.com/photo/a-measuring-tape-on-a-woman-s-waist-6516068/",
+        "avgColor": "#B5AA9D"
+      }
+    },
+    {
+      "category": "HEART HEALTH",
+      "topic": "Aerobic exercise improves artery flexibility",
+      "headline": "Your Arteries Adapt Faster to Aerobic Work Than You Think",
+      "body": "A December 2026 study found aerobic exercise improved artery flexibility by 2.6 percentage points compared to no exercise—matching the gains from high-intensity interval training. The mechanism is elegant: aerobic work increases blood flow, creating a stimulus that tells blood vessels to expand and function effectively. Researchers identified an optimal aerobic sweet spot of around 1,100 weekly activity units for maximum artery benefits. Combined training hit similar results at roughly 980 units. The findings reinforce why consistent moderate aerobic work remains a cornerstone of cardiovascular protection.",
+      "takeaway": "Your arteries respond directly to aerobic stimulus. Regular steady cardio pays dividends for vascular health.",
+      "source": "Mind Body Green / December 2026 research",
+      "sourceUrl": "https://www.mindbodygreen.com/articles/why-your-exercise-choice-could-matter-for-long-term-heart-health",
+      "pexelsQuery": "woman running cardio aerobic exercise",
+      "product": {
+        "id": "run-001",
+        "name": "Saucony Endorphin Speed 5",
+        "brand": "Saucony",
+        "asin": "B0DJWMR6YY",
+        "url": "https://www.amazon.com/dp/B0DJWMR6YY?tag=chrisolson04-20",
+        "category": "running",
+        "price_range": "$$$",
+        "keywords": [
+          "running",
+          "shoes",
+          "marathon",
+          "5k",
+          "10k",
+          "half marathon",
+          "race",
+          "speed",
+          "carbon"
+        ],
+        "blurb": "The shoe Chris trains and races in. Fast, light, built for people who take running seriously."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4065510/pexels-photo-4065510.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4065510/pexels-photo-4065510.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Magda Ehlers",
+        "photographerUrl": "https://www.pexels.com/@magda-ehlers-pexels",
+        "photoPageUrl": "https://www.pexels.com/photo/person-in-black-pants-and-brown-shoes-4065510/",
+        "avgColor": "#4F4945"
+      }
+    }
+  ],
+  "quote": {
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "context": "Co-founder of Apple, advocating for passion and purpose in performance and life."
+  },
+  "workout": {
+    "id": "015fafe8-f991-4aca-975f-9c72a87a4e27",
+    "todayType": "RUN",
+    "type": "RUN",
+    "sport": "run",
+    "workoutType": "tempo",
+    "title": "Cruise Interval Lactate Builder: 5×4 Min Threshold Repeats",
+    "difficulty": "Intermediate",
+    "duration": "42 min",
+    "equipment": [],
+    "trainingZone": "z4",
+    "tags": [
+      "cardio",
+      "lactate_work",
+      "outdoor",
+      "race_prep",
+      "under_60_min"
+    ],
+    "tip": "Start the first repeat conservatively—aim for effort, not speed. If your pacing drifts 10+ seconds faster on repeat 1, you'll suffer on repeats 4–5. Find the pace that feels 'hard but holdable' and lock it in.",
+    "warmup": "10 min easy jog at conversational pace, then 2 min at tempo effort to prime lactate clearance, 2 min easy recovery",
+    "exercises": [
+      {
+        "name": "Repeat 1: 4 min @ Threshold Effort",
+        "sets": "1",
+        "reps": "4 min",
+        "notes": "Comfortably hard effort—should be able to speak only 1–2 words. Focus on controlled breathing and relaxed shoulders. This is NOT a sprint; it's a sustained push."
+      },
+      {
+        "name": "Recovery Jog",
+        "sets": "1",
+        "reps": "90 sec",
+        "notes": "Easy, conversational pace. Allow HR to drop 20–30 bpm before next repeat. Breath should normalize."
+      },
+      {
+        "name": "Repeat 2: 4 min @ Threshold Effort",
+        "sets": "1",
+        "reps": "4 min",
+        "notes": "Match the pace and effort of Repeat 1. Fatigue is starting; focus on cadence (aim for 170–180 steps/min) to maintain rhythm."
+      },
+      {
+        "name": "Recovery Jog",
+        "sets": "1",
+        "reps": "90 sec",
+        "notes": "Same as above—easy effort, controlled breathing."
+      },
+      {
+        "name": "Repeat 3: 4 min @ Threshold Effort",
+        "sets": "1",
+        "reps": "4 min",
+        "notes": "This is the mental checkpoint. Pace may naturally slow by 3–5 sec/km due to accumulated lactate. This is normal. Maintain effort, not pace."
+      },
+      {
+        "name": "Recovery Jog",
+        "sets": "1",
+        "reps": "90 sec",
+        "notes": "Stay patient. Two more repeats remain."
+      },
+      {
+        "name": "Repeat 4: 4 min @ Threshold Effort",
+        "sets": "1",
+        "reps": "4 min",
+        "notes": "Legs feel heavy now. Drive through glutes and quads; avoid leaning forward. Mental toughness zone—this is race-specific fitness."
+      },
+      {
+        "name": "Recovery Jog",
+        "sets": "1",
+        "reps": "90 sec",
+        "notes": "One left. Shorten your stride if needed; focus on turnover, not stride length."
+      },
+      {
+        "name": "Repeat 5: 4 min @ Threshold Effort",
+        "sets": "1",
+        "reps": "4 min",
+        "notes": "The finisher. Even if pace drops 5–8 sec/km, holding threshold effort teaches resilience. This is what a 10K feels like in the final km."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "5 min easy jog, then 5 min static stretching: calves 60 sec each leg, hamstrings 60 sec, quad stretch 45 sec each leg, hip flexor lunge 45 sec each side",
+    "description": "This workout develops lactate threshold through sustained 4-minute cruise intervals at comfortably hard effort, with short recovery between repeats. Designed for 10K and half-marathon runners who need to practice holding race pace while building aerobic capacity. The format teaches your body to clear lactate efficiently while maintaining consistent speed under fatigue."
+  },
+  "meal": {
+    "id": "ea2c2cb6-239c-48d0-a004-8b190a96130f",
+    "title": "Seared Trout and Farro Bowl with Roasted Cherry Tomatoes and Herb Yogurt",
+    "description": "Cook a big batch of farro at the start of the week and store it in the fridge. It reheats in 90 seconds and makes high-protein bowls like this a 15-minute weeknight dinner.",
+    "meal_type": "dinner",
+    "macro_profile": "high_protein",
+    "difficulty": "easy",
+    "cuisine": "",
+    "calories": 433,
+    "protein_g": 41,
+    "carbs_g": 30,
+    "fat_g": 17,
+    "fiber_g": 0,
+    "prep_minutes": 20,
+    "cook_minutes": 0,
+    "ingredients": [
+      "2 trout fillets (about 5 oz each), skin on",
+      "1 cup cooked farro",
+      "1 cup cherry tomatoes",
+      "1 cup baby spinach",
+      "1/2 cup plain Greek yogurt",
+      "1 tbsp fresh dill, chopped",
+      "1 tbsp fresh parsley, chopped",
+      "1 clove garlic, minced",
+      "Juice of half a lemon",
+      "1 tbsp olive oil",
+      "Salt and black pepper to taste",
+      "Pinch of smoked paprika"
+    ],
+    "instructions": "1. Preheat oven to 400F. Toss cherry tomatoes with a drizzle of olive oil, salt, and pepper on a small baking tray and roast for 12 to 15 minutes until blistered. 2. While tomatoes roast, mix Greek yogurt with dill, parsley, garlic, lemon juice, salt, and pepper to make the herb yogurt. Set aside. 3. Pat trout fillets dry and season with salt, pepper, and smoked paprika. Heat olive oil in a skillet over medium-high heat and sear trout skin-side down for 3 to 4 minutes until the skin is crispy, then flip and cook 1 to 2 minutes more. 4. Build bowls with farro as the base, add a handful of spinach, top with the trout fillet and roasted tomatoes, and finish with a generous spoonful of herb yogurt.",
+    "tip": "",
+    "goal_affinity": [],
+    "image_url": ""
+  }
+}
