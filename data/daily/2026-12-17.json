@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-17",
+  "dateLabel": "Thursday, December 17, 2026",
+  "generatedAt": "2026-12-17T11:01:48.671Z",
+  "articles": [
+    {
+      "category": "TRAINING",
+      "topic": "How muscle actually repairs after resistance work",
+      "headline": "Your Muscles Have a Cleanup Crew—And It Activates After Every Hard Workout",
+      "body": "German researchers just mapped how your muscles repair themselves at the molecular level after resistance training. When you lift heavy, your muscles activate a specialized repair system that removes damaged components and reinforces the contractile apparatus—the machinery that makes you strong. This isn't metaphorical. It's your muscle cells literally cleaning up and rebuilding themselves. The coolest part? This system gets better at its job with consistent training. Even short recovery periods between sessions matter because they let this repair machinery do its work. This is why consistency beats intensity alone.",
+      "takeaway": "Resistance training triggers your muscles' own repair system. Consistency matters more than crushing it every time.",
+      "source": "Nature Communications",
+      "sourceUrl": "https://medicalxpress.com/news/2026-07-resistance-muscle-machinery.html",
+      "pexelsQuery": "woman lifting weights dumbbell",
+      "product": {
+        "id": "str-002",
+        "name": "Bowflex SelectTech 552 Dumbbells",
+        "brand": "Bowflex",
+        "asin": "B0FRNG2N5H",
+        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$$$",
+        "keywords": [
+          "strength",
+          "weights",
+          "dumbbells",
+          "home gym",
+          "resistance training",
+          "muscle",
+          "lifting"
+        ],
+        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/29825226/pexels-photo-29825226.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/29825226/pexels-photo-29825226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "@marcuschanmedia | IG",
+        "photographerUrl": "https://www.pexels.com/@marcuschanmedia",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-lifting-weights-in-a-modern-gym-29825226/",
+        "avgColor": "#29272A"
+      }
+    },
+    {
+      "category": "SLEEP",
+      "topic": "Daylight exposure transforms your sleep quality",
+      "headline": "Brighter Days = Deeper Sleep. Here's the Science.",
+      "body": "Researchers at the University of Manchester tracked real people's light exposure and sleep using wearables, and the pattern is clear: more consistent daylight exposure during the day predicts earlier bedtimes, better sleep quality, and deeper rest. Your body isn't reading a clock. It's reading the light. The more daylight you get during your waking hours, the stronger your circadian signal becomes. This isn't about light therapy devices or extreme interventions. It's about how you structure your day. Morning sun matters. Daytime brightness matters. That matters more than most supplements ever will for sleep.",
+      "takeaway": "Consistent daylight during the day is a free sleep upgrade. Get outside early and often.",
+      "source": "npj Biological Timing and Sleep",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+      "pexelsQuery": "sunrise morning daylight window",
+      "photo": {
+        "url": "https://images.pexels.com/photos/8193091/pexels-photo-8193091.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8193091/pexels-photo-8193091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Francesco Ungaro",
+        "photographerUrl": "https://www.pexels.com/@francesco-ungaro",
+        "photoPageUrl": "https://www.pexels.com/photo/apartment-buildings-during-sunrise-8193091/",
+        "avgColor": "#A1876C"
+      }
+    },
+    {
+      "category": "BRAIN HEALTH",
+      "topic": "Better heart health means sharper thinking",
+      "headline": "Fix Your Cardiovascular System. Your Brain Gets Smarter.",
+      "body": "New results from the U.S. POINTER study released in November 2026 show something striking: people whose heart health and metabolic markers improved the most also experienced the biggest gains in thinking and memory. This wasn't a small effect. When blood pressure dropped, cholesterol improved, weight came down, and blood sugar stabilized through structured lifestyle intervention, cognitive gains followed. This held across age, sex, and genetic risk. Your brain doesn't live separately from your body. Cardiovascular improvements are cognitive improvements. Train your heart. Your mind gets sharper.",
+      "takeaway": "Improving your cardiovascular health directly improves your cognitive function. They're not separate systems.",
+      "source": "Alzheimer's Association",
+      "sourceUrl": "https://www.alz.org/us-pointer",
+      "pexelsQuery": "person running cardiovascular exercise heart health",
+      "product": {
+        "id": "watch-001",
+        "name": "Garmin Forerunner 255",
+        "brand": "Garmin",
+        "asin": "B09WTYT878",
+        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
+        "category": "wearables",
+        "price_range": "$$$",
+        "keywords": [
+          "triathlon",
+          "running",
+          "cycling",
+          "swimming",
+          "gps",
+          "watch",
+          "heart rate",
+          "training load",
+          "garmin"
+        ],
+        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4429104/pexels-photo-4429104.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4429104/pexels-photo-4429104.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ketut Subiyanto",
+        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
+        "photoPageUrl": "https://www.pexels.com/photo/faceless-person-jogging-in-empty-park-4429104/",
+        "avgColor": "#53504C"
+      }
+    },
+    {
+      "category": "WEARABLES & TECH",
+      "topic": "Consumer smartwatches move from fitness tracking to clinical detection",
+      "headline": "Your Smartwatch Is About to Become Your First Line of Defense",
+      "body": "The HEARTBEAT study, launched in 2024 and reporting in 2026, is testing whether consumer-grade smartwatches can predict serious cardiovascular events before they happen. 897 participants are wearing smartwatches while researchers analyze whether the data they produce—heart rate, rhythm patterns, activity levels—can identify comorbidities and flag risk in routine care settings. This is the inflection point. Wearables are moving from novelty step counters to legitimate clinical screening tools. Your watch won't replace your doctor. But it may become the tool that tells your doctor something matters before you feel it.",
+      "takeaway": "Wearables are transitioning from wellness tracking to early disease detection. The data is more useful than ever.",
+      "source": "British Medical Journal",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42677152/",
+      "pexelsQuery": "smartwatch wearable technology health monitoring wrist",
+      "photo": {
+        "url": "https://images.pexels.com/photos/18662969/pexels-photo-18662969.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/18662969/pexels-photo-18662969.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "indra projects",
+        "photographerUrl": "https://www.pexels.com/@indraprojectsofficial",
+        "photoPageUrl": "https://www.pexels.com/photo/time-on-smartwatch-18662969/",
+        "avgColor": "#252E35"
+      }
+    }
+  ],
+  "quote": {
+    "text": "Nothing will work unless you do.",
+    "author": "Maya Angelou",
+    "context": "American poet, memoirist, and civil rights activist who lived a life of continuous growth and reinvention."
+  },
+  "workout": {
+    "id": "ddb35beb-28c4-4436-90f1-b0233d6a29a5",
+    "todayType": "PULL",
+    "type": "STRENGTH",
+    "sport": "strength",
+    "workoutType": "pull",
+    "title": "Hang, Row, and Brace: Back and Core in 30",
+    "difficulty": "Intermediate",
+    "duration": "30 min",
+    "equipment": [
+      "pull-up bar or sturdy door frame",
+      "resistance band (optional)",
+      "floor space"
+    ],
+    "trainingZone": "mixed",
+    "tags": [
+      "beginner_friendly",
+      "core",
+      "minimal_equipment",
+      "pull_dominant",
+      "under_30_min",
+      "upper_body"
+    ],
+    "tip": "If you only have 20 minutes, cut rest periods to 45 seconds and drop one set per exercise. The dead hang alone is worth doing every single day.",
+    "warmup": "Spend 3 minutes doing arm circles, shoulder rolls, and slow cat-cow on the floor. Finish with 10 scapular shrugs while hanging from the bar, just packing your shoulder blades down without pulling with your arms.",
+    "exercises": [
+      {
+        "name": "Dead Hang",
+        "sets": "3",
+        "reps": "20-40 seconds",
+        "notes": "Use an overhand grip. Let your shoulders fully elevate at the start, then gently pull them down and back before you begin your hold. This decompresses the spine and builds grip strength. Bend knees if feet touch the floor."
+      },
+      {
+        "name": "Inverted Row (use a table edge, low bar, or rings)",
+        "sets": "3",
+        "reps": "10-12",
+        "notes": "Body straight as a plank, heels on the floor. Pull your chest to the bar and squeeze your shoulder blades together at the top. The more horizontal your body, the harder it gets. If it is too easy, elevate your feet on a chair."
+      },
+      {
+        "name": "Band Pull-Apart",
+        "sets": "3",
+        "reps": "15",
+        "notes": "Hold a resistance band at shoulder height with both hands, arms straight. Pull the band apart until it touches your chest, squeezing your rear delts. If you have no band, do prone Y raises lying face-down on the floor."
+      },
+      {
+        "name": "Scapular Pull-Up",
+        "sets": "3",
+        "reps": "8-10",
+        "notes": "Hang from the bar with straight arms. Without bending your elbows, depress your shoulder blades to lift your body 1 to 2 inches. Hold for one second, then lower fully. This is the foundation of a full pull-up and most people skip it entirely."
+      },
+      {
+        "name": "Hollow Body Hold",
+        "sets": "3",
+        "reps": "20-30 seconds",
+        "notes": "Lie on your back, press your lower back into the floor, arms extended overhead, and legs straight and raised a few inches. This is harder than it looks. If your lower back lifts off the floor, raise your legs higher or bend your knees slightly."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "Finish with a 90/90 hip stretch on each side and a doorway chest opener for 60 seconds per side. Shake out your hands and forearms after the dead hangs.",
+    "description": "Warmup: Spend 3 minutes doing arm circles, shoulder rolls, and slow cat-cow on the floor. Finish with 10 scapular shrugs while hanging from the bar, just packing your shoulder blades down without pulling with your arms. Dead Hang: 3 sets x 20-40 seconds — Use an overhand grip. Let your shoulders fully elevate at the start, then gently pull them down and back before you begin your hold. This decompresses the spine and builds grip strength. Bend knees if feet touch the floor. Inverted Row (use a table edge, low bar, or rings): 3 sets x 10-12 — Body straight as a plank, heels on the floor. Pull your chest to the bar and squeeze your shoulder blades together at the top. The more horizontal your body, the harder it gets. If it is too easy, elevate your feet on a chair. Band Pull-Apart: 3 sets x 15 — Hold a resistance band at shoulder height with both hands, arms straight. Pull the band apart until it touches your chest, squeezing your rear delts. If you have no band, do prone Y raises lying face-down on the floor. Scapular Pull-Up: 3 sets x 8-10 — Hang from the bar with straight arms. Without bending your elbows, depress your shoulder blades to lift your body 1 to 2 inches. Hold for one second, then lower fully. This is the foundation of a full pull-up and most people skip it entirely. Hollow Body Hold: 3 sets x 20-30 seconds — Lie on your back, press your lower back into the floor, arms extended overhead, and legs straight and raised a few inches. This is harder than it looks. If your lower back lifts off the floor, raise your legs higher or bend your knees slightly. Cooldown: Finish with a 90/90 hip stretch on each side and a doorway chest opener for 60 seconds per side. Shake out your hands and forearms after the dead hangs."
+  },
+  "meal": {
+    "id": "ddfe4560-0f8e-4cd6-b592-57e590938556",
+    "title": "Whole Grain Toast with Whipped Ricotta, Figs & Pistachios",
+    "description": "A Mediterranean-inspired open-faced toast that pairs slow-digesting whole grains with creamy ricotta and natural carbs from figs—perfect pre-endurance fuel that won't spike and crash your blood sugar. The healthy fats from pistachios help with satiety and nutrient absorption during long efforts.",
+    "meal_type": "breakfast",
+    "macro_profile": "balanced",
+    "difficulty": "easy",
+    "cuisine": "mediterranean",
+    "calories": 768,
+    "protein_g": 27,
+    "carbs_g": 96,
+    "fat_g": 33,
+    "fiber_g": 8,
+    "prep_minutes": 8,
+    "cook_minutes": 3,
+    "ingredients": [
+      "2 slices whole grain or sourdough bread",
+      "150g whole milk ricotta",
+      "1 tbsp raw honey",
+      "3-4 fresh figs (or 4 dried figs, chopped)",
+      "25g shelled pistachios, chopped",
+      "1 tsp lemon zest",
+      "Pinch of sea salt",
+      "½ tsp olive oil (for toasting)"
+    ],
+    "instructions": "1. Toast bread to your preferred crispness—about 2–3 minutes.\n2. While bread toasts, stir ricotta with lemon zest and a pinch of salt until smooth and airy.\n3. Spread whipped ricotta generously on each toast.\n4. Top with fresh figs (halved) or chopped dried figs.\n5. Drizzle with honey and scatter pistachios over top.\n6. Serve immediately.",
+    "tip": "Make whipped ricotta the night before and store in an airtight container—spreads even easier and saves 3 minutes on weekday mornings. Dried figs work year-round and are more stable for meal prep.",
+    "goal_affinity": [
+      "endurance",
+      "marathon",
+      "general_fitness"
+    ],
+    "image_url": ""
+  }
+}
