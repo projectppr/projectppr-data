@@ -1,205 +1,194 @@
 {
   "date": "2026-12-19",
   "dateLabel": "Saturday, December 19, 2026",
-  "generatedAt": "2026-12-19T11:02:09.390Z",
+  "generatedAt": "2026-12-19T11:22:49.644Z",
   "articles": [
     {
       "category": "TRAINING",
-      "topic": "supervised strength training cuts running injury risk",
-      "headline": "Here's the Real Truth About Strength Training for Runners",
-      "body": "New research shows strength training doesn't automatically cut running injuries across the board. But here's what matters: when runners work with coaches, supervised programs cut injury risk significantly. The issue? Most runners do strength work alone and then stop. Nine randomized trials tracking 1,904 runners found no difference in injury rates overall. But when supervision was part of the program, injury risk dropped sharply. The takeaway: it's not about which exercises you do, it's about whether you stick with them under guidance.",
-      "takeaway": "Supervised strength training significantly cuts running injury risk—but DIY programs alone won't do it. Get a coach or find accountability.",
-      "source": "Medical Xpress / BMC Sports Science and Medicine",
-      "sourceUrl": "https://medicalxpress.com/news/2026-10-runners-injuries-strength-difference.html",
-      "pexelsQuery": "runner training strength coach gym session",
-      "product": {
-        "id": "str-001",
-        "name": "Gymnastic Rings - Double Circle Wood",
-        "brand": "Double Circle",
-        "asin": "B076X32LFY",
-        "url": "https://www.amazon.com/dp/B076X32LFY?tag=chrisolson04-20",
-        "category": "strength",
-        "price_range": "$",
-        "keywords": [
-          "gymnastics",
-          "rings",
-          "strength",
-          "bodyweight",
-          "upper body",
-          "pull-ups",
-          "dips",
-          "core",
-          "home gym"
-        ],
-        "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
-      },
+      "topic": "Twice-weekly resistance training perimenopause women",
+      "headline": "Twice-Weekly Strength Training Works in Perimenopause. Here's the Data.",
+      "body": "A 12-week trial from UNSW Sydney tracked 48 women in or approaching perimenopause doing moderate resistance training just twice per week. The results were straightforward: women gained about 1 kg of lean body mass, increased leg press strength by 55 kg, and chest press strength by 8 kg versus controls. The researchers noted these gains matched what typically requires three sessions weekly in younger women. For busy professionals managing life transitions, twice weekly hits public health recommendations without demanding another hour in your week.",
+      "takeaway": "Two resistance sessions per week produces meaningful strength and lean mass gains in perimenopause. You don't need three days to see results.",
+      "source": "UNSW Sydney / Women in Sport and Physical Activity Journal",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-resistance-week-strength-body-mass.html",
+      "pexelsQuery": "woman lifting weights dumbbell strength training",
       "photo": {
-        "url": "https://images.pexels.com/photos/39219674/pexels-photo-39219674.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/39219674/pexels-photo-39219674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Vitaly Gariev",
-        "photographerUrl": "https://www.pexels.com/@silverkblack",
-        "photoPageUrl": "https://www.pexels.com/photo/personal-trainer-guiding-woman-in-gym-workout-39219674/",
-        "avgColor": "#747E7F"
+        "url": "https://images.pexels.com/photos/29825226/pexels-photo-29825226.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/29825226/pexels-photo-29825226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "@marcuschanmedia | IG",
+        "photographerUrl": "https://www.pexels.com/@marcuschanmedia",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-lifting-weights-in-a-modern-gym-29825226/",
+        "avgColor": "#29272A"
       }
     },
     {
       "category": "NUTRITION",
-      "topic": "protein supplementation muscle strength gains post-workout",
-      "headline": "How Much Protein You Actually Need After Training (New Data)",
-      "body": "A 2026 meta-analysis of 23 randomized trials shows protein supplementation paired with resistance training significantly boosts muscle strength in healthy adults. For every 10 grams of additional protein you supplement daily, you gain roughly 0.24 kg of lean muscle mass. The sweet spot for whey protein appears to be 30 to 35 grams per serving. But timing matters less than consistency. Whether you take it post-workout or before bed, what matters is total daily intake meeting your needs and training consistently over weeks, not days.",
-      "takeaway": "Aim for 30-35g of quality protein per meal. Daily consistency matters more than timing the perfect post-workout window.",
+      "topic": "Protein consumption marital transitions aging adults",
+      "headline": "Life Changes Shift How Much Protein You Eat. That Matters More Than You Think.",
+      "body": "New research published December 18 in Frontiers in Nutrition examined how major life transitions—marriage, divorce, remarriage—affect protein intake in middle-aged and older adults. The systematic review of prospective evidence found that these marital transitions create lasting changes in dietary patterns, particularly protein-rich food consumption. For busy professionals navigating career shifts, relocations, or relationship changes, this matters because protein intake directly influences muscle maintenance and metabolic resilience during periods of stress. Your diet doesn't just reflect your habits; it reflects your life circumstances.",
+      "takeaway": "Major life transitions reshape your diet. Use them as inflection points to intentionally upgrade your protein intake, not let it drift lower.",
       "source": "Frontiers in Nutrition",
-      "sourceUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1946052/full",
-      "pexelsQuery": "protein powder shake fitness nutrition",
-      "product": {
-        "id": "sup-002",
-        "name": "Nordic Naturals Omega-3 Fish Oil",
-        "brand": "Nordic Naturals",
-        "asin": "B002CQU564",
-        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "fish oil",
-          "omega-3",
-          "heart health",
-          "brain health",
-          "inflammation",
-          "supplement",
-          "DHA",
-          "EPA",
-          "recovery"
-        ],
-        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
-      },
+      "sourceUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1940347/full",
+      "pexelsQuery": "protein meal chicken fish eggs dish",
       "photo": {
-        "url": "https://images.pexels.com/photos/845552/pexels-photo-845552.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/845552/pexels-photo-845552.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Lisa Fotios",
-        "photographerUrl": "https://www.pexels.com/@fotios-photos",
-        "photoPageUrl": "https://www.pexels.com/photo/clear-drinking-glass-with-strawberry-845552/",
-        "avgColor": "#4E3337"
+        "url": "https://images.pexels.com/photos/11121827/pexels-photo-11121827.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/11121827/pexels-photo-11121827.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Daka",
+        "photographerUrl": "https://www.pexels.com/@daka",
+        "photoPageUrl": "https://www.pexels.com/photo/breakfast-on-blue-plate-11121827/",
+        "avgColor": "#9FAFAF"
       }
     },
     {
-      "category": "MENTAL PERFORMANCE",
-      "topic": "exercise reduces anxiety depression adults 2026",
-      "headline": "Exercise Beats Anxiety Better Than You Think—Here's the Sweet Spot",
-      "body": "A 2026 meta-analysis of 63 studies covering nearly 80,000 people confirms what researchers have known for years: exercise slashes anxiety and depression. But the dose matters. Short, low-intensity sessions work best for anxiety—think 20 to 30 minute walks or easy cycling. Aerobic work like running shows the strongest overall mood boost, while strength training is especially good for anxiety. Even better: team or group exercise cuts depression even deeper than solo workouts. The minimum? One 20-minute session cuts anxiety on the spot.",
-      "takeaway": "Twenty to thirty minutes of moderate movement most days reduces anxiety. Group exercise amplifies the effect. You don't need intense to feel better.",
-      "source": "British Journal of Sports Medicine / Health and Fitness Guide",
-      "sourceUrl": "https://healthandfitnessguideo.blogspot.com/2026/10/exercise-reduces-stress-anxiety-guide.html",
-      "pexelsQuery": "people walking running outdoors exercise group fitness",
+      "category": "RECOVERY",
+      "topic": "Mitochondrial health exercise adaptation ATP production",
+      "headline": "Your Mitochondria Need the Right Stress to Thrive. Here's What Exercise Does.",
+      "body": "New research on mitochondrial dynamics reveals that your cells' power plants don't just respond to exercise—they reshape themselves in predictable phases. During work, mitochondria drive ATP production and trigger signaling cascades. During recovery, they rebuild and fuse, preparing for the next demand. For performance, this means intentional recovery isn't passive; it's when mitochondrial adaptation actually happens. A 2026 Stanford analysis shows that when mitochondria improve in your muscles, they send molecular signals that benefit your brain, heart, and kidneys. The takeaway: train hard, recover purposefully, and you're literally upgrading energy production across your entire body.",
+      "takeaway": "Recovery isn't downtime. It's when your mitochondria rebuild and signal adaptation across your whole body.",
+      "source": "Mind & Body Green / Stanford Research",
+      "sourceUrl": "https://www.mindbodygreen.com/articles/5-lifestyle-changes-that-boost-mitochondrial-health-know-more-about-it",
+      "pexelsQuery": "recovery rest athlete sleeping couch",
       "photo": {
-        "url": "https://images.pexels.com/photos/17979304/pexels-photo-17979304.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/17979304/pexels-photo-17979304.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Pexels LATAM",
-        "photographerUrl": "https://www.pexels.com/@pexels-latam-478514802",
-        "photoPageUrl": "https://www.pexels.com/photo/outdoor-community-fun-run-with-participants-17979304/",
-        "avgColor": "#8F999B"
+        "url": "https://images.pexels.com/photos/3673941/pexels-photo-3673941.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3673941/pexels-photo-3673941.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Andrea Piacquadio",
+        "photographerUrl": "https://www.pexels.com/@olly",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-in-white-tank-top-lying-on-gray-bed-3673941/",
+        "avgColor": "#949294"
       }
     },
     {
       "category": "HEART HEALTH",
-      "topic": "resistance training bone density postmenopausal women",
-      "headline": "Heavy Lifting Prevents Bone Loss Better Than You Thought",
-      "body": "New evidence shows high-intensity resistance training significantly improves bone mineral density in postmenopausal women—even those already diagnosed with low bone mass. A 2025 meta-analysis pooling 17 randomized trials found resistance training improved bone density at the lumbar spine, femoral neck, and total hip. The mechanism is mechanical loading: when muscles pull on bone during lifting, your skeleton responds by laying down more mineral. Two to three sessions per week of progressive, supervised heavy resistance training is enough to see real gains. It's the most evidence-backed non-pharmacological approach available.",
-      "takeaway": "Two to three sessions per week of heavy, supervised resistance training significantly slows bone loss. Start progressively. Get coaching.",
-      "source": "Medical News and Journal of Education, Health and Sport",
-      "sourceUrl": "https://oladoctor.com/en/blog/why-women-should-lift-weights",
-      "pexelsQuery": "woman lifting weights barbell strength training",
+      "topic": "Endurance runners cardiovascular efficiency oxygen extraction",
+      "headline": "Distance Runners' Hearts Do Something Remarkable Under Stress. It's Protective.",
+      "body": "A 2026 study comparing recreational marathoners to non-runners found something counterintuitive: when pushed to max effort, runners' hearts work less while extracting more oxygen. Runners achieved 53 ml/kg/min maximal oxygen consumption versus 39 in controls, yet their cardiac output was lower. The mechanism? Superior oxygen extraction—runners pull 30% more oxygen from the blood. This suggests endurance training creates a cardioprotective profile: more aerobic capacity with less cardiac strain. For adults over 40, this matters because it means consistent running doesn't just improve fitness; it may literally reduce heart stress during intense efforts, lowering long-term cardiovascular wear.",
+      "takeaway": "Endurance training teaches your heart to do more with less. That's protective, not harmful.",
+      "source": "BMJ Open / 2026 Research",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42481158/",
+      "pexelsQuery": "runner male distance running race outdoor",
+      "product": {
+        "id": "run-001",
+        "name": "Saucony Endorphin Speed 5",
+        "brand": "Saucony",
+        "asin": "B0DJWMR6YY",
+        "url": "https://www.amazon.com/dp/B0DJWMR6YY?tag=chrisolson04-20",
+        "category": "running",
+        "price_range": "$$$",
+        "keywords": [
+          "running",
+          "shoes",
+          "marathon",
+          "5k",
+          "10k",
+          "half marathon",
+          "race",
+          "speed",
+          "carbon"
+        ],
+        "blurb": "The shoe Chris trains and races in. Fast, light, built for people who take running seriously."
+      },
       "photo": {
-        "url": "https://images.pexels.com/photos/4720780/pexels-photo-4720780.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/4720780/pexels-photo-4720780.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Ketut Subiyanto",
-        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
-        "photoPageUrl": "https://www.pexels.com/photo/muscular-man-lifting-barbell-4720780/",
-        "avgColor": "#626160"
+        "url": "https://images.pexels.com/photos/29840334/pexels-photo-29840334.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/29840334/pexels-photo-29840334.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Stephen Leonardi",
+        "photographerUrl": "https://www.pexels.com/@stephen-leonardi-587681991",
+        "photoPageUrl": "https://www.pexels.com/photo/marathon-runner-at-halfway-point-during-race-29840334/",
+        "avgColor": "#A8A59E"
       }
     }
   ],
   "quote": {
-    "text": "You make your own luck. You make it in training.",
-    "author": "Simone Biles",
-    "context": "Olympic gymnast and one of the most decorated athletes in history"
+    "text": "What you are thinking, what shape your mind is in, is what makes the biggest difference of all.",
+    "author": "Willie Mays",
+    "context": "Baseball Hall of Famer with 660 career home runs, speaking to the primacy of mental state in performance."
   },
   "workout": {
-    "id": "e96d939a-2fc3-498b-80b7-be6989d0ea8b",
+    "id": "be900358-8c97-4c83-a2e3-98f41f3d54b8",
     "todayType": "FULL_BODY",
     "type": "STRENGTH",
     "sport": "strength",
-    "workoutType": "hiit",
-    "title": "Core-Cardio Fusion: Total-Body Endurance Conditioning",
-    "difficulty": "Beginner",
-    "duration": "25 min",
-    "equipment": [],
+    "workoutType": "push",
+    "title": "Dip Strength Circuit: Bodyweight + Weighted Hypertrophy Density",
+    "difficulty": "Intermediate",
+    "duration": "45 min",
+    "equipment": [
+      "dip_station",
+      "dumbbells",
+      "dip_belt",
+      "resistance_band"
+    ],
     "trainingZone": "mixed",
     "tags": [
-      "beginner_friendly",
-      "cardio",
-      "core",
-      "fat_loss",
-      "full_body",
-      "functional",
-      "hiit",
-      "hotel_friendly",
-      "no_equipment",
-      "under_30_min"
+      "gym_required",
+      "muscle_gain",
+      "push_dominant",
+      "under_60_min",
+      "upper_body"
     ],
-    "tip": "On mountain climbers, keep hips level and core braced—avoid hiking your hips up. If the pace feels too fast, slow down and prioritize control. Short, controlled mountain climbers beat sloppy speed.",
-    "warmup": "3 min: 10 arm circles each direction, 10 cat-cows, 10 bird-dogs (5 each side), 5 inchworms, 10 bodyweight squats",
+    "tip": "On weighted dips, lean forward slightly and keep elbows tucked to 45 degrees—this shifts load to chest and triceps. Lower until elbows are 90 degrees, pause briefly, and drive up through your hands and legs. Avoid shrugging at the top.",
+    "warmup": "5 min: 12 band pull-aparts, 10 scapular dips (bodyweight, slow and controlled), 8 arm circles, 10 pushups",
     "exercises": [
       {
-        "name": "Mountain Climber",
-        "sets": "5 rounds",
-        "reps": "35 sec work / 70 sec rest",
-        "notes": "Plank position, drive knees toward chest alternately. Keep hips steady and shoulders over wrists. Core stays tight throughout. Pace is moderate, not sprint speed."
+        "name": "Weighted Dips (Dip Belt)",
+        "sets": "4",
+        "reps": "6",
+        "notes": "Add 15–25 lbs depending on baseline strength. Lower for 2 seconds, drive up explosively. Rest 2.5 min between sets. This is your strength anchor."
       },
       {
-        "name": "Alternating Knee-to-Chest Lunge",
-        "sets": "5 rounds",
-        "reps": "40 sec work / 80 sec rest",
-        "notes": "Step forward into lunge, drive back knee up toward chest as you stand, then step opposite leg forward. Control the transition; this builds hip drive and balance."
+        "name": "Bodyweight Dips (Tempo)",
+        "sets": "3",
+        "reps": "10",
+        "notes": "After the heavy work, drop weight and perform 10 reps with 3-second negatives. Metabolic stress phase. Rest 90 sec."
       },
       {
-        "name": "Dead Bug",
-        "sets": "4 rounds",
-        "reps": "30 sec work / 60 sec rest",
-        "notes": "Lie on back, arms and legs extended toward ceiling. Lower opposite arm and leg together while maintaining lower-back contact with floor. Slow, deliberate reps. Finisher to stabilize core."
+        "name": "Dumbbell Floor Press",
+        "sets": "3",
+        "reps": "12",
+        "notes": "Lying on the floor limits leg drive, forcing triceps and chest to work harder. Press dumbbells above chest, squeeze at the top. Rest 75 sec."
+      },
+      {
+        "name": "Tricep Rope Pushdown (Cable Machine)",
+        "sets": "3",
+        "reps": "15",
+        "notes": "High-rep, short rest. Split the rope and push down hard, squeeze triceps. Use lighter weight and focus on the muscle. Rest 45 sec."
       }
     ],
     "exerciseText": "",
-    "cooldown": "4 min: cat-cow 6 reps, child's pose 45 sec, standing forward fold 45 sec, quad stretch 30 sec each leg",
-    "description": "A 25-minute beginner HIIT hybrid pairing bodyweight compound movements with deliberate core holds to build full-body strength-endurance without equipment. This session blends push-pull-squat fundamentals in a high-rest format, making it ideal for busy professionals building fat-loss conditioning and movement quality simultaneously."
+    "cooldown": "5 min: chest stretch on foam roller 60 sec, tricep overhead stretch 30 sec each arm, doorway pec stretch 45 sec each side, deep breathing in child's pose 30 sec",
+    "description": "A hybrid strength-hypertrophy block that uses dips as the primary driver of chest, shoulder, and tricep development. The circuit alternates heavy weighted dips with higher-rep assistance work, creating accumulated tension and metabolic stress—the dual pathway to muscle growth. Perfect for intermediate athletes seeking functional pressing strength and upper-body mass."
   },
   "meal": {
-    "id": "daba18ce-28fa-43d7-965a-6a994f633354",
-    "title": "Ham, Cheese & Pretzel Lunch Box",
-    "description": "A no-cook, pack-and-go lunch box: ham, cheddar, pretzels, grapes and baby carrots.",
-    "meal_type": "lunch",
-    "macro_profile": "balanced",
+    "id": "ea2c2cb6-239c-48d0-a004-8b190a96130f",
+    "title": "Seared Trout and Farro Bowl with Roasted Cherry Tomatoes and Herb Yogurt",
+    "description": "Cook a big batch of farro at the start of the week and store it in the fridge. It reheats in 90 seconds and makes high-protein bowls like this a 15-minute weeknight dinner.",
+    "meal_type": "dinner",
+    "macro_profile": "high_protein",
     "difficulty": "easy",
     "cuisine": "",
-    "calories": 486,
-    "protein_g": 30,
-    "carbs_g": 60,
-    "fat_g": 15,
+    "calories": 433,
+    "protein_g": 41,
+    "carbs_g": 30,
+    "fat_g": 17,
     "fiber_g": 0,
-    "prep_minutes": 5,
+    "prep_minutes": 20,
     "cook_minutes": 0,
     "ingredients": [
-      "4 oz sliced deli ham",
-      "1 oz cheddar, cubed",
-      "1 oz hard pretzels",
-      "1 cup grapes",
-      "1 cup baby carrots"
+      "2 trout fillets (about 5 oz each), skin on",
+      "1 cup cooked farro",
+      "1 cup cherry tomatoes",
+      "1 cup baby spinach",
+      "1/2 cup plain Greek yogurt",
+      "1 tbsp fresh dill, chopped",
+      "1 tbsp fresh parsley, chopped",
+      "1 clove garlic, minced",
+      "Juice of half a lemon",
+      "1 tbsp olive oil",
+      "Salt and black pepper to taste",
+      "Pinch of smoked paprika"
     ],
-    "instructions": "1. Pack everything into a divided container. Keep cold until lunch.",
+    "instructions": "1. Preheat oven to 400F. Toss cherry tomatoes with a drizzle of olive oil, salt, and pepper on a small baking tray and roast for 12 to 15 minutes until blistered. 2. While tomatoes roast, mix Greek yogurt with dill, parsley, garlic, lemon juice, salt, and pepper to make the herb yogurt. Set aside. 3. Pat trout fillets dry and season with salt, pepper, and smoked paprika. Heat olive oil in a skillet over medium-high heat and sear trout skin-side down for 3 to 4 minutes until the skin is crispy, then flip and cook 1 to 2 minutes more. 4. Build bowls with farro as the base, add a handful of spinach, top with the trout fillet and roasted tomatoes, and finish with a generous spoonful of herb yogurt.",
     "tip": "",
-    "goal_affinity": [
-      "general_fitness",
-      "endurance"
-    ],
+    "goal_affinity": [],
     "image_url": ""
   }
 }
