@@ -1,17 +1,17 @@
 {
   "date": "2026-12-19",
   "dateLabel": "Saturday, December 19, 2026",
-  "generatedAt": "2026-12-19T10:52:27.515Z",
+  "generatedAt": "2026-12-19T11:02:09.390Z",
   "articles": [
     {
       "category": "TRAINING",
-      "topic": "Resistance training rebuilds bone in women",
-      "headline": "Strength Work Rebuilds Bone Faster Than You'd Expect",
-      "body": "A new study shows that resistance training significantly improves bone mineral density in postmenopausal women with osteopenia. The 16-week progressive program used varied muscle actions and range of motion—not just heavy loads. What matters: consistency and progressive overload. Your bones adapt to stimulus just like your muscles do. This isn't about becoming a powerlifter. It's about maintaining the structural integrity that keeps you independent and injury-free through your 60s, 70s, and beyond. If you're 40 or 50 and thinking about bone health, this is your answer.",
-      "takeaway": "Twice-weekly resistance training with progressive overload rebuilds bone density even without extreme loads.",
-      "source": "Frontiers in Physiology",
-      "sourceUrl": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1811518/full",
-      "pexelsQuery": "woman strength training weightlifting gym",
+      "topic": "supervised strength training cuts running injury risk",
+      "headline": "Here's the Real Truth About Strength Training for Runners",
+      "body": "New research shows strength training doesn't automatically cut running injuries across the board. But here's what matters: when runners work with coaches, supervised programs cut injury risk significantly. The issue? Most runners do strength work alone and then stop. Nine randomized trials tracking 1,904 runners found no difference in injury rates overall. But when supervision was part of the program, injury risk dropped sharply. The takeaway: it's not about which exercises you do, it's about whether you stick with them under guidance.",
+      "takeaway": "Supervised strength training significantly cuts running injury risk—but DIY programs alone won't do it. Get a coach or find accountability.",
+      "source": "Medical Xpress / BMC Sports Science and Medicine",
+      "sourceUrl": "https://medicalxpress.com/news/2026-10-runners-injuries-strength-difference.html",
+      "pexelsQuery": "runner training strength coach gym session",
       "product": {
         "id": "str-001",
         "name": "Gymnastic Rings - Double Circle Wood",
@@ -34,224 +34,171 @@
         "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/4944006/pexels-photo-4944006.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/4944006/pexels-photo-4944006.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Anastasia  Shuraeva",
-        "photographerUrl": "https://www.pexels.com/@anastasia-shuraeva",
-        "photoPageUrl": "https://www.pexels.com/photo/a-woman-about-to-carry-a-barbell-4944006/",
-        "avgColor": "#898885"
+        "url": "https://images.pexels.com/photos/39219674/pexels-photo-39219674.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/39219674/pexels-photo-39219674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Vitaly Gariev",
+        "photographerUrl": "https://www.pexels.com/@silverkblack",
+        "photoPageUrl": "https://www.pexels.com/photo/personal-trainer-guiding-woman-in-gym-workout-39219674/",
+        "avgColor": "#747E7F"
       }
     },
     {
-      "category": "SUPPLEMENTS",
-      "topic": "Vitamin D deficiency and athletic performance link",
-      "headline": "If You're Deficient in This Vitamin, Your Training Suffers",
-      "body": "Vitamin D deficiency affects 40 to 70 percent of competitive athletes, particularly those training indoors or during winter months. New research confirms the connection: deficiency correlates with increased injury risk, impaired recovery, and reduced physical performance. The tricky part—supplementation doesn't automatically boost performance if you're already replete. But if you're deficient, your body's paying the price. Indoor sports, early mornings, late evenings, winter training. Any of these? Get your levels checked. This is one of the easiest wins in performance nutrition.",
-      "takeaway": "Check your vitamin D status. Deficiency impairs recovery and increases injury risk; correcting it matters more than mega-dosing.",
-      "source": "Quality in Sport",
-      "sourceUrl": "https://apcz.umk.pl/QS/article/view/70004",
-      "pexelsQuery": "vitamin D supplement pill bottle sunshine",
+      "category": "NUTRITION",
+      "topic": "protein supplementation muscle strength gains post-workout",
+      "headline": "How Much Protein You Actually Need After Training (New Data)",
+      "body": "A 2026 meta-analysis of 23 randomized trials shows protein supplementation paired with resistance training significantly boosts muscle strength in healthy adults. For every 10 grams of additional protein you supplement daily, you gain roughly 0.24 kg of lean muscle mass. The sweet spot for whey protein appears to be 30 to 35 grams per serving. But timing matters less than consistency. Whether you take it post-workout or before bed, what matters is total daily intake meeting your needs and training consistently over weeks, not days.",
+      "takeaway": "Aim for 30-35g of quality protein per meal. Daily consistency matters more than timing the perfect post-workout window.",
+      "source": "Frontiers in Nutrition",
+      "sourceUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1946052/full",
+      "pexelsQuery": "protein powder shake fitness nutrition",
       "product": {
-        "id": "sup-003",
-        "name": "Thorne Vitamin D3/K2",
-        "brand": "Thorne",
-        "asin": "B0797N3F9T",
-        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
+        "id": "sup-002",
+        "name": "Nordic Naturals Omega-3 Fish Oil",
+        "brand": "Nordic Naturals",
+        "asin": "B002CQU564",
+        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
         "category": "supplements",
         "price_range": "$$",
         "keywords": [
-          "vitamin d",
-          "bone health",
-          "immune system",
+          "fish oil",
+          "omega-3",
+          "heart health",
+          "brain health",
+          "inflammation",
           "supplement",
-          "deficiency",
-          "longevity",
-          "sun",
-          "endurance"
+          "DHA",
+          "EPA",
+          "recovery"
         ],
-        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
+        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/3683095/pexels-photo-3683095.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/3683095/pexels-photo-3683095.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Anna Shvets",
-        "photographerUrl": "https://www.pexels.com/@shvetsa",
-        "photoPageUrl": "https://www.pexels.com/photo/medication-pills-on-yellow-surface-3683095/",
-        "avgColor": "#F2C312"
-      }
-    },
-    {
-      "category": "RECOVERY",
-      "topic": "Protein timing and post-workout muscle repair",
-      "headline": "Get This Right After Your Workout and Recover 50% Faster",
-      "body": "Recovery isn't magic—it's a system. New 2026 protocols confirm the foundation: 25 to 40 grams of protein plus carbs within 2 hours post-workout triggers the cascade you need. Protein provides amino acids for muscle protein synthesis; carbs replenish glycogen and reduce cortisol. Skip this window and you're leaving gains on the table. Active recovery (walking, easy movement) matters more than complete rest. Sleep 7 to 9 hours—that's when growth hormone peaks and actual repair happens. The research is clear: consistency beats supplements every time.",
-      "takeaway": "Protein plus carbs within 2 hours, then consistent sleep—that's 80% of recovery. Everything else is noise.",
-      "source": "Fitbosspro & Evidence-Based Recovery Protocols",
-      "sourceUrl": "https://fitbosspro.com/muscle-recovery-2026",
-      "pexelsQuery": "protein shake post-workout meal recovery",
-      "product": {
-        "id": "nut-001",
-        "name": "Skratch Labs Hydration Mix",
-        "brand": "Skratch Labs",
-        "asin": "B075NDRY1C",
-        "url": "https://www.amazon.com/dp/B075NDRY1C?tag=chrisolson04-20",
-        "category": "nutrition",
-        "price_range": "$$",
-        "keywords": [
-          "hydration",
-          "electrolytes",
-          "running",
-          "cycling",
-          "triathlon",
-          "endurance",
-          "sports drink",
-          "fueling"
-        ],
-        "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/7801527/pexels-photo-7801527.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/7801527/pexels-photo-7801527.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Pavel Danilyuk",
-        "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-pouring-a-milk-in-the-glass-7801527/",
-        "avgColor": "#564D44"
+        "url": "https://images.pexels.com/photos/845552/pexels-photo-845552.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/845552/pexels-photo-845552.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Lisa Fotios",
+        "photographerUrl": "https://www.pexels.com/@fotios-photos",
+        "photoPageUrl": "https://www.pexels.com/photo/clear-drinking-glass-with-strawberry-845552/",
+        "avgColor": "#4E3337"
       }
     },
     {
       "category": "MENTAL PERFORMANCE",
-      "topic": "Exercise frequency matters more than intensity",
-      "headline": "Consistency Beats Intensity When It Comes to Your Mental Health",
-      "body": "New data from 10,000+ college students reveals something simple but powerful: how often you exercise matters more for mental health than how hard you push. Regular movement—even moderate—consistently reduced depression and anxiety symptoms across the study. Intensity doesn't hurt, but frequency wins. This flips the narrative. You don't need brutal workouts to feel better. You need to show up. Five times a week at easy pace beats two hard sessions that make you dread the gym. All exercise formats worked—aerobic, resistance, yoga, walking. The common thread: doing it regularly. Your mental health is built on routine, not heroics.",
-      "takeaway": "Five consistent workouts per week beats sporadic intensity for mental health. Frequency wins.",
-      "source": "PLOS One",
-      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10255909/",
-      "pexelsQuery": "people running jogging morning routine exercise",
-      "product": {
-        "id": "watch-001",
-        "name": "Garmin Forerunner 255",
-        "brand": "Garmin",
-        "asin": "B09WTYT878",
-        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
-        "category": "wearables",
-        "price_range": "$$$",
-        "keywords": [
-          "triathlon",
-          "running",
-          "cycling",
-          "swimming",
-          "gps",
-          "watch",
-          "heart rate",
-          "training load",
-          "garmin"
-        ],
-        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
-      },
+      "topic": "exercise reduces anxiety depression adults 2026",
+      "headline": "Exercise Beats Anxiety Better Than You Think—Here's the Sweet Spot",
+      "body": "A 2026 meta-analysis of 63 studies covering nearly 80,000 people confirms what researchers have known for years: exercise slashes anxiety and depression. But the dose matters. Short, low-intensity sessions work best for anxiety—think 20 to 30 minute walks or easy cycling. Aerobic work like running shows the strongest overall mood boost, while strength training is especially good for anxiety. Even better: team or group exercise cuts depression even deeper than solo workouts. The minimum? One 20-minute session cuts anxiety on the spot.",
+      "takeaway": "Twenty to thirty minutes of moderate movement most days reduces anxiety. Group exercise amplifies the effect. You don't need intense to feel better.",
+      "source": "British Journal of Sports Medicine / Health and Fitness Guide",
+      "sourceUrl": "https://healthandfitnessguideo.blogspot.com/2026/10/exercise-reduces-stress-anxiety-guide.html",
+      "pexelsQuery": "people walking running outdoors exercise group fitness",
       "photo": {
-        "url": "https://images.pexels.com/photos/5319397/pexels-photo-5319397.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/5319397/pexels-photo-5319397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "cottonbro studio",
-        "photographerUrl": "https://www.pexels.com/@cottonbro",
-        "photoPageUrl": "https://www.pexels.com/photo/people-jogging-together-5319397/",
-        "avgColor": "#989999"
+        "url": "https://images.pexels.com/photos/17979304/pexels-photo-17979304.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/17979304/pexels-photo-17979304.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Pexels LATAM",
+        "photographerUrl": "https://www.pexels.com/@pexels-latam-478514802",
+        "photoPageUrl": "https://www.pexels.com/photo/outdoor-community-fun-run-with-participants-17979304/",
+        "avgColor": "#8F999B"
+      }
+    },
+    {
+      "category": "HEART HEALTH",
+      "topic": "resistance training bone density postmenopausal women",
+      "headline": "Heavy Lifting Prevents Bone Loss Better Than You Thought",
+      "body": "New evidence shows high-intensity resistance training significantly improves bone mineral density in postmenopausal women—even those already diagnosed with low bone mass. A 2025 meta-analysis pooling 17 randomized trials found resistance training improved bone density at the lumbar spine, femoral neck, and total hip. The mechanism is mechanical loading: when muscles pull on bone during lifting, your skeleton responds by laying down more mineral. Two to three sessions per week of progressive, supervised heavy resistance training is enough to see real gains. It's the most evidence-backed non-pharmacological approach available.",
+      "takeaway": "Two to three sessions per week of heavy, supervised resistance training significantly slows bone loss. Start progressively. Get coaching.",
+      "source": "Medical News and Journal of Education, Health and Sport",
+      "sourceUrl": "https://oladoctor.com/en/blog/why-women-should-lift-weights",
+      "pexelsQuery": "woman lifting weights barbell strength training",
+      "photo": {
+        "url": "https://images.pexels.com/photos/4720780/pexels-photo-4720780.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4720780/pexels-photo-4720780.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ketut Subiyanto",
+        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
+        "photoPageUrl": "https://www.pexels.com/photo/muscular-man-lifting-barbell-4720780/",
+        "avgColor": "#626160"
       }
     }
   ],
   "quote": {
-    "text": "Staying more controlled mentally stemmed from taking my fitness more seriously.",
-    "author": "Andy Murray",
-    "context": "Three-time Grand Slam champion and former world No. 1 on how physical fitness transformed his mental resilience."
+    "text": "You make your own luck. You make it in training.",
+    "author": "Simone Biles",
+    "context": "Olympic gymnast and one of the most decorated athletes in history"
   },
   "workout": {
-    "id": "f284a5f5-e337-438b-b745-d46bbd8d82d4",
+    "id": "e96d939a-2fc3-498b-80b7-be6989d0ea8b",
     "todayType": "FULL_BODY",
     "type": "STRENGTH",
     "sport": "strength",
-    "workoutType": "full_body",
-    "title": "Dumbbell Foundation Four: Squat-Hinge-Press-Pull",
-    "difficulty": "Intermediate",
-    "duration": "40 min",
-    "equipment": [
-      "dumbbells"
-    ],
-    "trainingZone": "z4",
+    "workoutType": "hiit",
+    "title": "Core-Cardio Fusion: Total-Body Endurance Conditioning",
+    "difficulty": "Beginner",
+    "duration": "25 min",
+    "equipment": [],
+    "trainingZone": "mixed",
     "tags": [
+      "beginner_friendly",
+      "cardio",
+      "core",
       "fat_loss",
       "full_body",
-      "hinge_dominant",
-      "minimal_equipment",
-      "muscle_gain",
-      "pull_dominant",
-      "push_dominant",
-      "squat_dominant",
-      "under_60_min"
+      "functional",
+      "hiit",
+      "hotel_friendly",
+      "no_equipment",
+      "under_30_min"
     ],
-    "tip": "Keep dumbbells at shoulder height during goblet holds and presses—this locks the core and prevents lower-back compensation on heavy squats.",
-    "warmup": "4 min: 10 arm circles each direction, 10 cat-cows, 10 bodyweight squats, 10 glute bridges, 10 scapular push-ups",
+    "tip": "On mountain climbers, keep hips level and core braced—avoid hiking your hips up. If the pace feels too fast, slow down and prioritize control. Short, controlled mountain climbers beat sloppy speed.",
+    "warmup": "3 min: 10 arm circles each direction, 10 cat-cows, 10 bird-dogs (5 each side), 5 inchworms, 10 bodyweight squats",
     "exercises": [
       {
-        "name": "Dumbbell Goblet Squat",
-        "sets": "3",
-        "reps": "8",
-        "notes": "Hold one heavy dumbbell at chest, squat to parallel or lower, drive through heels. This teaches full-body tension and anchors the lower body."
+        "name": "Mountain Climber",
+        "sets": "5 rounds",
+        "reps": "35 sec work / 70 sec rest",
+        "notes": "Plank position, drive knees toward chest alternately. Keep hips steady and shoulders over wrists. Core stays tight throughout. Pace is moderate, not sprint speed."
       },
       {
-        "name": "Dumbbell Single-Arm Rows (Superset with Squat)",
-        "sets": "3",
-        "reps": "8 each side",
-        "notes": "Row one dumbbell to hip, keep torso stable and hips square. Builds unilateral strength and anti-rotation core stability."
+        "name": "Alternating Knee-to-Chest Lunge",
+        "sets": "5 rounds",
+        "reps": "40 sec work / 80 sec rest",
+        "notes": "Step forward into lunge, drive back knee up toward chest as you stand, then step opposite leg forward. Control the transition; this builds hip drive and balance."
       },
       {
-        "name": "Dumbbell Deadlift (Romanian Style)",
-        "sets": "3",
-        "reps": "8",
-        "notes": "Hinge from hips with slight knee bend, feel hamstring and glute engagement, return to standing. Do not round the spine."
-      },
-      {
-        "name": "Dumbbell Bench Press (Superset with Deadlift)",
-        "sets": "3",
-        "reps": "8",
-        "notes": "Press from chest, elbows at 45° angle, lower with control. Maintain neutral spine against the bench or floor."
-      },
-      {
-        "name": "Dumbbell Farmer Carry",
-        "sets": "2",
-        "reps": "40 meters each side",
-        "notes": "Heavy single-arm carry builds grip, core stability, and oblique strength. Walk slowly with loaded pause at top of each rep if needed."
+        "name": "Dead Bug",
+        "sets": "4 rounds",
+        "reps": "30 sec work / 60 sec rest",
+        "notes": "Lie on back, arms and legs extended toward ceiling. Lower opposite arm and leg together while maintaining lower-back contact with floor. Slow, deliberate reps. Finisher to stabilize core."
       }
     ],
     "exerciseText": "",
-    "cooldown": "5 min: quad stretch 30 sec each leg, hamstring fold 30 sec, spinal twist 20 sec each side, child's pose 30 sec",
-    "description": "A compound-first full-body strength session using four movement patterns to build total-body power and work capacity. Supersets pair upper and lower body to maximize efficiency for busy professionals training for strength and fat loss in 40 minutes."
+    "cooldown": "4 min: cat-cow 6 reps, child's pose 45 sec, standing forward fold 45 sec, quad stretch 30 sec each leg",
+    "description": "A 25-minute beginner HIIT hybrid pairing bodyweight compound movements with deliberate core holds to build full-body strength-endurance without equipment. This session blends push-pull-squat fundamentals in a high-rest format, making it ideal for busy professionals building fat-loss conditioning and movement quality simultaneously."
   },
   "meal": {
-    "id": "fe8c75c1-40c0-44a2-8f7f-614905f1db1a",
-    "title": "Date & Cashew Butter Energy Bites",
-    "description": "No-bake bites made from Medjool dates, cashew butter, and a pinch of cinnamon—pure carb and fat fuel in handheld form. Endurance athletes love these for reliable energy that's easy to digest 45 minutes before a long effort.",
-    "meal_type": "pre_workout",
-    "macro_profile": "high_carb",
+    "id": "daba18ce-28fa-43d7-965a-6a994f633354",
+    "title": "Ham, Cheese & Pretzel Lunch Box",
+    "description": "A no-cook, pack-and-go lunch box: ham, cheddar, pretzels, grapes and baby carrots.",
+    "meal_type": "lunch",
+    "macro_profile": "balanced",
     "difficulty": "easy",
-    "cuisine": "american",
-    "calories": 203,
-    "protein_g": 3,
-    "carbs_g": 39,
-    "fat_g": 6,
-    "fiber_g": 3,
-    "prep_minutes": 10,
+    "cuisine": "",
+    "calories": 486,
+    "protein_g": 30,
+    "carbs_g": 60,
+    "fat_g": 15,
+    "fiber_g": 0,
+    "prep_minutes": 5,
     "cook_minutes": 0,
     "ingredients": [
-      "8 Medjool dates",
-      "3 tbsp natural cashew butter",
-      "1/4 tsp ground cinnamon",
-      "pinch of sea salt"
+      "4 oz sliced deli ham",
+      "1 oz cheddar, cubed",
+      "1 oz hard pretzels",
+      "1 cup grapes",
+      "1 cup baby carrots"
     ],
-    "instructions": "1. Remove pits from dates and chop roughly.\n2. Blend or food-process dates and cashew butter until sticky and well combined.\n3. Fold in cinnamon and salt.\n4. Roll into 6 equal balls (approximately 2 bites per ball).\n5. Store in an airtight container in the fridge for up to 5 days.",
-    "tip": "Make a full batch on Sunday—grab one 30–45 minutes before any endurance session. Dates are nature's performance fuel; the natural sugars digest fast without the artificial taste of most energy gels.",
+    "instructions": "1. Pack everything into a divided container. Keep cold until lunch.",
+    "tip": "",
     "goal_affinity": [
-      "endurance",
-      "marathon",
-      "triathlon"
+      "general_fitness",
+      "endurance"
     ],
     "image_url": ""
   }
