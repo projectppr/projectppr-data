@@ -1,200 +1,164 @@
 {
   "date": "2026-12-20",
   "dateLabel": "Sunday, December 20, 2026",
-  "generatedAt": "2026-12-20T09:15:27.111Z",
+  "generatedAt": "2026-12-20T09:45:50.454Z",
   "articles": [
     {
-      "category": "HEART HEALTH",
-      "topic": "Blood pressure swings and mortality risk",
-      "headline": "Your Blood Pressure Bouncing Around Between Visits May Signal Real Danger",
-      "body": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. A study of 57,611 UK Biobank participants found that for every increase of one standard deviation in systolic blood pressure variability, the risk of death was 11% higher. The danger compounds if you have diabetes: those with prediabetes and high systolic blood pressure variability had a 62% higher risk of death than individuals with normal blood sugar and low systolic blood pressure variability. Your average reading alone doesn't capture the full picture.",
-      "takeaway": "Watch how your blood pressure changes between visits, not just the average. Stability matters more than you think, especially if you have metabolic risk factors.",
-      "source": "ScienceDaily",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-      "pexelsQuery": "blood pressure cuff measurement health check",
+      "category": "TRAINING",
+      "topic": "resistance training set volume diminishing returns",
+      "headline": "More Sets Aren't Always Better. Here's Where You Hit the Ceiling.",
+      "body": "New research shows that adding more sets each session gives you less bang for your buck the higher you go. For strength, you start hitting diminishing returns around 2 direct sets per exercise. For muscle size, the sweet spot is roughly 8 sets per session. After that, you're working harder without meaningful gains. This isn't permission to do less—it's permission to stop overthinking volume and focus on the sets that actually matter.",
+      "takeaway": "Quality beats quantity. Two hard sets beat ten lazy ones. Train smart, not just hard.",
+      "source": "Sports Medicine",
+      "sourceUrl": "https://mtntactical.com/knowledge/research-review-sets-per-session-have-diminishing-returns-especially-for-strength/",
+      "pexelsQuery": "woman lifting weights dumbbell strength training",
       "photo": {
-        "url": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Thirdman",
-        "photographerUrl": "https://www.pexels.com/@thirdman",
-        "photoPageUrl": "https://www.pexels.com/photo/a-healthcare-worker-measuring-a-patient-s-blood-pressure-using-a-sphygmomanometer-7659573/",
-        "avgColor": "#9D9997"
+        "url": "https://images.pexels.com/photos/29825226/pexels-photo-29825226.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/29825226/pexels-photo-29825226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "@marcuschanmedia | IG",
+        "photographerUrl": "https://www.pexels.com/@marcuschanmedia",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-lifting-weights-in-a-modern-gym-29825226/",
+        "avgColor": "#29272A"
+      }
+    },
+    {
+      "category": "WEIGHT MANAGEMENT",
+      "topic": "tirzepatide weight loss drug muscle strength training",
+      "headline": "If You're On a Weight-Loss Drug, Lifting Weights Just Got More Important",
+      "body": "New data from a 40-week trial shows people on tirzepatide lose about 50 pounds regardless of whether they lift. But here's the difference: those who added three strength sessions per week got stronger while losing weight. Those who didn't? Strength dropped 10% even as they shed pounds. You can lose fat and build strength at the same time—but only if you lift. The drug handles the weight. The weights handle your strength.",
+      "takeaway": "Resistance training preserves strength during pharmacological weight loss. Skip it and you get weak. Add it and you get stronger.",
+      "source": "Nature Medicine / University of Western Australia",
+      "sourceUrl": "https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss",
+      "pexelsQuery": "man doing resistance training bicep curl",
+      "photo": {
+        "url": "https://images.pexels.com/photos/6496092/pexels-photo-6496092.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/6496092/pexels-photo-6496092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Gustavo Fring",
+        "photographerUrl": "https://www.pexels.com/@gustavo-fring",
+        "photoPageUrl": "https://www.pexels.com/photo/man-in-black-shirt-working-out-6496092/",
+        "avgColor": "#B5AEA7"
       }
     },
     {
       "category": "NUTRITION",
-      "topic": "Ultra-processed meat and biological aging",
-      "headline": "Processed Deli Meat Ages Your DNA Faster. The Data Is Getting Harder to Ignore.",
-      "body": "A study published Dec. 9, 2026 analyzed 1,769 middle- and older-age U.S. adults and used five epigenetic clocks, which estimate biological age from chemical marks on DNA that affect gene expression. Higher intake of three ultra-processed categories—processed animal products (for example, deli meats, bacon, hot dogs), sugary beverages, and packaged savory snacks—was associated with a faster pace of epigenetic aging across multiple clocks. The good news: higher consumption of ultra-processed yogurt was associated with a slower pace of aging. Not all processed foods carry equal risk.",
-      "takeaway": "If you eat processed meats regularly, your biological age may be running faster than your calendar age. Swap bacon and deli meat for whole proteins.",
-      "source": "Virginia Tech News",
-      "sourceUrl": "https://news.vt.edu/articles/2026/12/clahs-ultra-processed-foods-aging.html",
-      "pexelsQuery": "deli meat sandwich processed food",
+      "topic": "protein supplementation resistance training muscle strength",
+      "headline": "Protein Alone Won't Build Muscle. Here's What Actually Does.",
+      "body": "A new meta-analysis confirms what experts have been saying: protein only helps if you're lifting. Without resistance training, extra protein does nothing. With training, it works—but only up to a point. The sweet spot is around 1.5 grams per kilogram of body weight per day. The truth is simpler than supplement companies want you to believe: strength training builds muscle. Protein supports it. Neither works alone.",
+      "takeaway": "Strength training is the foundation. Protein is the topping. You need both, but training matters more.",
+      "source": "Frontiers in Nutrition",
+      "sourceUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1946052/full",
+      "pexelsQuery": "protein shake powder nutrition supplement",
       "photo": {
-        "url": "https://images.pexels.com/photos/25048970/pexels-photo-25048970.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/25048970/pexels-photo-25048970.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Nano Erdozain",
-        "photographerUrl": "https://www.pexels.com/@nano-erdozain-120534369",
-        "photoPageUrl": "https://www.pexels.com/photo/close-up-of-a-sandwich-25048970/",
-        "avgColor": "#D18853"
+        "url": "https://images.pexels.com/photos/775030/pexels-photo-775030.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/775030/pexels-photo-775030.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Element5 Digital",
+        "photographerUrl": "https://www.pexels.com/@element5",
+        "photoPageUrl": "https://www.pexels.com/photo/mason-jar-with-shake-and-straw-775030/",
+        "avgColor": "#A1887A"
       }
     },
     {
-      "category": "TRAINING",
-      "topic": "Resistance volume and muscle growth limits",
-      "headline": "Doubling Your Lifting Volume Won't Double Your Gains. Here's Why.",
-      "body": "A large abrupt increase in weekly resistance training volume (+120%) did not attenuate muscle hypertrophy relative to a modest increase (+20%) in resistance-trained individuals, and most acute and chronic molecular markers assessed likewise did not differ significantly between protocols. This suggests that after a certain point, piling on more sets hits a diminishing return. The relationship between training volume and hypertrophy appears to follow a pattern of diminishing returns. Increasing weekly sets can produce additional muscle growth, but each additional set tends to contribute progressively less. Smart programming beats raw volume.",
-      "takeaway": "Focus on progressive tension and consistency over radical volume increases. More sets eventually stop paying dividends.",
-      "source": "Journal of Applied Physiology",
-      "sourceUrl": "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00284.2026",
-      "pexelsQuery": "dumbbell weight training resistance gym",
-      "product": {
-        "id": "str-002",
-        "name": "Bowflex SelectTech 552 Dumbbells",
-        "brand": "Bowflex",
-        "asin": "B0FRNG2N5H",
-        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
-        "category": "strength",
-        "price_range": "$$$",
-        "keywords": [
-          "strength",
-          "weights",
-          "dumbbells",
-          "home gym",
-          "resistance training",
-          "muscle",
-          "lifting"
-        ],
-        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
-      },
+      "category": "HYDRATION",
+      "topic": "2% dehydration exercise performance basketball skill",
+      "headline": "Just 2% Dehydrated? Your Performance Takes a Hit You'll Actually Feel.",
+      "body": "A new review of basketball studies shows that losing just 2% of body weight through sweat slows your sprints and makes you miss shots. By 3% loss, your strength drops measurably. By 4%, you're looking at a 20% performance drop. The worst part: you might not feel that thirsty. Your brain lags behind your body's actual hydration status. The fix is simple: drink before you're thirsty, especially in hard training. Two percent sounds small until you're the one who can't execute.",
+      "takeaway": "Thirst is a lagging indicator. Drink strategically throughout training, not when you feel parched.",
+      "source": "Scienmag",
+      "sourceUrl": "https://scienmag.com/basketball-review-finds-2-dehydration-can-slow-skills-and-sprints/",
+      "pexelsQuery": "athlete drinking water hydration bottle exercise",
       "photo": {
-        "url": "https://images.pexels.com/photos/4720769/pexels-photo-4720769.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/4720769/pexels-photo-4720769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Ketut Subiyanto",
-        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
-        "photoPageUrl": "https://www.pexels.com/photo/man-in-blue-tank-top-exercising-with-a-dumbbell-4720769/",
-        "avgColor": "#51482C"
-      }
-    },
-    {
-      "category": "MENTAL PERFORMANCE",
-      "topic": "Mindfulness interventions for perceived stress",
-      "headline": "Mindfulness Actually Cuts Stress in Busy Adults. New 2026 Data Proves It Works.",
-      "body": "A 2026 systematic review of 17 randomised trials involving 1,641 adults found that mindfulness-based interventions were associated with lower perceived stress. Rajan, Kumar and colleagues analysed 17 randomised controlled trials involving 1,641 non-clinical adults. Their findings showed that participants who took part in mindfulness-based interventions reported significantly lower perceived stress after the interventions than those in the control groups. This matters for your brain and your body. Regular practice works best for professionals managing competing demands.",
-      "takeaway": "Start a daily practice, even 5-10 minutes. The evidence shows mindfulness genuinely reduces how stressed you feel, not just how you think about stress.",
-      "source": "Cambridge Network / npj Mental Health Research",
-      "sourceUrl": "https://www.cambridgenetwork.co.uk/news/new-2026-research-can-mindfulness-help-us-manage-everyday-stress",
-      "pexelsQuery": "meditation mindfulness person sitting calm",
-      "photo": {
-        "url": "https://images.pexels.com/photos/14252501/pexels-photo-14252501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/14252501/pexels-photo-14252501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Hatice Baran",
-        "photographerUrl": "https://www.pexels.com/@hatice-baran-153179658",
-        "photoPageUrl": "https://www.pexels.com/photo/a-back-view-of-a-woman-meditating-at-the-park-14252501/",
-        "avgColor": "#B0B4A5"
+        "url": "https://images.pexels.com/photos/3930993/pexels-photo-3930993.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3930993/pexels-photo-3930993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Andrea Piacquadio",
+        "photographerUrl": "https://www.pexels.com/@olly",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-standing-near-the-window-while-drinking-water-3930993/",
+        "avgColor": "#919290"
       }
     }
   ],
   "quote": {
-    "text": "Exercise is the closest thing we have to a miracle drug.",
-    "author": "Dr. Chip Witherspoon",
-    "context": "Family medicine physician at Lexington Family Practice, discussing longevity and healthspan."
+    "text": "Strength does not come from winning. Your struggles develop your strengths. When you go through hardships and decide not to surrender, that is strength.",
+    "author": "Arnold Schwarzenegger",
+    "context": "Seven-time Mr. Olympia and legendary strength athlete on building real resilience."
   },
   "workout": {
-    "id": "07f2031e-cc6f-43ae-8875-229fa408fe58",
+    "id": "34bff3c8-6b8e-4d88-ba5b-0bcc80f185f1",
     "todayType": "RECOVERY",
     "type": "RECOVERY",
     "sport": "recovery",
-    "workoutType": "mobility",
-    "title": "Hip & Ankle Unlock: Deep Opener Flow for Endurance Athletes",
-    "difficulty": "Intermediate",
-    "duration": "40 min",
-    "equipment": [],
-    "trainingZone": "z1",
-    "tags": [
-      "full_body",
-      "functional",
-      "joint_friendly",
-      "low_impact",
-      "mobility_focused",
-      "no_equipment",
-      "under_60_min"
+    "workoutType": "recovery",
+    "title": "Reset and Release: Full-Body Tension Flow",
+    "difficulty": "Beginner",
+    "duration": "25 min",
+    "equipment": [
+      "yoga mat or soft surface",
+      "foam roller (optional)"
     ],
-    "tip": "Breathe into the deepest point of each stretch for 3–4 full breath cycles; tension releases only when the nervous system feels safe. Never force depth—meet your body where it is today.",
-    "warmup": "3 min: 5 slow cat-cow cycles, 10 arm swings, 8 leg swings forward-back each leg, 5 bodyweight squats",
+    "trainingZone": "mixed",
+    "tags": [],
+    "tip": "",
+    "warmup": "Start with two minutes of slow, natural breathing lying on your back. Let your shoulders drop, soften your jaw, and take five long exhales. Then roll slowly to one side and move into a seated position before beginning.",
     "exercises": [
       {
-        "name": "90/90 Hip External Rotation Hold",
-        "sets": "2",
-        "reps": "45 sec each side",
-        "notes": "Seated, front leg bent at 90° hip and knee, back leg internally rotated. Fold forward gently. This opens the piriformis and addresses glute tightness from running. Common in runners with IT band issues."
-      },
-      {
-        "name": "Deep Squat Hold with Shoulder Opener",
-        "sets": "2",
-        "reps": "60 sec each",
-        "notes": "Feet shoulder-width, sink into a deep squat. On rep 1, interlace hands and pull them over your head. On rep 2, press hands into ground and lift hips slightly higher. Addresses ankle mobility and thoracic extension simultaneously."
-      },
-      {
-        "name": "Pigeon Pose Progression",
-        "sets": "2",
-        "reps": "90 sec each side",
-        "notes": "Front leg flexed at 90°, slowly fold forward. If accessible, walk hands forward. Critical for hip external rotators and glute activation. Endurance athletes often have tight outer hips from unilateral leg drive."
-      },
-      {
-        "name": "Lizard Pose & Hip Flexor Stretch Combo",
-        "sets": "2",
-        "reps": "45 sec each side (15 sec lizard, 30 sec hip flexor)",
-        "notes": "Lizard: low lunge, forearms on ground, sink hips forward. Follow with rear-foot elevated half-split to hit hip flexors. Essential after running to restore anterior chain length and reduce anterior pelvic tilt."
-      },
-      {
-        "name": "Supine Spinal Twist with Hip Opening",
-        "sets": "2",
-        "reps": "60 sec each side",
-        "notes": "Lie supine, one knee to chest then cross body. Keep shoulders flat. This decompresses lumbar spine while opening external hip rotators. Perfect post-brick or post-long-run."
-      },
-      {
-        "name": "Supported Child's Pose Breathwork",
+        "name": "Seated Neck and Shoulder Release",
         "sets": "1",
-        "reps": "90 sec",
-        "notes": "Forehead on block or pillow, arms extended. Breathe into rib cage and mid-back. Activates parasympathetic nervous system, signals recovery to body. Hold longer than feels necessary."
+        "reps": "5 slow circles each direction",
+        "notes": "Sit cross-legged or in a chair. Drop one ear toward your shoulder, pause for three breaths, then slowly circle your chin toward your chest and to the other side. Keep it slow and deliberate. This is not a stretch competition."
+      },
+      {
+        "name": "Cat-Cow Spinal Flow",
+        "sets": "3",
+        "reps": "10 breath-linked reps",
+        "notes": "On all fours, inhale to arch (cow), exhale to round (cat). Let your breath control the pace. If your wrists are sensitive, make fists or come down to forearms."
+      },
+      {
+        "name": "Thread-the-Needle Thoracic Rotation",
+        "sets": "2",
+        "reps": "8 each side",
+        "notes": "From all fours, slide one arm under your body along the floor, rotating your upper back. Follow your hand with your eyes. Hold the end position for two counts. Keep your hips stacked over your knees."
+      },
+      {
+        "name": "Low Lunge Hip Flexor Hold",
+        "sets": "1",
+        "reps": "60 seconds each side",
+        "notes": "From a kneeling lunge, shift your hips forward gently until you feel a stretch at the front of the back hip. Keep your front knee stacked over your ankle. This is your desk-job antidote. Breathe into the tightness."
+      },
+      {
+        "name": "Supine Figure-Four Glute Stretch",
+        "sets": "1",
+        "reps": "90 seconds each side",
+        "notes": "Lie on your back, cross one ankle over the opposite knee, and draw both legs toward your chest. Thread your hands around the back of the uncrossed thigh. If you feel it in the outer hip or glute, you are in the right place."
+      },
+      {
+        "name": "Legs-Up-the-Wall or Supported Bridge Hold",
+        "sets": "1",
+        "reps": "3 minutes",
+        "notes": "Lie on your back and either rest your legs straight up a wall, or gently lift your hips into a passive bridge and hold softly. Focus on slow nasal breathing. This is your reset, not an exercise."
       }
     ],
     "exerciseText": "",
-    "cooldown": "2 min: gentle neck rolls, 5 shoulder shrugs, conscious breath observation",
-    "description": "This 40-minute mobility sequence targets hip external rotation, ankle dorsiflexion, and deep squat positioning—restrictions created by repetitive running and cycling. Ideal for marathon and triathlon athletes, this flowing practice restores stride efficiency and reduces compensatory knee stress. Each position is held and breathed into, promoting parasympathetic activation while building functional range."
+    "cooldown": "Finish flat on your back in a relaxed position for two to three minutes. Close your eyes, breathe naturally, and let your nervous system absorb the work. You can roll your feet out, turn your palms up, and do nothing at all.",
+    "description": "Warmup: Start with two minutes of slow, natural breathing lying on your back. Let your shoulders drop, soften your jaw, and take five long exhales. Then roll slowly to one side and move into a seated position before beginning. Seated Neck and Shoulder Release: 1 sets x 5 slow circles each direction — Sit cross-legged or in a chair. Drop one ear toward your shoulder, pause for three breaths, then slowly circle your chin toward your chest and to the other side. Keep it slow and deliberate. This is not a stretch competition. Cat-Cow Spinal Flow: 3 sets x 10 breath-linked reps — On all fours, inhale to arch (cow), exhale to round (cat). Let your breath control the pace. If your wrists are sensitive, make fists or come down to forearms. Thread-the-Needle Thoracic Rotation: 2 sets x 8 each side — From all fours, slide one arm under your body along the floor, rotating your upper back. Follow your hand with your eyes. Hold the end position for two counts. Keep your hips stacked over your knees. Low Lunge Hip Flexor Hold: 1 sets x 60 seconds each side — From a kneeling lunge, shift your hips forward gently until you feel a stretch at the front of the back hip. Keep your front knee stacked over your ankle. This is your desk-job antidote. Breathe into the tightness. Supine Figure-Four Glute Stretch: 1 sets x 90 seconds each side — Lie on your back, cross one ankle over the opposite knee, and draw both legs toward your chest. Thread your hands around the back of the uncrossed thigh. If you feel it in the outer hip or glute, you are in the right place. Legs-Up-the-Wall or Supported Bridge Hold: 1 sets x 3 minutes — Lie on your back and either rest your legs straight up a wall, or gently lift your hips into a passive bridge and hold softly. Focus on slow nasal breathing. This is your reset, not an exercise. Cooldown: Finish flat on your back in a relaxed position for two to three minutes. Close your eyes, breathe naturally, and let your nervous system absorb the work. You can roll your feet out, turn your palms up, and do nothing at all."
   },
   "meal": {
-    "id": "e0e13450-d980-4510-823a-d46b38e4eaa4",
-    "title": "Cod & Potato Hash with Dill",
-    "description": "A hearty, carb-driven dinner that combines lean white fish with starchy potatoes for sustained energy storage before endurance events. The quick-digesting carbs refill glycogen while omega-3s support recovery.",
-    "meal_type": "dinner",
-    "macro_profile": "high_carb",
+    "id": "efb9898b-7a32-4c52-a799-a93409bcfc41",
+    "title": "Seared Tuna and Edamame Rice Bowl",
+    "description": "Canned solid albacore works just as well as fresh for this bowl on a busy weekday. Keep a few cans in your pantry and this goes from zero to done in under ten minutes.",
+    "meal_type": "lunch",
+    "macro_profile": "high_protein",
     "difficulty": "easy",
-    "cuisine": "american",
-    "calories": 422,
-    "protein_g": 32,
-    "carbs_g": 41,
-    "fat_g": 15,
-    "fiber_g": 4,
-    "prep_minutes": 10,
-    "cook_minutes": 20,
-    "ingredients": [
-      "150g cod fillet",
-      "200g diced potatoes",
-      "1 cup diced bell peppers",
-      "1 tbsp olive oil",
-      "1 tsp fresh dill",
-      "½ tsp salt",
-      "Lemon juice",
-      "Black pepper"
-    ],
-    "instructions": "1. Heat olive oil in a large skillet over medium-high heat.\n2. Add diced potatoes and cook for 8–10 minutes until starting to soften and brown.\n3. Add bell peppers and cook for 3 more minutes.\n4. Push vegetables to the side and add cod fillet; cook for 6–8 minutes until opaque.\n5. Break cod into chunks, mix with vegetables, and season with salt, pepper, dill, and lemon juice.\n6. Serve hot.",
-    "tip": "Prep the potatoes and peppers the night before and store in the fridge. This meal is glycogen-loading friendly—perfect the night before a long training run or race.",
-    "goal_affinity": [
-      "endurance",
-      "recovery"
-    ],
+    "cuisine": "",
+    "calories": 520,
+    "protein_g": 46,
+    "carbs_g": 42,
+    "fat_g": 14,
+    "fiber_g": 0,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "ingredients": [],
+    "instructions": "Ingredients:\n2 sushi-grade or canned solid albacore tuna steaks (6 oz total) OR 2 cans solid white albacore tuna in water, drained\n1 cup cooked brown rice or jasmine rice\n1/2 cup shelled edamame (frozen and thawed)\n1/4 cucumber, thinly sliced\n1/4 avocado, sliced\n2 tbsp low-sodium soy sauce or tamari\n1 tsp sesame oil\n1 tsp rice vinegar\n1/2 tsp grated ginger (fresh or jarred)\n1 tsp sesame seeds\nOptional: red pepper flakes, sliced green onion\n\nInstructions:\n1. If using fresh tuna: pat dry and season lightly with salt. Heat a dry skillet over high heat, sear tuna 60 to 90 seconds per side until just opaque on the outside. Slice. If using canned tuna: drain well and flake. 2. Whisk together soy sauce, sesame oil, rice vinegar, and ginger in a small bowl to make the dressing. 3. Build the bowl: rice on the bottom, then tuna, edamame, cucumber, and avocado arranged on top. 4. Drizzle dressing over everything, finish with sesame seeds and optional toppings.",
+    "tip": "",
+    "goal_affinity": [],
     "image_url": ""
   }
 }
