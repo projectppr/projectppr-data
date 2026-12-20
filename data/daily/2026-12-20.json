@@ -1,55 +1,130 @@
 {
   "date": "2026-12-20",
   "dateLabel": "Sunday, December 20, 2026",
-  "generatedAt": "2026-12-20T11:02:04.125Z",
+  "generatedAt": "2026-12-20T19:48:12.930Z",
   "articles": [
     {
       "category": "STRESS",
-      "topic": "Ashwagandha cuts cortisol in chronic stress",
-      "headline": "One Herb Drops Stress Hormone 28% in 60 Days",
-      "body": "New research proves what stressed-out professionals have been searching for: a measurable way to shift your biology. A double-blind trial found adults taking 300mg of high-concentration Ashwagandha extract twice daily for two months reduced serum cortisol by 27.9% and saw real improvements in anxiety and sleep quality. This isn't feeling better on the surface—it's actual hormone change. The effect stayed stable at follow-up. For busy people battling chronic stress, this suggests adaptogens can legitimately reset your stress physiology when nothing else sticks.",
-      "takeaway": "If chronic stress is your constant state, standardized Ashwagandha at 300mg twice daily for 60 days can produce measurable cortisol reduction—not just perceived relief.",
-      "source": "Future Integrative Medicine, 2026",
-      "sourceUrl": "https://www.xiahepublishing.com/m/2835-6357/FIM-2025-00062",
-      "pexelsQuery": "ashwagandha supplement root powder",
+      "topic": "Exercise reduces anxiety in older adults",
+      "headline": "Move More, Stress Less. Here's the Data on Exercise and Anxiety.",
+      "body": "New research from December 2026 confirms what millions already suspect: regular exercise cuts anxiety in older adults. A systematic review of meta-analyses found that aerobic exercise, resistance training, and even mind-body work like Tai Chi all reduce anxiety symptoms meaningfully. The best part? You don't need hours at the gym. Even moderate intensity, done 3-4 times per week, moves the needle. Your nervous system responds to consistency, not perfection.",
+      "takeaway": "Any form of regular movement—walking, lifting, yoga—proven to reduce anxiety in adults 60 and older. The effect size was moderate to substantial across all exercise types.",
+      "source": "Frontiers in Psychiatry",
+      "sourceUrl": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1998251/full",
+      "pexelsQuery": "older adult exercising in gym class",
       "product": {
-        "id": "sup-004",
-        "name": "Pure Encapsulations Magnesium Glycinate",
-        "brand": "Pure Encapsulations",
-        "asin": "B0058HWV9S",
-        "url": "https://www.amazon.com/dp/B0058HWV9S?tag=chrisolson04-20",
-        "category": "supplements",
+        "id": "book-005",
+        "name": "How Bad Do You Want It - Matt Fitzgerald Audiobook",
+        "brand": "Matt Fitzgerald",
+        "asin": "B01B6KWGFE",
+        "url": "https://www.amazon.com/dp/B01B6KWGFE?tag=chrisolson04-20",
+        "category": "books",
         "price_range": "$$",
         "keywords": [
-          "sleep",
-          "magnesium",
-          "recovery",
-          "muscle cramps",
-          "relaxation",
-          "insomnia",
-          "stress",
-          "supplement"
+          "mental toughness",
+          "endurance",
+          "running",
+          "triathlon",
+          "mindset",
+          "book",
+          "audiobook",
+          "performance"
         ],
-        "blurb": "The most underused sleep and recovery tool. Most athletes are deficient."
+        "blurb": "The psychology of champions. Why mental fitness is the real limiter."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/17820736/pexels-photo-17820736.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/17820736/pexels-photo-17820736.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Jonathan Borba",
-        "photographerUrl": "https://www.pexels.com/@jonathanborba",
-        "photoPageUrl": "https://www.pexels.com/photo/container-of-capsule-pills-17820736/",
-        "avgColor": "#C42687"
+        "url": "https://images.pexels.com/photos/7927790/pexels-photo-7927790.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7927790/pexels-photo-7927790.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ron Lach",
+        "photographerUrl": "https://www.pexels.com/@ron-lach",
+        "photoPageUrl": "https://www.pexels.com/photo/a-woman-in-pink-leotards-7927790/",
+        "avgColor": "#C7B9B8"
       }
     },
     {
       "category": "TRAINING",
-      "topic": "Brain circuit unlocks endurance training gains",
-      "headline": "Scientists Found the Hidden Engine Behind Your Aerobic Gains",
-      "body": "Your brain holds a secret your workouts depend on. Researchers discovered that activating specific ventromedial hypothalamus neurons enhanced endurance benefits while silencing them stalled improvements entirely. The neurons became progressively more active as training continued, then stimulation alone mimicked certain exercise benefits. This means your nervous system is working just as hard as your muscles during aerobic training. Weak endurance response? The issue might be neural, not muscular. This reframes how coaches think about training progression—it's not just about the work. It's about wiring your brain to adapt.",
-      "takeaway": "Consistent aerobic training teaches your brain to adapt through progressively stronger neural signals; your nervous system is the limiter if gains plateau.",
-      "source": "Research published December 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
-      "pexelsQuery": "runner athlete training outdoors cardio",
+      "topic": "Twice-weekly resistance training perimenopause women",
+      "headline": "Two Workouts a Week Transform Your Strength in Perimenopause",
+      "body": "New data from December 2026 shows what matters during perimenopause: modest resistance training twice per week built meaningful muscle and strength. In a 12-week trial, women gained about 1 kilogram of lean body mass, 55 kg more leg press strength, and 8 kg more chest press strength than controls. That's not trivial. The science is clear: your body still responds to load. You don't need extreme volume. Consistency and intention do the heavy lifting.",
+      "takeaway": "Twice-weekly moderate-load resistance training during perimenopause increased lean body mass by 1 kg and significant strength gains across tested movements.",
+      "source": "Women in Sport and Physical Activity Journal",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-resistance-week-strength-body-mass.html",
+      "pexelsQuery": "woman lifting weights in gym",
+      "product": {
+        "id": "str-002",
+        "name": "Bowflex SelectTech 552 Dumbbells",
+        "brand": "Bowflex",
+        "asin": "B0FRNG2N5H",
+        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$$$",
+        "keywords": [
+          "strength",
+          "weights",
+          "dumbbells",
+          "home gym",
+          "resistance training",
+          "muscle",
+          "lifting"
+        ],
+        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/7697821/pexels-photo-7697821.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7697821/pexels-photo-7697821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Mikhail Nilov",
+        "photographerUrl": "https://www.pexels.com/@mikhail-nilov",
+        "photoPageUrl": "https://www.pexels.com/photo/a-woman-in-black-crop-top-lifting-a-dumbbell-7697821/",
+        "avgColor": "#52412F"
+      }
+    },
+    {
+      "category": "WEIGHT MANAGEMENT",
+      "topic": "Gut bacteria and obesity genetic risk interaction",
+      "headline": "Your Gut Bacteria May Be the Missing Link in Weight Control",
+      "body": "December 9, 2026 brought large-scale proof that your microbiome matters for weight. A study of 3,283 adults found 48 specific bacterial groups were less abundant in people carrying higher weight. These bacteria support 35 metabolic functions linked to weight management. The breakthrough: genetic risk for obesity can be modified by which bacteria colonize your gut. This isn't about one magic bacteria—it's about diversity and function. Diet shapes microbiota. Microbiota shapes how your body uses food.",
+      "takeaway": "Specific gut bacterial groups produce compounds that support weight management. Their absence correlated with higher weight and reduced production of butyrate, serotonin, and dopamine.",
+      "source": "Frontiers in Microbiology",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/16/3423048/0/en/digbi-health-publishes-large-scale-study-linking-gut-microbiome-and-genetic-risk-to-obesity-advancing-precision-biology-based-chronic-disease-care.html",
+      "pexelsQuery": "gut bacteria microscope scientific",
+      "product": {
+        "id": "nut-001",
+        "name": "Skratch Labs Hydration Mix",
+        "brand": "Skratch Labs",
+        "asin": "B075NDRY1C",
+        "url": "https://www.amazon.com/dp/B075NDRY1C?tag=chrisolson04-20",
+        "category": "nutrition",
+        "price_range": "$$",
+        "keywords": [
+          "hydration",
+          "electrolytes",
+          "running",
+          "cycling",
+          "triathlon",
+          "endurance",
+          "sports drink",
+          "fueling"
+        ],
+        "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/8979011/pexels-photo-8979011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8979011/pexels-photo-8979011.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "turek",
+        "photographerUrl": "https://www.pexels.com/@turek3024",
+        "photoPageUrl": "https://www.pexels.com/photo/a-microscopic-image-of-a-microorganism-8979011/",
+        "avgColor": "#826B5D"
+      }
+    },
+    {
+      "category": "WEARABLES & TECH",
+      "topic": "Smartwatch continuous monitoring prediabetes detection",
+      "headline": "Your Smartwatch Just Got Smarter About Your Metabolic Health",
+      "body": "Researchers are building algorithms that use your smartwatch to flag prediabetes risk before blood tests catch it. The NIH is studying how continuous data—heart rate, heart rate variability, activity patterns, sleep—can predict metabolic dysfunction. Consumer wearables now collect clinical-grade information. What matters: wearing it consistently and understanding that data only matters if you act on trends. Your wrist is becoming your first line of defense. The technology works. Adoption depends on you.",
+      "takeaway": "Smartwatches collecting continuous heart rate, activity, and sleep data can alert users to metabolic risk signs like prediabetes before traditional screening.",
+      "source": "NIH News in Health",
+      "sourceUrl": "https://newsinhealth.nih.gov/2026/11/wearable-tech",
+      "pexelsQuery": "smartwatch wearable technology fitness",
       "product": {
         "id": "watch-001",
         "name": "Garmin Forerunner 255",
@@ -72,191 +147,115 @@
         "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/260044/pexels-photo-260044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/260044/pexels-photo-260044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Pixabay",
-        "photographerUrl": "https://www.pexels.com/@pixabay",
-        "photoPageUrl": "https://www.pexels.com/photo/person-stands-on-wooden-platform-260044/",
-        "avgColor": "#636161"
-      }
-    },
-    {
-      "category": "NUTRITION",
-      "topic": "Protein timing window is wider than you thought",
-      "headline": "The Two-Hour Anabolic Window Is Real—and More Forgiving Than Ever",
-      "body": "If you've been sprinting to protein within 30 minutes of your workout, you can relax. A 2026 meta-analysis found athletes who consumed protein within two hours of training built more muscle mass than delayed intake. The window is far more permissive than the old strict protocols demanded. Daily protein totals ranging from 1.2 to 2.4 grams per kilogram of body weight all showed similar results. This changes everything for people with actual lives—you don't need that shake immediately. You need the protein consumed consistently throughout the day, strategically placed around your training, not panicked down immediately after.",
-      "takeaway": "You have two hours post-workout to consume protein; the strict 30-minute window was outdated—daily totals matter more than timing perfection.",
-      "source": "Sports Nutrition Research, July 2026",
-      "sourceUrl": "https://360sportnews.com/sports-nutrition-research-news-key-studies-shaping-athletic-performance-science/",
-      "pexelsQuery": "protein shake post workout recovery drink",
-      "product": {
-        "id": "nut-002",
-        "name": "Maurten Gel 100 - 12 Pack",
-        "brand": "Maurten",
-        "asin": "B07H319S3V",
-        "url": "https://www.amazon.com/dp/B07H319S3V?tag=chrisolson04-20",
-        "category": "nutrition",
-        "price_range": "$$$",
-        "keywords": [
-          "running",
-          "marathon",
-          "race nutrition",
-          "gel",
-          "energy",
-          "carbohydrates",
-          "fueling",
-          "endurance",
-          "triathlon"
-        ],
-        "blurb": "What the elites use at race distance. Clean fuel that actually works at pace."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/4557152/pexels-photo-4557152.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/4557152/pexels-photo-4557152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Ylanite Koppens",
-        "photographerUrl": "https://www.pexels.com/@nietjuhart",
-        "photoPageUrl": "https://www.pexels.com/photo/white-disposable-cup-with-transparent-straw-4557152/",
-        "avgColor": "#F7566A"
-      }
-    },
-    {
-      "category": "RECOVERY",
-      "topic": "Collagen peptides strengthen tendons measurably",
-      "headline": "Specific Collagen Peptides Made Tendons 10% Thicker in 12 Weeks",
-      "body": "If your knees or shoulders have felt fragile, there's now structural evidence that targeting connective tissue works. Studies show that specific collagen peptides combined with training increased Achilles tendon cross-sectional area by 9.84% compared to placebo. The best results came at higher doses (15 grams daily) paired with vitamin C taken 45–60 minutes before loading. The tendon actually remodeled under your eyes. What matters: collagen alone doesn't do this. The loading stimulus must happen when collagen and vitamin C are circulating. Take it, then train. Skip the training, and nothing changes structurally.",
-      "takeaway": "Take 15g collagen peptides with vitamin C 45–60 minutes before hard training; tendons measurably thicken over 12 weeks only when combined with loading.",
-      "source": "Frontiers in Medicine, August 2026",
-      "sourceUrl": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1891011/full",
-      "pexelsQuery": "collagen supplement pill capsule",
-      "product": {
-        "id": "sup-002",
-        "name": "Nordic Naturals Omega-3 Fish Oil",
-        "brand": "Nordic Naturals",
-        "asin": "B002CQU564",
-        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "fish oil",
-          "omega-3",
-          "heart health",
-          "brain health",
-          "inflammation",
-          "supplement",
-          "DHA",
-          "EPA",
-          "recovery"
-        ],
-        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/7904435/pexels-photo-7904435.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/7904435/pexels-photo-7904435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Anna Tarazevich",
-        "photographerUrl": "https://www.pexels.com/@anntarazevich",
-        "photoPageUrl": "https://www.pexels.com/photo/close-up-shot-of-medication-capsules-7904435/",
-        "avgColor": "#D4CECE"
+        "url": "https://images.pexels.com/photos/5038788/pexels-photo-5038788.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/5038788/pexels-photo-5038788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ketut Subiyanto",
+        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
+        "photoPageUrl": "https://www.pexels.com/photo/man-checking-his-smart-watch-5038788/",
+        "avgColor": "#5E604E"
       }
     }
   ],
   "quote": {
-    "text": "Strength does not come from winning. Your struggles develop your strengths. When you go through hardships and decide not to surrender, that is strength.",
-    "author": "Arnold Schwarzenegger",
-    "context": "Seven-time Mr. Olympia and actor who built his physique through brutal training discipline"
+    "text": "Discipline is the bridge between goals and accomplishment.",
+    "author": "Jim Rohn",
+    "context": "Entrepreneur and motivational speaker known for personal development philosophy."
   },
   "workout": {
-    "id": "8b3df1fb-82c2-4248-bf05-fa1433f6370d",
+    "id": "07f2031e-cc6f-43ae-8875-229fa408fe58",
     "todayType": "RECOVERY",
     "type": "RECOVERY",
     "sport": "recovery",
     "workoutType": "mobility",
-    "title": "Supine Mobility Flow: Hips, Shoulders & Spine",
-    "difficulty": "Beginner",
-    "duration": "25 min",
-    "equipment": [
-      "yoga_mat"
-    ],
+    "title": "Hip & Ankle Unlock: Deep Opener Flow for Endurance Athletes",
+    "difficulty": "Intermediate",
+    "duration": "40 min",
+    "equipment": [],
     "trainingZone": "z1",
     "tags": [
-      "beginner_friendly",
       "full_body",
-      "indoor",
+      "functional",
       "joint_friendly",
       "low_impact",
-      "minimal_equipment",
       "mobility_focused",
-      "senior_friendly",
-      "under_30_min"
+      "no_equipment",
+      "under_60_min"
     ],
-    "tip": "Move slowly and breathe deeply—never force range of motion. If you feel sharp pain, back off immediately. Recovery mobility should feel like relief, not effort. Exhale as you sink deeper into each position.",
-    "warmup": "2 min: 5 cat-cows, 5 thread-the-needle flows each side, 5 gentle spinal twists supine",
+    "tip": "Breathe into the deepest point of each stretch for 3–4 full breath cycles; tension releases only when the nervous system feels safe. Never force depth—meet your body where it is today.",
+    "warmup": "3 min: 5 slow cat-cow cycles, 10 arm swings, 8 leg swings forward-back each leg, 5 bodyweight squats",
     "exercises": [
       {
-        "name": "Supine Figure-Four Hip Stretch",
+        "name": "90/90 Hip External Rotation Hold",
         "sets": "2",
         "reps": "45 sec each side",
-        "notes": "Lie on back, cross right ankle over left knee, gently pull left knee toward chest. Keep lower back flat on mat. Breathe into the stretch—this targets the glute and piriformis after lower-body training."
+        "notes": "Seated, front leg bent at 90° hip and knee, back leg internally rotated. Fold forward gently. This opens the piriformis and addresses glute tightness from running. Common in runners with IT band issues."
       },
       {
-        "name": "Reclined Spinal Twist",
+        "name": "Deep Squat Hold with Shoulder Opener",
         "sets": "2",
-        "reps": "45 sec each side",
-        "notes": "Lie on back with knees bent, drop both knees to the right, extend arms in T-position. Keep shoulders relaxed against mat. Restores mobility after running or hard strength sessions."
+        "reps": "60 sec each",
+        "notes": "Feet shoulder-width, sink into a deep squat. On rep 1, interlace hands and pull them over your head. On rep 2, press hands into ground and lift hips slightly higher. Addresses ankle mobility and thoracic extension simultaneously."
       },
       {
-        "name": "90-90 Hip External Rotation Flow",
+        "name": "Pigeon Pose Progression",
         "sets": "2",
-        "reps": "30 sec each side",
-        "notes": "Lie on back, hip and knee at 90 degrees, gently guide the knee toward your chest while rotating through the hip. Excellent for runners and lifters."
+        "reps": "90 sec each side",
+        "notes": "Front leg flexed at 90°, slowly fold forward. If accessible, walk hands forward. Critical for hip external rotators and glute activation. Endurance athletes often have tight outer hips from unilateral leg drive."
       },
       {
-        "name": "Supine Shoulder Stretch & Rotation",
+        "name": "Lizard Pose & Hip Flexor Stretch Combo",
         "sets": "2",
-        "reps": "30 sec each arm",
-        "notes": "Lie on back, extend one arm across your body at shoulder height, use opposite hand to gently depress the shoulder. Opens the chest and rear shoulder after pressing movements."
+        "reps": "45 sec each side (15 sec lizard, 30 sec hip flexor)",
+        "notes": "Lizard: low lunge, forearms on ground, sink hips forward. Follow with rear-foot elevated half-split to hit hip flexors. Essential after running to restore anterior chain length and reduce anterior pelvic tilt."
       },
       {
-        "name": "Dead Bug Flow (Slow & Controlled)",
+        "name": "Supine Spinal Twist with Hip Opening",
+        "sets": "2",
+        "reps": "60 sec each side",
+        "notes": "Lie supine, one knee to chest then cross body. Keep shoulders flat. This decompresses lumbar spine while opening external hip rotators. Perfect post-brick or post-long-run."
+      },
+      {
+        "name": "Supported Child's Pose Breathwork",
         "sets": "1",
-        "reps": "8 reps each side",
-        "notes": "Lie on back, arms extended toward ceiling, knees bent at 90 degrees. Slowly lower opposite arm and leg toward the floor without touching, return. Move deliberately—this is mobility, not strength."
+        "reps": "90 sec",
+        "notes": "Forehead on block or pillow, arms extended. Breathe into rib cage and mid-back. Activates parasympathetic nervous system, signals recovery to body. Hold longer than feels necessary."
       }
     ],
     "exerciseText": "",
-    "cooldown": "Supine breathing position (knees bent, feet flat) for 2 minutes, focus on 5-second inhales and 7-second exhales to activate parasympathetic nervous system",
-    "description": "A 25-minute guided mobility session performed on your back and side, targeting the hips, shoulders, and thoracic spine—areas that tighten after strength training and running. Gentle, low-intensity movement restores range of motion and reduces soreness without adding fatigue."
+    "cooldown": "2 min: gentle neck rolls, 5 shoulder shrugs, conscious breath observation",
+    "description": "This 40-minute mobility sequence targets hip external rotation, ankle dorsiflexion, and deep squat positioning—restrictions created by repetitive running and cycling. Ideal for marathon and triathlon athletes, this flowing practice restores stride efficiency and reduces compensatory knee stress. Each position is held and breathed into, promoting parasympathetic activation while building functional range."
   },
   "meal": {
-    "id": "fa01102c-d1f0-41d6-8692-f1f132f10b79",
-    "title": "Seared Cod and Roasted Red Pepper Quinoa Bowl",
-    "description": "Jarred roasted red peppers are the shortcut that makes this weeknight-friendly. They add sweetness and depth with zero extra prep — just drain and slice.",
+    "id": "fed868bf-f822-446d-9e47-430744c43b7c",
+    "title": "Ground Turkey Tacos with Rice",
+    "description": "Seasoned turkey in corn tortillas with lettuce, cheddar and salsa, plus rice on the side.",
     "meal_type": "dinner",
-    "macro_profile": "high_protein",
+    "macro_profile": "balanced",
     "difficulty": "easy",
     "cuisine": "",
-    "calories": 526,
-    "protein_g": 42,
-    "carbs_g": 46,
+    "calories": 586,
+    "protein_g": 36,
+    "carbs_g": 70,
     "fat_g": 19,
     "fiber_g": 0,
-    "prep_minutes": 20,
-    "cook_minutes": 0,
+    "prep_minutes": 5,
+    "cook_minutes": 15,
     "ingredients": [
-      "2 cod fillets (6 oz each)",
-      "3/4 cup quinoa, rinsed",
-      "1 cup roasted red peppers, sliced (jarred is fine)",
-      "1 cup baby spinach",
-      "1/4 cup cucumber, diced",
-      "2 tbsp olive oil",
-      "1 tbsp lemon juice",
-      "1 tsp smoked paprika",
-      "1/2 tsp garlic powder",
-      "Salt and black pepper to taste",
-      "2 tbsp plain Greek yogurt (for serving)"
+      "4½ oz 93% lean ground turkey",
+      "1 tsp chili powder (or taco seasoning)",
+      "3 corn tortillas (6\")",
+      "¾ cup cooked white rice",
+      "½ cup shredded lettuce",
+      "2 tbsp shredded cheddar",
+      "2 tbsp salsa",
+      "Lime, cilantro"
     ],
-    "instructions": "Cook quinoa per package instructions, about 15 minutes. While it cooks, pat cod dry and season with smoked paprika, garlic powder, salt, and pepper. Heat olive oil in a non-stick pan over medium-high and sear the cod for 3-4 minutes per side until golden and flaky. Toss cooked quinoa with roasted peppers, spinach, cucumber, lemon juice, and a drizzle of olive oil. Serve cod on top of the quinoa base with a small spoonful of Greek yogurt on the side.",
+    "instructions": "1. Brown the turkey in a nonstick skillet 6–8 minutes, add the seasoning and a splash of water and simmer 2 minutes. 2. Warm the tortillas. 3. Fill with turkey, lettuce, cheddar and salsa; serve the rice on the side.",
     "tip": "",
-    "goal_affinity": [],
+    "goal_affinity": [
+      "general_fitness",
+      "endurance"
+    ],
     "image_url": ""
   }
 }
