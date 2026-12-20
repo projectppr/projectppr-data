@@ -1,250 +1,199 @@
 {
   "date": "2026-12-20",
   "dateLabel": "Sunday, December 20, 2026",
-  "generatedAt": "2026-12-20T08:04:05.040Z",
+  "generatedAt": "2026-12-20T09:15:27.111Z",
   "articles": [
     {
-      "category": "TRAINING",
-      "topic": "Resistance training improves bone density at multiple sites",
-      "headline": "Tai Chi and Resistance Training Top List for Bone Health After 60",
-      "body": "New research comparing nine different exercise types found that tai chi and qigong came out on top for preserving bone density in adults over 60. But resistance training delivered strong results too, improving bone health at both the lumbar spine and femoral neck. What matters most: training intensity and frequency. The study analyzed 81 randomized trials and found that four exercise modalities—traditional Chinese exercises, impact loading, aerobic training, and resistance training—improved bone density at both hip and lower back. For anyone serious about staying strong as they age, the message is clear: pick an exercise you'll stick with.",
-      "takeaway": "Resistance training 2-3 times per week at moderate intensity can slow bone loss and improve density at key fracture-risk sites—your spine and hip.",
-      "source": "BMC Geriatrics and Medical Xpress",
-      "sourceUrl": "https://medicalxpress.com/news/2026-12-centuries-older-adults-bone-density.html",
-      "pexelsQuery": "older adult weightlifting resistance training strength",
-      "product": {
-        "id": "str-001",
-        "name": "Gymnastic Rings - Double Circle Wood",
-        "brand": "Double Circle",
-        "asin": "B076X32LFY",
-        "url": "https://www.amazon.com/dp/B076X32LFY?tag=chrisolson04-20",
-        "category": "strength",
-        "price_range": "$",
-        "keywords": [
-          "gymnastics",
-          "rings",
-          "strength",
-          "bodyweight",
-          "upper body",
-          "pull-ups",
-          "dips",
-          "core",
-          "home gym"
-        ],
-        "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
-      },
+      "category": "HEART HEALTH",
+      "topic": "Blood pressure swings and mortality risk",
+      "headline": "Your Blood Pressure Bouncing Around Between Visits May Signal Real Danger",
+      "body": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. A study of 57,611 UK Biobank participants found that for every increase of one standard deviation in systolic blood pressure variability, the risk of death was 11% higher. The danger compounds if you have diabetes: those with prediabetes and high systolic blood pressure variability had a 62% higher risk of death than individuals with normal blood sugar and low systolic blood pressure variability. Your average reading alone doesn't capture the full picture.",
+      "takeaway": "Watch how your blood pressure changes between visits, not just the average. Stability matters more than you think, especially if you have metabolic risk factors.",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
+      "pexelsQuery": "blood pressure cuff measurement health check",
       "photo": {
-        "url": "https://images.pexels.com/photos/4720761/pexels-photo-4720761.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/4720761/pexels-photo-4720761.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Ketut Subiyanto",
-        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
-        "photoPageUrl": "https://www.pexels.com/photo/man-in-blue-tank-top-exercising-with-a-dumbbell-4720761/",
-        "avgColor": "#6D6545"
-      }
-    },
-    {
-      "category": "SUPPLEMENTS",
-      "topic": "Vitamin D deficiency raises injury risk in athletes by 13 percent",
-      "headline": "Two-Thirds of College Athletes Are Short on Vitamin D—And It Costs Them",
-      "body": "A new study tracking 284 college athletes found that two-thirds had below-normal vitamin D levels, and every 5 ng/mL drop raised injury odds by 13 percent. The biggest concern: bone stress fractures. Athletes with insufficient D have higher risk of musculoskeletal injury, especially those in load-bearing sports. The good news is that this is one of the cheapest and easiest deficiencies to fix. Getting D levels to 40-50 ng/mL requires either 2,000-5,000 IU daily or consistent sun exposure. The data on immunity and pure performance is encouraging but mixed, but bone health is rock-solid: adequate D matters.",
-      "takeaway": "If you train hard, get your vitamin D tested. Correcting deficiency costs almost nothing and protects the bones that hold your performance together.",
-      "source": "Sports Health and Quality in Sport",
-      "sourceUrl": "https://runraceplanner.com/en/blog/vitamin-d-athletes-bone-injury",
-      "pexelsQuery": "vitamin D supplement pill sun exposure athlete",
-      "product": {
-        "id": "sup-003",
-        "name": "Thorne Vitamin D3/K2",
-        "brand": "Thorne",
-        "asin": "B0797N3F9T",
-        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "vitamin d",
-          "bone health",
-          "immune system",
-          "supplement",
-          "deficiency",
-          "longevity",
-          "sun",
-          "endurance"
-        ],
-        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/3850700/pexels-photo-3850700.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/3850700/pexels-photo-3850700.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "ready made",
-        "photographerUrl": "https://www.pexels.com/@readymade",
-        "photoPageUrl": "https://www.pexels.com/photo/white-and-brown-medication-pills-3850700/",
-        "avgColor": "#B1A69A"
+        "url": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Thirdman",
+        "photographerUrl": "https://www.pexels.com/@thirdman",
+        "photoPageUrl": "https://www.pexels.com/photo/a-healthcare-worker-measuring-a-patient-s-blood-pressure-using-a-sphygmomanometer-7659573/",
+        "avgColor": "#9D9997"
       }
     },
     {
       "category": "NUTRITION",
-      "topic": "Caffeine dosing timing athletic endurance performance",
-      "headline": "Caffeine Works. Here's Why the Dose Matters More Than You Think.",
-      "body": "Caffeine at 3-6 mg per kilogram of body weight—taken 45-60 minutes before exercise—delivers consistent, measurable performance gains. For endurance athletes, expect 2-4 percent improvement in time-trial performance and time to exhaustion. For a 70kg athlete, that's 210-420mg (roughly 2-4 espresso shots). The benefit tracks across strength, power, and endurance, but it's sharpest in aerobic work where caffeine spares glycogen and reduces perceived exertion. Peak blood concentration hits 45-60 minutes after ingestion, with effects lasting 3-5 hours. The catch: tolerance blunts gains over time, so strategic cycling preserves the edge.",
-      "takeaway": "Match your caffeine dose to body weight, time it 45-60 minutes before hard work, and cycle it strategically to keep the performance benefit real.",
-      "source": "Frontiers in Physiology",
-      "sourceUrl": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1871149/full",
-      "pexelsQuery": "coffee espresso cup caffeine athlete training",
-      "product": {
-        "id": "nut-001",
-        "name": "Skratch Labs Hydration Mix",
-        "brand": "Skratch Labs",
-        "asin": "B075NDRY1C",
-        "url": "https://www.amazon.com/dp/B075NDRY1C?tag=chrisolson04-20",
-        "category": "nutrition",
-        "price_range": "$$",
-        "keywords": [
-          "hydration",
-          "electrolytes",
-          "running",
-          "cycling",
-          "triathlon",
-          "endurance",
-          "sports drink",
-          "fueling"
-        ],
-        "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
-      },
+      "topic": "Ultra-processed meat and biological aging",
+      "headline": "Processed Deli Meat Ages Your DNA Faster. The Data Is Getting Harder to Ignore.",
+      "body": "A study published Dec. 9, 2026 analyzed 1,769 middle- and older-age U.S. adults and used five epigenetic clocks, which estimate biological age from chemical marks on DNA that affect gene expression. Higher intake of three ultra-processed categories—processed animal products (for example, deli meats, bacon, hot dogs), sugary beverages, and packaged savory snacks—was associated with a faster pace of epigenetic aging across multiple clocks. The good news: higher consumption of ultra-processed yogurt was associated with a slower pace of aging. Not all processed foods carry equal risk.",
+      "takeaway": "If you eat processed meats regularly, your biological age may be running faster than your calendar age. Swap bacon and deli meat for whole proteins.",
+      "source": "Virginia Tech News",
+      "sourceUrl": "https://news.vt.edu/articles/2026/12/clahs-ultra-processed-foods-aging.html",
+      "pexelsQuery": "deli meat sandwich processed food",
       "photo": {
-        "url": "https://images.pexels.com/photos/685527/pexels-photo-685527.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/685527/pexels-photo-685527.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Victor Freitas",
-        "photographerUrl": "https://www.pexels.com/@victorfreitas",
-        "photoPageUrl": "https://www.pexels.com/photo/white-ceramic-mug-and-saucer-685527/",
-        "avgColor": "#636C6B"
+        "url": "https://images.pexels.com/photos/25048970/pexels-photo-25048970.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/25048970/pexels-photo-25048970.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Nano Erdozain",
+        "photographerUrl": "https://www.pexels.com/@nano-erdozain-120534369",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-of-a-sandwich-25048970/",
+        "avgColor": "#D18853"
       }
     },
     {
-      "category": "HEART HEALTH",
-      "topic": "VO2 max improvement lowers cardiovascular disease risk substantially",
-      "headline": "Even Small VO2 Max Gains Hit Hard Against Heart Disease Risk",
-      "body": "A just 1 mL/kg/min annual improvement in VO2 max was linked to a 16 percent lower risk of cardiovascular disease. This matters because VO2 max is remarkably trainable. In previously sedentary people, HIIT can produce measurable increases within 3-6 weeks and significant improvements of 5-10 mL/kg/min in 8-12 weeks. The mechanism is elegant: high-intensity intervals force your heart to pump more blood per beat, expand capillary networks in muscle, and multiply mitochondria. Better aerobic fitness also improves insulin sensitivity, supports healthy testosterone and estrogen signaling, and reduces chronic inflammation. You don't need to become an elite athlete—modest, consistent improvement in cardiorespiratory fitness translates into meaningful lifespan protection.",
-      "takeaway": "Build your week around 3-4 Zone 2 aerobic sessions (45-60 min easy) and 1-2 high-intensity sessions to push your VO2 max ceiling and lock in cardiovascular resilience.",
-      "source": "European Journal of Preventive Cardiology and American Heart Association",
-      "sourceUrl": "https://vibe5fitness.com/articles/why-small-improvements-in-your/",
-      "pexelsQuery": "runner cardiovascular training heart health fitness",
+      "category": "TRAINING",
+      "topic": "Resistance volume and muscle growth limits",
+      "headline": "Doubling Your Lifting Volume Won't Double Your Gains. Here's Why.",
+      "body": "A large abrupt increase in weekly resistance training volume (+120%) did not attenuate muscle hypertrophy relative to a modest increase (+20%) in resistance-trained individuals, and most acute and chronic molecular markers assessed likewise did not differ significantly between protocols. This suggests that after a certain point, piling on more sets hits a diminishing return. The relationship between training volume and hypertrophy appears to follow a pattern of diminishing returns. Increasing weekly sets can produce additional muscle growth, but each additional set tends to contribute progressively less. Smart programming beats raw volume.",
+      "takeaway": "Focus on progressive tension and consistency over radical volume increases. More sets eventually stop paying dividends.",
+      "source": "Journal of Applied Physiology",
+      "sourceUrl": "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00284.2026",
+      "pexelsQuery": "dumbbell weight training resistance gym",
       "product": {
-        "id": "watch-001",
-        "name": "Garmin Forerunner 255",
-        "brand": "Garmin",
-        "asin": "B09WTYT878",
-        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
-        "category": "wearables",
+        "id": "str-002",
+        "name": "Bowflex SelectTech 552 Dumbbells",
+        "brand": "Bowflex",
+        "asin": "B0FRNG2N5H",
+        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
+        "category": "strength",
         "price_range": "$$$",
         "keywords": [
-          "triathlon",
-          "running",
-          "cycling",
-          "swimming",
-          "gps",
-          "watch",
-          "heart rate",
-          "training load",
-          "garmin"
+          "strength",
+          "weights",
+          "dumbbells",
+          "home gym",
+          "resistance training",
+          "muscle",
+          "lifting"
         ],
-        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/4803901/pexels-photo-4803901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/4803901/pexels-photo-4803901.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "url": "https://images.pexels.com/photos/4720769/pexels-photo-4720769.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4720769/pexels-photo-4720769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "photographer": "Ketut Subiyanto",
         "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
-        "photoPageUrl": "https://www.pexels.com/photo/back-view-of-shirtless-man-running-4803901/",
-        "avgColor": "#768082"
+        "photoPageUrl": "https://www.pexels.com/photo/man-in-blue-tank-top-exercising-with-a-dumbbell-4720769/",
+        "avgColor": "#51482C"
+      }
+    },
+    {
+      "category": "MENTAL PERFORMANCE",
+      "topic": "Mindfulness interventions for perceived stress",
+      "headline": "Mindfulness Actually Cuts Stress in Busy Adults. New 2026 Data Proves It Works.",
+      "body": "A 2026 systematic review of 17 randomised trials involving 1,641 adults found that mindfulness-based interventions were associated with lower perceived stress. Rajan, Kumar and colleagues analysed 17 randomised controlled trials involving 1,641 non-clinical adults. Their findings showed that participants who took part in mindfulness-based interventions reported significantly lower perceived stress after the interventions than those in the control groups. This matters for your brain and your body. Regular practice works best for professionals managing competing demands.",
+      "takeaway": "Start a daily practice, even 5-10 minutes. The evidence shows mindfulness genuinely reduces how stressed you feel, not just how you think about stress.",
+      "source": "Cambridge Network / npj Mental Health Research",
+      "sourceUrl": "https://www.cambridgenetwork.co.uk/news/new-2026-research-can-mindfulness-help-us-manage-everyday-stress",
+      "pexelsQuery": "meditation mindfulness person sitting calm",
+      "photo": {
+        "url": "https://images.pexels.com/photos/14252501/pexels-photo-14252501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/14252501/pexels-photo-14252501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Hatice Baran",
+        "photographerUrl": "https://www.pexels.com/@hatice-baran-153179658",
+        "photoPageUrl": "https://www.pexels.com/photo/a-back-view-of-a-woman-meditating-at-the-park-14252501/",
+        "avgColor": "#B0B4A5"
       }
     }
   ],
   "quote": {
-    "text": "Motivation is what gets you started. Habit is what keeps you going.",
-    "author": "Jim Ryun",
-    "context": "Olympic runner and American middle-distance legend."
+    "text": "Exercise is the closest thing we have to a miracle drug.",
+    "author": "Dr. Chip Witherspoon",
+    "context": "Family medicine physician at Lexington Family Practice, discussing longevity and healthspan."
   },
   "workout": {
-    "id": "79e2bf94-e240-48f2-95b1-e620d4611456",
+    "id": "07f2031e-cc6f-43ae-8875-229fa408fe58",
     "todayType": "RECOVERY",
     "type": "RECOVERY",
     "sport": "recovery",
-    "workoutType": "recovery",
-    "title": "Slow Lane: Full-Body Unwind & Tension Release",
-    "difficulty": "Beginner",
-    "duration": "25 min",
-    "equipment": [
-      "yoga mat or soft surface",
-      "none"
+    "workoutType": "mobility",
+    "title": "Hip & Ankle Unlock: Deep Opener Flow for Endurance Athletes",
+    "difficulty": "Intermediate",
+    "duration": "40 min",
+    "equipment": [],
+    "trainingZone": "z1",
+    "tags": [
+      "full_body",
+      "functional",
+      "joint_friendly",
+      "low_impact",
+      "mobility_focused",
+      "no_equipment",
+      "under_60_min"
     ],
-    "trainingZone": "mixed",
-    "tags": [],
-    "tip": "",
-    "warmup": "Start lying on your back. Take five slow, deep breaths into your belly, letting each exhale last twice as long as the inhale. On breath four and five, gently rock your knees side to side to wake up the spine.",
+    "tip": "Breathe into the deepest point of each stretch for 3–4 full breath cycles; tension releases only when the nervous system feels safe. Never force depth—meet your body where it is today.",
+    "warmup": "3 min: 5 slow cat-cow cycles, 10 arm swings, 8 leg swings forward-back each leg, 5 bodyweight squats",
     "exercises": [
       {
-        "name": "90/90 Hip Switch",
-        "sets": "2",
-        "reps": "6 switches each side",
-        "notes": "Sit with both knees bent at 90 degrees, one in front and one to the side. Slowly rotate hips to switch sides. Keep your torso tall and move from the hips, not the lower back."
-      },
-      {
-        "name": "Child's Pose with Lateral Reach",
-        "sets": "2",
-        "reps": "Hold 30 sec each side",
-        "notes": "From Child's Pose, walk both hands to the right and hold, breathing into the left side of your ribcage. Swap sides. This opens the lats and thoracic spine — tight spots for desk workers and lifters alike."
-      },
-      {
-        "name": "Supine Figure-Four Stretch",
+        "name": "90/90 Hip External Rotation Hold",
         "sets": "2",
         "reps": "45 sec each side",
-        "notes": "Lying on your back, cross one ankle over the opposite knee and gently pull both legs toward your chest. This targets the piriformis and glutes. If your lower back lifts off the floor, back off slightly."
+        "notes": "Seated, front leg bent at 90° hip and knee, back leg internally rotated. Fold forward gently. This opens the piriformis and addresses glute tightness from running. Common in runners with IT band issues."
       },
       {
-        "name": "Cat-Cow Flow",
+        "name": "Deep Squat Hold with Shoulder Opener",
         "sets": "2",
-        "reps": "10 slow reps",
-        "notes": "On hands and knees, alternate arching and rounding your spine with your breath. Inhale to arch (cow), exhale to round (cat). Move at your own pace — this is a spine reset, not a race."
+        "reps": "60 sec each",
+        "notes": "Feet shoulder-width, sink into a deep squat. On rep 1, interlace hands and pull them over your head. On rep 2, press hands into ground and lift hips slightly higher. Addresses ankle mobility and thoracic extension simultaneously."
       },
       {
-        "name": "Seated Neck and Shoulder Release",
+        "name": "Pigeon Pose Progression",
+        "sets": "2",
+        "reps": "90 sec each side",
+        "notes": "Front leg flexed at 90°, slowly fold forward. If accessible, walk hands forward. Critical for hip external rotators and glute activation. Endurance athletes often have tight outer hips from unilateral leg drive."
+      },
+      {
+        "name": "Lizard Pose & Hip Flexor Stretch Combo",
+        "sets": "2",
+        "reps": "45 sec each side (15 sec lizard, 30 sec hip flexor)",
+        "notes": "Lizard: low lunge, forearms on ground, sink hips forward. Follow with rear-foot elevated half-split to hit hip flexors. Essential after running to restore anterior chain length and reduce anterior pelvic tilt."
+      },
+      {
+        "name": "Supine Spinal Twist with Hip Opening",
+        "sets": "2",
+        "reps": "60 sec each side",
+        "notes": "Lie supine, one knee to chest then cross body. Keep shoulders flat. This decompresses lumbar spine while opening external hip rotators. Perfect post-brick or post-long-run."
+      },
+      {
+        "name": "Supported Child's Pose Breathwork",
         "sets": "1",
-        "reps": "5 reps each direction",
-        "notes": "Sit cross-legged or in a chair. Slowly drop your right ear to your right shoulder and hold for three breaths. Add gentle chin tucks and slow head circles. Never force range of motion here."
+        "reps": "90 sec",
+        "notes": "Forehead on block or pillow, arms extended. Breathe into rib cage and mid-back. Activates parasympathetic nervous system, signals recovery to body. Hold longer than feels necessary."
       }
     ],
     "exerciseText": "",
-    "cooldown": "Finish lying flat on your back in Savasana for 3 to 5 minutes. Let your arms fall open, close your eyes, and breathe normally. This is not optional — your nervous system needs this transition.",
-    "description": "Warmup: Start lying on your back. Take five slow, deep breaths into your belly, letting each exhale last twice as long as the inhale. On breath four and five, gently rock your knees side to side to wake up the spine. 90/90 Hip Switch: 2 sets x 6 switches each side — Sit with both knees bent at 90 degrees, one in front and one to the side. Slowly rotate hips to switch sides. Keep your torso tall and move from the hips, not the lower back. Child's Pose with Lateral Reach: 2 sets x Hold 30 sec each side — From Child's Pose, walk both hands to the right and hold, breathing into the left side of your ribcage. Swap sides. This opens the lats and thoracic spine — tight spots for desk workers and lifters alike. Supine Figure-Four Stretch: 2 sets x 45 sec each side — Lying on your back, cross one ankle over the opposite knee and gently pull both legs toward your chest. This targets the piriformis and glutes. If your lower back lifts off the floor, back off slightly. Cat-Cow Flow: 2 sets x 10 slow reps — On hands and knees, alternate arching and rounding your spine with your breath. Inhale to arch (cow), exhale to round (cat). Move at your own pace — this is a spine reset, not a race. Seated Neck and Shoulder Release: 1 sets x 5 reps each direction — Sit cross-legged or in a chair. Slowly drop your right ear to your right shoulder and hold for three breaths. Add gentle chin tucks and slow head circles. Never force range of motion here. Cooldown: Finish lying flat on your back in Savasana for 3 to 5 minutes. Let your arms fall open, close your eyes, and breathe normally. This is not optional — your nervous system needs this transition."
+    "cooldown": "2 min: gentle neck rolls, 5 shoulder shrugs, conscious breath observation",
+    "description": "This 40-minute mobility sequence targets hip external rotation, ankle dorsiflexion, and deep squat positioning—restrictions created by repetitive running and cycling. Ideal for marathon and triathlon athletes, this flowing practice restores stride efficiency and reduces compensatory knee stress. Each position is held and breathed into, promoting parasympathetic activation while building functional range."
   },
   "meal": {
-    "id": "ffaa1dbc-6fe8-4a53-bcd1-3ec287f5c332",
-    "title": "Turkey & Swiss Sandwich with an Apple",
-    "description": "A proper deli sandwich on whole-wheat with turkey, Swiss, lettuce and tomato, plus an apple.",
-    "meal_type": "lunch",
-    "macro_profile": "high_protein",
+    "id": "e0e13450-d980-4510-823a-d46b38e4eaa4",
+    "title": "Cod & Potato Hash with Dill",
+    "description": "A hearty, carb-driven dinner that combines lean white fish with starchy potatoes for sustained energy storage before endurance events. The quick-digesting carbs refill glycogen while omega-3s support recovery.",
+    "meal_type": "dinner",
+    "macro_profile": "high_carb",
     "difficulty": "easy",
-    "cuisine": "",
-    "calories": 476,
-    "protein_g": 39,
-    "carbs_g": 59,
-    "fat_g": 10,
-    "fiber_g": 0,
-    "prep_minutes": 5,
-    "cook_minutes": 0,
+    "cuisine": "american",
+    "calories": 422,
+    "protein_g": 32,
+    "carbs_g": 41,
+    "fat_g": 15,
+    "fiber_g": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
     "ingredients": [
-      "2 slices whole-wheat bread",
-      "4 oz sliced deli turkey breast",
-      "1 slice Swiss cheese",
-      "Lettuce leaves",
-      "3 tomato slices",
-      "1 tsp mustard",
-      "1 medium apple"
+      "150g cod fillet",
+      "200g diced potatoes",
+      "1 cup diced bell peppers",
+      "1 tbsp olive oil",
+      "1 tsp fresh dill",
+      "½ tsp salt",
+      "Lemon juice",
+      "Black pepper"
     ],
-    "instructions": "1. Spread the mustard on the bread. 2. Layer the turkey, Swiss, lettuce and tomato. 3. Serve with the apple.",
-    "tip": "",
+    "instructions": "1. Heat olive oil in a large skillet over medium-high heat.\n2. Add diced potatoes and cook for 8–10 minutes until starting to soften and brown.\n3. Add bell peppers and cook for 3 more minutes.\n4. Push vegetables to the side and add cod fillet; cook for 6–8 minutes until opaque.\n5. Break cod into chunks, mix with vegetables, and season with salt, pepper, dill, and lemon juice.\n6. Serve hot.",
+    "tip": "Prep the potatoes and peppers the night before and store in the fridge. This meal is glycogen-loading friendly—perfect the night before a long training run or race.",
     "goal_affinity": [
-      "general_fitness",
-      "endurance"
+      "endurance",
+      "recovery"
     ],
     "image_url": ""
   }
