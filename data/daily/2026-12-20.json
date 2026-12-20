@@ -1,162 +1,260 @@
 {
   "date": "2026-12-20",
   "dateLabel": "Sunday, December 20, 2026",
-  "generatedAt": "2026-12-20T09:45:50.454Z",
+  "generatedAt": "2026-12-20T11:02:04.125Z",
   "articles": [
     {
-      "category": "TRAINING",
-      "topic": "resistance training set volume diminishing returns",
-      "headline": "More Sets Aren't Always Better. Here's Where You Hit the Ceiling.",
-      "body": "New research shows that adding more sets each session gives you less bang for your buck the higher you go. For strength, you start hitting diminishing returns around 2 direct sets per exercise. For muscle size, the sweet spot is roughly 8 sets per session. After that, you're working harder without meaningful gains. This isn't permission to do less—it's permission to stop overthinking volume and focus on the sets that actually matter.",
-      "takeaway": "Quality beats quantity. Two hard sets beat ten lazy ones. Train smart, not just hard.",
-      "source": "Sports Medicine",
-      "sourceUrl": "https://mtntactical.com/knowledge/research-review-sets-per-session-have-diminishing-returns-especially-for-strength/",
-      "pexelsQuery": "woman lifting weights dumbbell strength training",
+      "category": "STRESS",
+      "topic": "Ashwagandha cuts cortisol in chronic stress",
+      "headline": "One Herb Drops Stress Hormone 28% in 60 Days",
+      "body": "New research proves what stressed-out professionals have been searching for: a measurable way to shift your biology. A double-blind trial found adults taking 300mg of high-concentration Ashwagandha extract twice daily for two months reduced serum cortisol by 27.9% and saw real improvements in anxiety and sleep quality. This isn't feeling better on the surface—it's actual hormone change. The effect stayed stable at follow-up. For busy people battling chronic stress, this suggests adaptogens can legitimately reset your stress physiology when nothing else sticks.",
+      "takeaway": "If chronic stress is your constant state, standardized Ashwagandha at 300mg twice daily for 60 days can produce measurable cortisol reduction—not just perceived relief.",
+      "source": "Future Integrative Medicine, 2026",
+      "sourceUrl": "https://www.xiahepublishing.com/m/2835-6357/FIM-2025-00062",
+      "pexelsQuery": "ashwagandha supplement root powder",
+      "product": {
+        "id": "sup-004",
+        "name": "Pure Encapsulations Magnesium Glycinate",
+        "brand": "Pure Encapsulations",
+        "asin": "B0058HWV9S",
+        "url": "https://www.amazon.com/dp/B0058HWV9S?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "sleep",
+          "magnesium",
+          "recovery",
+          "muscle cramps",
+          "relaxation",
+          "insomnia",
+          "stress",
+          "supplement"
+        ],
+        "blurb": "The most underused sleep and recovery tool. Most athletes are deficient."
+      },
       "photo": {
-        "url": "https://images.pexels.com/photos/29825226/pexels-photo-29825226.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/29825226/pexels-photo-29825226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "@marcuschanmedia | IG",
-        "photographerUrl": "https://www.pexels.com/@marcuschanmedia",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-lifting-weights-in-a-modern-gym-29825226/",
-        "avgColor": "#29272A"
+        "url": "https://images.pexels.com/photos/17820736/pexels-photo-17820736.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/17820736/pexels-photo-17820736.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Jonathan Borba",
+        "photographerUrl": "https://www.pexels.com/@jonathanborba",
+        "photoPageUrl": "https://www.pexels.com/photo/container-of-capsule-pills-17820736/",
+        "avgColor": "#C42687"
       }
     },
     {
-      "category": "WEIGHT MANAGEMENT",
-      "topic": "tirzepatide weight loss drug muscle strength training",
-      "headline": "If You're On a Weight-Loss Drug, Lifting Weights Just Got More Important",
-      "body": "New data from a 40-week trial shows people on tirzepatide lose about 50 pounds regardless of whether they lift. But here's the difference: those who added three strength sessions per week got stronger while losing weight. Those who didn't? Strength dropped 10% even as they shed pounds. You can lose fat and build strength at the same time—but only if you lift. The drug handles the weight. The weights handle your strength.",
-      "takeaway": "Resistance training preserves strength during pharmacological weight loss. Skip it and you get weak. Add it and you get stronger.",
-      "source": "Nature Medicine / University of Western Australia",
-      "sourceUrl": "https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss",
-      "pexelsQuery": "man doing resistance training bicep curl",
+      "category": "TRAINING",
+      "topic": "Brain circuit unlocks endurance training gains",
+      "headline": "Scientists Found the Hidden Engine Behind Your Aerobic Gains",
+      "body": "Your brain holds a secret your workouts depend on. Researchers discovered that activating specific ventromedial hypothalamus neurons enhanced endurance benefits while silencing them stalled improvements entirely. The neurons became progressively more active as training continued, then stimulation alone mimicked certain exercise benefits. This means your nervous system is working just as hard as your muscles during aerobic training. Weak endurance response? The issue might be neural, not muscular. This reframes how coaches think about training progression—it's not just about the work. It's about wiring your brain to adapt.",
+      "takeaway": "Consistent aerobic training teaches your brain to adapt through progressively stronger neural signals; your nervous system is the limiter if gains plateau.",
+      "source": "Research published December 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+      "pexelsQuery": "runner athlete training outdoors cardio",
+      "product": {
+        "id": "watch-001",
+        "name": "Garmin Forerunner 255",
+        "brand": "Garmin",
+        "asin": "B09WTYT878",
+        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
+        "category": "wearables",
+        "price_range": "$$$",
+        "keywords": [
+          "triathlon",
+          "running",
+          "cycling",
+          "swimming",
+          "gps",
+          "watch",
+          "heart rate",
+          "training load",
+          "garmin"
+        ],
+        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+      },
       "photo": {
-        "url": "https://images.pexels.com/photos/6496092/pexels-photo-6496092.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/6496092/pexels-photo-6496092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Gustavo Fring",
-        "photographerUrl": "https://www.pexels.com/@gustavo-fring",
-        "photoPageUrl": "https://www.pexels.com/photo/man-in-black-shirt-working-out-6496092/",
-        "avgColor": "#B5AEA7"
+        "url": "https://images.pexels.com/photos/260044/pexels-photo-260044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/260044/pexels-photo-260044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Pixabay",
+        "photographerUrl": "https://www.pexels.com/@pixabay",
+        "photoPageUrl": "https://www.pexels.com/photo/person-stands-on-wooden-platform-260044/",
+        "avgColor": "#636161"
       }
     },
     {
       "category": "NUTRITION",
-      "topic": "protein supplementation resistance training muscle strength",
-      "headline": "Protein Alone Won't Build Muscle. Here's What Actually Does.",
-      "body": "A new meta-analysis confirms what experts have been saying: protein only helps if you're lifting. Without resistance training, extra protein does nothing. With training, it works—but only up to a point. The sweet spot is around 1.5 grams per kilogram of body weight per day. The truth is simpler than supplement companies want you to believe: strength training builds muscle. Protein supports it. Neither works alone.",
-      "takeaway": "Strength training is the foundation. Protein is the topping. You need both, but training matters more.",
-      "source": "Frontiers in Nutrition",
-      "sourceUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1946052/full",
-      "pexelsQuery": "protein shake powder nutrition supplement",
+      "topic": "Protein timing window is wider than you thought",
+      "headline": "The Two-Hour Anabolic Window Is Real—and More Forgiving Than Ever",
+      "body": "If you've been sprinting to protein within 30 minutes of your workout, you can relax. A 2026 meta-analysis found athletes who consumed protein within two hours of training built more muscle mass than delayed intake. The window is far more permissive than the old strict protocols demanded. Daily protein totals ranging from 1.2 to 2.4 grams per kilogram of body weight all showed similar results. This changes everything for people with actual lives—you don't need that shake immediately. You need the protein consumed consistently throughout the day, strategically placed around your training, not panicked down immediately after.",
+      "takeaway": "You have two hours post-workout to consume protein; the strict 30-minute window was outdated—daily totals matter more than timing perfection.",
+      "source": "Sports Nutrition Research, July 2026",
+      "sourceUrl": "https://360sportnews.com/sports-nutrition-research-news-key-studies-shaping-athletic-performance-science/",
+      "pexelsQuery": "protein shake post workout recovery drink",
+      "product": {
+        "id": "nut-002",
+        "name": "Maurten Gel 100 - 12 Pack",
+        "brand": "Maurten",
+        "asin": "B07H319S3V",
+        "url": "https://www.amazon.com/dp/B07H319S3V?tag=chrisolson04-20",
+        "category": "nutrition",
+        "price_range": "$$$",
+        "keywords": [
+          "running",
+          "marathon",
+          "race nutrition",
+          "gel",
+          "energy",
+          "carbohydrates",
+          "fueling",
+          "endurance",
+          "triathlon"
+        ],
+        "blurb": "What the elites use at race distance. Clean fuel that actually works at pace."
+      },
       "photo": {
-        "url": "https://images.pexels.com/photos/775030/pexels-photo-775030.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/775030/pexels-photo-775030.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Element5 Digital",
-        "photographerUrl": "https://www.pexels.com/@element5",
-        "photoPageUrl": "https://www.pexels.com/photo/mason-jar-with-shake-and-straw-775030/",
-        "avgColor": "#A1887A"
+        "url": "https://images.pexels.com/photos/4557152/pexels-photo-4557152.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4557152/pexels-photo-4557152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ylanite Koppens",
+        "photographerUrl": "https://www.pexels.com/@nietjuhart",
+        "photoPageUrl": "https://www.pexels.com/photo/white-disposable-cup-with-transparent-straw-4557152/",
+        "avgColor": "#F7566A"
       }
     },
     {
-      "category": "HYDRATION",
-      "topic": "2% dehydration exercise performance basketball skill",
-      "headline": "Just 2% Dehydrated? Your Performance Takes a Hit You'll Actually Feel.",
-      "body": "A new review of basketball studies shows that losing just 2% of body weight through sweat slows your sprints and makes you miss shots. By 3% loss, your strength drops measurably. By 4%, you're looking at a 20% performance drop. The worst part: you might not feel that thirsty. Your brain lags behind your body's actual hydration status. The fix is simple: drink before you're thirsty, especially in hard training. Two percent sounds small until you're the one who can't execute.",
-      "takeaway": "Thirst is a lagging indicator. Drink strategically throughout training, not when you feel parched.",
-      "source": "Scienmag",
-      "sourceUrl": "https://scienmag.com/basketball-review-finds-2-dehydration-can-slow-skills-and-sprints/",
-      "pexelsQuery": "athlete drinking water hydration bottle exercise",
+      "category": "RECOVERY",
+      "topic": "Collagen peptides strengthen tendons measurably",
+      "headline": "Specific Collagen Peptides Made Tendons 10% Thicker in 12 Weeks",
+      "body": "If your knees or shoulders have felt fragile, there's now structural evidence that targeting connective tissue works. Studies show that specific collagen peptides combined with training increased Achilles tendon cross-sectional area by 9.84% compared to placebo. The best results came at higher doses (15 grams daily) paired with vitamin C taken 45–60 minutes before loading. The tendon actually remodeled under your eyes. What matters: collagen alone doesn't do this. The loading stimulus must happen when collagen and vitamin C are circulating. Take it, then train. Skip the training, and nothing changes structurally.",
+      "takeaway": "Take 15g collagen peptides with vitamin C 45–60 minutes before hard training; tendons measurably thicken over 12 weeks only when combined with loading.",
+      "source": "Frontiers in Medicine, August 2026",
+      "sourceUrl": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1891011/full",
+      "pexelsQuery": "collagen supplement pill capsule",
+      "product": {
+        "id": "sup-002",
+        "name": "Nordic Naturals Omega-3 Fish Oil",
+        "brand": "Nordic Naturals",
+        "asin": "B002CQU564",
+        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "fish oil",
+          "omega-3",
+          "heart health",
+          "brain health",
+          "inflammation",
+          "supplement",
+          "DHA",
+          "EPA",
+          "recovery"
+        ],
+        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
+      },
       "photo": {
-        "url": "https://images.pexels.com/photos/3930993/pexels-photo-3930993.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/3930993/pexels-photo-3930993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Andrea Piacquadio",
-        "photographerUrl": "https://www.pexels.com/@olly",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-standing-near-the-window-while-drinking-water-3930993/",
-        "avgColor": "#919290"
+        "url": "https://images.pexels.com/photos/7904435/pexels-photo-7904435.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7904435/pexels-photo-7904435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Anna Tarazevich",
+        "photographerUrl": "https://www.pexels.com/@anntarazevich",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-shot-of-medication-capsules-7904435/",
+        "avgColor": "#D4CECE"
       }
     }
   ],
   "quote": {
     "text": "Strength does not come from winning. Your struggles develop your strengths. When you go through hardships and decide not to surrender, that is strength.",
     "author": "Arnold Schwarzenegger",
-    "context": "Seven-time Mr. Olympia and legendary strength athlete on building real resilience."
+    "context": "Seven-time Mr. Olympia and actor who built his physique through brutal training discipline"
   },
   "workout": {
-    "id": "34bff3c8-6b8e-4d88-ba5b-0bcc80f185f1",
+    "id": "8b3df1fb-82c2-4248-bf05-fa1433f6370d",
     "todayType": "RECOVERY",
     "type": "RECOVERY",
     "sport": "recovery",
-    "workoutType": "recovery",
-    "title": "Reset and Release: Full-Body Tension Flow",
+    "workoutType": "mobility",
+    "title": "Supine Mobility Flow: Hips, Shoulders & Spine",
     "difficulty": "Beginner",
     "duration": "25 min",
     "equipment": [
-      "yoga mat or soft surface",
-      "foam roller (optional)"
+      "yoga_mat"
     ],
-    "trainingZone": "mixed",
-    "tags": [],
-    "tip": "",
-    "warmup": "Start with two minutes of slow, natural breathing lying on your back. Let your shoulders drop, soften your jaw, and take five long exhales. Then roll slowly to one side and move into a seated position before beginning.",
+    "trainingZone": "z1",
+    "tags": [
+      "beginner_friendly",
+      "full_body",
+      "indoor",
+      "joint_friendly",
+      "low_impact",
+      "minimal_equipment",
+      "mobility_focused",
+      "senior_friendly",
+      "under_30_min"
+    ],
+    "tip": "Move slowly and breathe deeply—never force range of motion. If you feel sharp pain, back off immediately. Recovery mobility should feel like relief, not effort. Exhale as you sink deeper into each position.",
+    "warmup": "2 min: 5 cat-cows, 5 thread-the-needle flows each side, 5 gentle spinal twists supine",
     "exercises": [
       {
-        "name": "Seated Neck and Shoulder Release",
-        "sets": "1",
-        "reps": "5 slow circles each direction",
-        "notes": "Sit cross-legged or in a chair. Drop one ear toward your shoulder, pause for three breaths, then slowly circle your chin toward your chest and to the other side. Keep it slow and deliberate. This is not a stretch competition."
-      },
-      {
-        "name": "Cat-Cow Spinal Flow",
-        "sets": "3",
-        "reps": "10 breath-linked reps",
-        "notes": "On all fours, inhale to arch (cow), exhale to round (cat). Let your breath control the pace. If your wrists are sensitive, make fists or come down to forearms."
-      },
-      {
-        "name": "Thread-the-Needle Thoracic Rotation",
+        "name": "Supine Figure-Four Hip Stretch",
         "sets": "2",
-        "reps": "8 each side",
-        "notes": "From all fours, slide one arm under your body along the floor, rotating your upper back. Follow your hand with your eyes. Hold the end position for two counts. Keep your hips stacked over your knees."
+        "reps": "45 sec each side",
+        "notes": "Lie on back, cross right ankle over left knee, gently pull left knee toward chest. Keep lower back flat on mat. Breathe into the stretch—this targets the glute and piriformis after lower-body training."
       },
       {
-        "name": "Low Lunge Hip Flexor Hold",
-        "sets": "1",
-        "reps": "60 seconds each side",
-        "notes": "From a kneeling lunge, shift your hips forward gently until you feel a stretch at the front of the back hip. Keep your front knee stacked over your ankle. This is your desk-job antidote. Breathe into the tightness."
+        "name": "Reclined Spinal Twist",
+        "sets": "2",
+        "reps": "45 sec each side",
+        "notes": "Lie on back with knees bent, drop both knees to the right, extend arms in T-position. Keep shoulders relaxed against mat. Restores mobility after running or hard strength sessions."
       },
       {
-        "name": "Supine Figure-Four Glute Stretch",
-        "sets": "1",
-        "reps": "90 seconds each side",
-        "notes": "Lie on your back, cross one ankle over the opposite knee, and draw both legs toward your chest. Thread your hands around the back of the uncrossed thigh. If you feel it in the outer hip or glute, you are in the right place."
+        "name": "90-90 Hip External Rotation Flow",
+        "sets": "2",
+        "reps": "30 sec each side",
+        "notes": "Lie on back, hip and knee at 90 degrees, gently guide the knee toward your chest while rotating through the hip. Excellent for runners and lifters."
       },
       {
-        "name": "Legs-Up-the-Wall or Supported Bridge Hold",
+        "name": "Supine Shoulder Stretch & Rotation",
+        "sets": "2",
+        "reps": "30 sec each arm",
+        "notes": "Lie on back, extend one arm across your body at shoulder height, use opposite hand to gently depress the shoulder. Opens the chest and rear shoulder after pressing movements."
+      },
+      {
+        "name": "Dead Bug Flow (Slow & Controlled)",
         "sets": "1",
-        "reps": "3 minutes",
-        "notes": "Lie on your back and either rest your legs straight up a wall, or gently lift your hips into a passive bridge and hold softly. Focus on slow nasal breathing. This is your reset, not an exercise."
+        "reps": "8 reps each side",
+        "notes": "Lie on back, arms extended toward ceiling, knees bent at 90 degrees. Slowly lower opposite arm and leg toward the floor without touching, return. Move deliberately—this is mobility, not strength."
       }
     ],
     "exerciseText": "",
-    "cooldown": "Finish flat on your back in a relaxed position for two to three minutes. Close your eyes, breathe naturally, and let your nervous system absorb the work. You can roll your feet out, turn your palms up, and do nothing at all.",
-    "description": "Warmup: Start with two minutes of slow, natural breathing lying on your back. Let your shoulders drop, soften your jaw, and take five long exhales. Then roll slowly to one side and move into a seated position before beginning. Seated Neck and Shoulder Release: 1 sets x 5 slow circles each direction — Sit cross-legged or in a chair. Drop one ear toward your shoulder, pause for three breaths, then slowly circle your chin toward your chest and to the other side. Keep it slow and deliberate. This is not a stretch competition. Cat-Cow Spinal Flow: 3 sets x 10 breath-linked reps — On all fours, inhale to arch (cow), exhale to round (cat). Let your breath control the pace. If your wrists are sensitive, make fists or come down to forearms. Thread-the-Needle Thoracic Rotation: 2 sets x 8 each side — From all fours, slide one arm under your body along the floor, rotating your upper back. Follow your hand with your eyes. Hold the end position for two counts. Keep your hips stacked over your knees. Low Lunge Hip Flexor Hold: 1 sets x 60 seconds each side — From a kneeling lunge, shift your hips forward gently until you feel a stretch at the front of the back hip. Keep your front knee stacked over your ankle. This is your desk-job antidote. Breathe into the tightness. Supine Figure-Four Glute Stretch: 1 sets x 90 seconds each side — Lie on your back, cross one ankle over the opposite knee, and draw both legs toward your chest. Thread your hands around the back of the uncrossed thigh. If you feel it in the outer hip or glute, you are in the right place. Legs-Up-the-Wall or Supported Bridge Hold: 1 sets x 3 minutes — Lie on your back and either rest your legs straight up a wall, or gently lift your hips into a passive bridge and hold softly. Focus on slow nasal breathing. This is your reset, not an exercise. Cooldown: Finish flat on your back in a relaxed position for two to three minutes. Close your eyes, breathe naturally, and let your nervous system absorb the work. You can roll your feet out, turn your palms up, and do nothing at all."
+    "cooldown": "Supine breathing position (knees bent, feet flat) for 2 minutes, focus on 5-second inhales and 7-second exhales to activate parasympathetic nervous system",
+    "description": "A 25-minute guided mobility session performed on your back and side, targeting the hips, shoulders, and thoracic spine—areas that tighten after strength training and running. Gentle, low-intensity movement restores range of motion and reduces soreness without adding fatigue."
   },
   "meal": {
-    "id": "efb9898b-7a32-4c52-a799-a93409bcfc41",
-    "title": "Seared Tuna and Edamame Rice Bowl",
-    "description": "Canned solid albacore works just as well as fresh for this bowl on a busy weekday. Keep a few cans in your pantry and this goes from zero to done in under ten minutes.",
-    "meal_type": "lunch",
+    "id": "fa01102c-d1f0-41d6-8692-f1f132f10b79",
+    "title": "Seared Cod and Roasted Red Pepper Quinoa Bowl",
+    "description": "Jarred roasted red peppers are the shortcut that makes this weeknight-friendly. They add sweetness and depth with zero extra prep — just drain and slice.",
+    "meal_type": "dinner",
     "macro_profile": "high_protein",
     "difficulty": "easy",
     "cuisine": "",
-    "calories": 520,
-    "protein_g": 46,
-    "carbs_g": 42,
-    "fat_g": 14,
+    "calories": 526,
+    "protein_g": 42,
+    "carbs_g": 46,
+    "fat_g": 19,
     "fiber_g": 0,
-    "prep_minutes": 15,
+    "prep_minutes": 20,
     "cook_minutes": 0,
-    "ingredients": [],
-    "instructions": "Ingredients:\n2 sushi-grade or canned solid albacore tuna steaks (6 oz total) OR 2 cans solid white albacore tuna in water, drained\n1 cup cooked brown rice or jasmine rice\n1/2 cup shelled edamame (frozen and thawed)\n1/4 cucumber, thinly sliced\n1/4 avocado, sliced\n2 tbsp low-sodium soy sauce or tamari\n1 tsp sesame oil\n1 tsp rice vinegar\n1/2 tsp grated ginger (fresh or jarred)\n1 tsp sesame seeds\nOptional: red pepper flakes, sliced green onion\n\nInstructions:\n1. If using fresh tuna: pat dry and season lightly with salt. Heat a dry skillet over high heat, sear tuna 60 to 90 seconds per side until just opaque on the outside. Slice. If using canned tuna: drain well and flake. 2. Whisk together soy sauce, sesame oil, rice vinegar, and ginger in a small bowl to make the dressing. 3. Build the bowl: rice on the bottom, then tuna, edamame, cucumber, and avocado arranged on top. 4. Drizzle dressing over everything, finish with sesame seeds and optional toppings.",
+    "ingredients": [
+      "2 cod fillets (6 oz each)",
+      "3/4 cup quinoa, rinsed",
+      "1 cup roasted red peppers, sliced (jarred is fine)",
+      "1 cup baby spinach",
+      "1/4 cup cucumber, diced",
+      "2 tbsp olive oil",
+      "1 tbsp lemon juice",
+      "1 tsp smoked paprika",
+      "1/2 tsp garlic powder",
+      "Salt and black pepper to taste",
+      "2 tbsp plain Greek yogurt (for serving)"
+    ],
+    "instructions": "Cook quinoa per package instructions, about 15 minutes. While it cooks, pat cod dry and season with smoked paprika, garlic powder, salt, and pepper. Heat olive oil in a non-stick pan over medium-high and sear the cod for 3-4 minutes per side until golden and flaky. Toss cooked quinoa with roasted peppers, spinach, cucumber, lemon juice, and a drizzle of olive oil. Serve cod on top of the quinoa base with a small spoonful of Greek yogurt on the side.",
     "tip": "",
     "goal_affinity": [],
     "image_url": ""
