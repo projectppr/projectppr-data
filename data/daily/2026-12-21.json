@@ -1,225 +1,194 @@
 {
   "date": "2026-12-21",
   "dateLabel": "Monday, December 21, 2026",
-  "generatedAt": "2026-12-22T00:25:27.984Z",
+  "generatedAt": "2026-12-22T00:33:40.583Z",
   "articles": [
     {
-      "category": "GUT HEALTH",
-      "topic": "Centenarians share a distinctive gut bacteria trait",
-      "headline": "What 100-Year-Olds' Gut Bacteria Know That You Don't",
-      "body": "Scientists just discovered that centenarians share a unique gut bacteria characteristic linked to exceptional longevity. The researchers engineered bacteria with this same protective function and tested it in aged mice, which improved their metabolic health. The key insight: it's not just which bacteria you have, but what those bacteria actually do. This discovery opens a new door for targeted interventions that could help the rest of us age healthier, without just swapping out different microbial species.",
-      "takeaway": "Focus on what your gut bacteria do, not just which types you have. Enhance their beneficial functions through diet and lifestyle to support metabolic health as you age.",
-      "source": "ScienceDaily",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
-      "pexelsQuery": "gut bacteria microscope",
+      "category": "LONGEVITY",
+      "topic": "Positive outlook slows aging in later years",
+      "headline": "Your Mindset About Aging Shapes How Fast You Actually Age",
+      "body": "Yale researchers tracked 4,000 adults ages 19 to 94 over three years and found something striking: 45% of adults 65+ improved in at least one area—32% improved cognitively and 28% improved physically. But here's the real finding—people who held more positive attitudes about their own aging were significantly more likely to show these gains. Your brain doesn't just respond to what happens to you. It responds to what you believe about what happens to you. If you think aging means decline, your body starts believing it too.",
+      "takeaway": "Reframe aging as a journey you control, not an inevitable decline. Research shows optimism about your own aging is one of the most predictive factors for actual improvement in strength and cognition.",
+      "source": "Geriatrics, Yale School of Public Health 2026",
+      "sourceUrl": "https://www.success.com/longevity-research-2026-new-findings",
+      "pexelsQuery": "older adult smiling strength training happy",
       "photo": {
-        "url": "https://images.pexels.com/photos/10448365/pexels-photo-10448365.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/10448365/pexels-photo-10448365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "turek",
-        "photographerUrl": "https://www.pexels.com/@turek3024",
-        "photoPageUrl": "https://www.pexels.com/photo/microorganisms-under-a-microscope-10448365/",
-        "avgColor": "#6B7278"
+        "url": "https://images.pexels.com/photos/4720761/pexels-photo-4720761.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4720761/pexels-photo-4720761.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ketut Subiyanto",
+        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
+        "photoPageUrl": "https://www.pexels.com/photo/man-in-blue-tank-top-exercising-with-a-dumbbell-4720761/",
+        "avgColor": "#6D6545"
       }
     },
     {
-      "category": "NUTRITION",
-      "topic": "Overall diet quality beats focus on processing level",
-      "headline": "Diet Quality Matters Way More Than Whether Food Is Processed",
-      "body": "A new study published in the European Heart Journal looked at plant-based diets and found something clear: the nutritional quality of what you eat is what actually determines your heart health and disease risk, not whether the food was processed or not. Researchers tracked people eating plant-based diets with different processing levels and found cardiovascular outcomes, type 2 diabetes risk, and mortality all hinged on overall nutrition quality. It's the fundamentals that win. Focus on nutrient density and whole foods when possible, but don't obsess over processing claims.",
-      "takeaway": "Build your diet around nutritional quality first. Processed or not matters less than the actual nutrients you're consuming.",
-      "source": "Harvard School of Public Health",
-      "sourceUrl": "https://hsph.harvard.edu/news/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes/",
-      "pexelsQuery": "healthy food salad vegetables",
+      "category": "HYDRATION",
+      "topic": "Electrolytes boost fluid retention after fasting",
+      "headline": "Electrolytes Hold Water Better Than Plain Fluids After You Fast",
+      "body": "A December 2026 study in Asia Pacific Journal of Clinical Nutrition tested what happens when you rehydrate after fasting. Plain water works, but electrolyte beverages work smarter. The electrolyte group showed lower cumulative urine output and significantly higher fluid retention compared to those drinking plain water alone. Translation: your body held onto more of what you drank. After exercise, travel, or any bout of dehydration, salt matters. It's not just about drinking more water—it's about keeping the water your body needs.",
+      "takeaway": "If you're rehydrating after intense exercise or fasting, add electrolytes. Plain water leaves more fluid in your urine. Electrolyte solutions help your body retain what it needs.",
+      "source": "Asia Pacific Journal of Clinical Nutrition, December 2026",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pubmed/43162015",
+      "pexelsQuery": "electrolyte drink water bottle hydration",
       "product": {
-        "id": "body-002",
-        "name": "Greater Goods Digital Food Scale",
-        "brand": "Greater Goods",
-        "asin": "B09QFWXSD8",
-        "url": "https://www.amazon.com/dp/B09QFWXSD8?tag=chrisolson04-20",
-        "category": "kitchen",
-        "price_range": "$",
+        "id": "nut-001",
+        "name": "Skratch Labs Hydration Mix",
+        "brand": "Skratch Labs",
+        "asin": "B075NDRY1C",
+        "url": "https://www.amazon.com/dp/B075NDRY1C?tag=chrisolson04-20",
+        "category": "nutrition",
+        "price_range": "$$",
         "keywords": [
-          "nutrition",
-          "calories",
-          "macros",
-          "meal prep",
-          "food tracking",
-          "portion",
-          "weight loss",
-          "protein"
-        ],
-        "blurb": "Measure your food for two weeks and you will understand your body better than any diet book."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/31212423/pexels-photo-31212423.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/31212423/pexels-photo-31212423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Miff Ibra",
-        "photographerUrl": "https://www.pexels.com/@miff-ibra-387362143",
-        "photoPageUrl": "https://www.pexels.com/photo/fresh-green-salad-being-prepared-in-kitchen-31212423/",
-        "avgColor": "#696C51"
-      }
-    },
-    {
-      "category": "HEART HEALTH",
-      "topic": "AI-powered ECG screening catches hidden cardiovascular disease",
-      "headline": "An ECG with AI Just Caught Cardiovascular Disease in 76% of Screenings",
-      "body": "A real-world implementation study tested an FDA-approved AI-powered ECG system in routine health check-ups. Among 443 screen-positive people who got follow-up imaging, nearly 76% had at least one cardiovascular abnormality—including valvular disease, heart rhythm problems, diastolic dysfunction, and coronary artery disease. The AI tool caught disease early that might otherwise go undetected. This matters because asymptomatic cardiovascular disease is silent and deadly. The AI-ECG works as a broad screening net, not just for one condition but for a spectrum of cardiac issues.",
-      "takeaway": "Early cardiovascular screening with AI-ECG can flag hidden disease before symptoms appear. Ask your doctor about this tool at your next checkup.",
-      "source": "European Heart Journal Digital Health",
-      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876737",
-      "pexelsQuery": "heart rhythm monitor ECG",
-      "product": {
-        "id": "watch-001",
-        "name": "Garmin Forerunner 255",
-        "brand": "Garmin",
-        "asin": "B09WTYT878",
-        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
-        "category": "wearables",
-        "price_range": "$$$",
-        "keywords": [
-          "triathlon",
+          "hydration",
+          "electrolytes",
           "running",
           "cycling",
-          "swimming",
-          "gps",
-          "watch",
-          "heart rate",
-          "training load",
-          "garmin"
+          "triathlon",
+          "endurance",
+          "sports drink",
+          "fueling"
         ],
-        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+        "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/7108350/pexels-photo-7108350.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/7108350/pexels-photo-7108350.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Pavel Danilyuk",
-        "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
-        "photoPageUrl": "https://www.pexels.com/photo/a-man-lying-on-the-bed-7108350/",
-        "avgColor": "#9C9F9E"
+        "url": "https://images.pexels.com/photos/8539228/pexels-photo-8539228.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8539228/pexels-photo-8539228.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Polina Tankilevitch",
+        "photographerUrl": "https://www.pexels.com/@polina-tankilevitch",
+        "photoPageUrl": "https://www.pexels.com/photo/a-person-holding-clear-glass-bottle-8539228/",
+        "avgColor": "#AE9C84"
       }
     },
     {
-      "category": "WEARABLES & TECH",
-      "topic": "Wearables shift from tracking metrics to behavior change",
-      "headline": "Your Wearable Just Became a Behavior Change Tool, Not Just a Counter",
-      "body": "The wearables market split in December 2026. Smart rings now lead for sleep and recovery tracking with passive biometric data. Smartwatches handle daily business and notifications without constant phone distraction. Smart glasses capture work hands-free. But the real shift: wearables stopped being measurement tools and became behavior tools. They don't just tell you what happened; they're designed to change how you act. For busy professionals, this means your wearable stack now serves dual purpose—data collection plus behavioral nudge. That's the new frontier.",
-      "takeaway": "Pick wearables based on behavior change, not just metric collection. Rings for recovery, watches for daily flow, glasses for hands-free work.",
-      "source": "Wearable Technology Trends Report",
-      "sourceUrl": "https://blog.mean.ceo/wearable-technology-trends-december-2026/",
-      "pexelsQuery": "smartwatch fitness wearable device",
-      "product": {
-        "id": "watch-001",
-        "name": "Garmin Forerunner 255",
-        "brand": "Garmin",
-        "asin": "B09WTYT878",
-        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
-        "category": "wearables",
-        "price_range": "$$$",
-        "keywords": [
-          "triathlon",
-          "running",
-          "cycling",
-          "swimming",
-          "gps",
-          "watch",
-          "heart rate",
-          "training load",
-          "garmin"
-        ],
-        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
-      },
+      "category": "GENETICS",
+      "topic": "Athletic ability shaped by hundreds of genes",
+      "headline": "Your Genes Set a Range, Not a Ceiling. Here's Why It Matters",
+      "body": "A systematic review analyzing 204 studies published through March 2026 confirms what geneticists have long suspected: athletic performance is polygenic. That means hundreds of genes—not one or two—influence your capacity for strength, endurance, speed, and how well you respond to training. Individual genes like ACTN3 or ACE have minimal impact alone. The real story is that genetics accounts for about 66% of athletic status variation, but that advantage is spread across the entire genome. The hopeful part? Nearly everyone improves substantially with consistent training, and someone with average genetics who trains hard routinely surpasses a genetically gifted person who doesn't.",
+      "takeaway": "Stop looking for the one gene that makes you athletic. Your trainability—how strongly your body responds to work—matters more than raw inherited ability. Consistency beats genetics.",
+      "source": "Sports (Basel), October 2026",
+      "sourceUrl": "https://doi.org/10.3390/sports14100461",
+      "pexelsQuery": "dna helix athlete training strength",
       "photo": {
-        "url": "https://images.pexels.com/photos/15228780/pexels-photo-15228780.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/15228780/pexels-photo-15228780.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Tuğçe Açıkyürek",
-        "photographerUrl": "https://www.pexels.com/@fromtugce",
-        "photoPageUrl": "https://www.pexels.com/photo/smart-watch-on-hand-15228780/",
-        "avgColor": "#9A2E21"
+        "url": "https://images.pexels.com/photos/16966303/pexels-photo-16966303.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/16966303/pexels-photo-16966303.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ardit Mbrati",
+        "photographerUrl": "https://www.pexels.com/@ardit-mbrati-216809103",
+        "photoPageUrl": "https://www.pexels.com/photo/men-in-a-weightlifting-competition-16966303/",
+        "avgColor": "#4A4643"
+      }
+    },
+    {
+      "category": "STRESS",
+      "topic": "Exercise cuts cortisol levels year-round",
+      "headline": "150 Minutes a Week Actually Lowers Your Resting Stress Hormone",
+      "body": "A 2026 randomized trial followed 130 midlife adults for a full year. One group did 150 minutes of aerobic exercise per week—that's the standard guideline, nothing extreme. By the end of 12 months, their long-term cortisol levels dropped measurably. This wasn't just immediate post-workout relief. This was sustained reduction in baseline stress hormone across the entire year. The standout result: meeting the guideline—not exceeding it—was enough. You don't need to become an endurance athlete to lower your stress load. Consistency at a moderate level rewires your nervous system.",
+      "takeaway": "Hit 150 minutes of aerobic exercise weekly and your body's baseline stress response actually improves. This is one of the few interventions shown to lower long-term cortisol, not just perceived stress.",
+      "source": "Journal of Sport and Health Science, October 2026",
+      "sourceUrl": "https://blog.healthafter40science.com/articles/2026-10-10-exercise-cortisol-stress-trial",
+      "pexelsQuery": "person running aerobic exercise outdoor movement",
+      "photo": {
+        "url": "https://images.pexels.com/photos/12932382/pexels-photo-12932382.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/12932382/pexels-photo-12932382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Atlantic Ambience",
+        "photographerUrl": "https://www.pexels.com/@freestockpro",
+        "photoPageUrl": "https://www.pexels.com/photo/a-man-listening-to-music-while-running-12932382/",
+        "avgColor": "#AEC6CA"
       }
     }
   ],
   "quote": {
-    "text": "Longevity is not simply about adding years to life, but about building the capacity to live those years with energy and resilience.",
-    "author": "Dr. George Gaitanos",
-    "context": "Wellness expert and longevity specialist who reframes health as a skill, not a score."
+    "text": "The future of health is measured by function, not age.",
+    "author": "Thought Leaders in Longevity Science",
+    "context": "From 2026 research reframing how we define healthy aging in midlife and beyond."
   },
   "workout": {
-    "id": "a33cb324-0a70-48bc-bede-1cfbf345635b",
+    "id": "c0c1498b-103f-452e-b4df-ca192c14ef5f",
     "todayType": "PUSH",
     "type": "STRENGTH",
     "sport": "strength",
     "workoutType": "push",
-    "title": "Hypertrophy Push: Bench Press Volume & Shoulder Accessory Block",
+    "title": "Press and Pulse: Chest and Shoulder Strength Starter",
     "difficulty": "Intermediate",
-    "duration": "55 min",
+    "duration": "30 min",
     "equipment": [
-      "barbell",
-      "flat bench",
-      "incline bench",
       "dumbbells",
-      "weight plates"
+      "floor"
     ],
-    "trainingZone": "z2",
+    "trainingZone": "mixed",
     "tags": [
-      "barbell_required",
-      "gym_required",
+      "minimal_equipment",
       "muscle_gain",
+      "push_dominant",
+      "under_30_min",
       "upper_body"
     ],
-    "tip": "On the bench press, pull the bar apart with your hands as you lower it — this external rotation cue keeps your elbows at roughly 45–60 degrees from the torso and protects the shoulder joint while increasing pec recruitment.",
-    "warmup": "8 min: 5 min light bike or treadmill walk | 10 band pull-aparts | 10 scapular push-ups | 10 arm circles each direction | 2 sets × 8 push-ups with controlled tempo focusing on chest stretch at bottom",
+    "tip": "If you only have one set of dumbbells, adjust tempo to increase difficulty. Slow the lowering phase to 3 seconds on every press to keep the muscles working even with lighter weight.",
+    "warmup": "Do 10 arm circles each direction, 10 shoulder rolls, and 10 slow push-ups to grease the groove. Finish with 30 seconds of torso rotations to open the chest before loading.",
     "exercises": [
       {
-        "name": "Barbell Bench Press",
-        "sets": "4",
-        "reps": "10 reps @ 70% 1RM",
-        "notes": "Grip slightly wider than shoulder-width. Retract and depress scapulae before unracking. Lower bar to lower chest with 2-sec eccentric, pause 1 sec, then press. Feet flat, glutes in light contact with bench. Rest 2 min between sets. Do not rush — quality rep shape at this loading is the stimulus."
+        "name": "Dumbbell Floor Press",
+        "sets": "3",
+        "reps": "12",
+        "notes": "Keep your elbows at 45 degrees from your torso, not flared wide. Press to full extension but don't let elbows hyperlock at the top."
       },
       {
-        "name": "Incline Dumbbell Press",
-        "sets": "4",
-        "reps": "10 reps @ RPE 7",
-        "notes": "Bench at 30–45 degrees. Press in a slight arc toward center at top, fully lower to a chest stretch at the bottom. Do not let elbows flare past 70 degrees. This targets the clavicular head of the pec — feel the stretch at the bottom of each rep. Rest 90 sec between sets."
+        "name": "Dumbbell Overhead Press (seated or standing)",
+        "sets": "3",
+        "reps": "10",
+        "notes": "Brace your core before each rep. Press straight up, not forward. If standing, keep a slight knee bend to protect your lower back."
+      },
+      {
+        "name": "Push-Up with Pause",
+        "sets": "3",
+        "reps": "8",
+        "notes": "Lower yourself over 2 counts, pause for 1 second at the bottom, then press back up. Hands just wider than shoulder-width. Modify to knees if needed."
       },
       {
         "name": "Dumbbell Lateral Raise",
         "sets": "3",
-        "reps": "12 reps @ RPE 6",
-        "notes": "Stand tall, slight forward lean at hips. Lead with elbows — not wrists — as you raise to shoulder height. Pause 1 sec at top, lower with control over 2 sec. This is isolation work, so keep the weight moderate and eliminate momentum. Rest 60 sec between sets."
+        "reps": "12",
+        "notes": "Use lighter dumbbells than you think you need. Lead with your elbows, not your wrists. Stop when arms reach shoulder height."
+      },
+      {
+        "name": "Tricep Overhead Extension (one dumbbell, both hands)",
+        "sets": "3",
+        "reps": "12",
+        "notes": "Keep elbows close to your head throughout the movement. Only your forearms move. Squeeze at the top before lowering slowly."
       }
     ],
     "exerciseText": "",
-    "cooldown": "7 min: Doorway or rack chest stretch — 60 sec each side | Cross-body shoulder stretch — 45 sec each side | Neck side-bend stretch — 30 sec each side | Child's pose with arms extended — 60 sec | Thoracic extension over foam roller — 10 slow extensions",
-    "description": "This hypertrophy-phase push session anchors around the barbell bench press at 65–75% 1RM, targeting chest thickness and pressing strength endurance across four working sets. Incline dumbbell press follows to shift emphasis to the upper chest and develop pressing symmetry under fatigue. A lateral raise accessory finishes the session to isolate the medial deltoid and support long-term shoulder health."
+    "cooldown": "Finish with a 30-second doorframe chest stretch on each side and 60 seconds of slow neck rolls. Shake out your arms and take 5 deep breaths.",
+    "description": "Warmup: Do 10 arm circles each direction, 10 shoulder rolls, and 10 slow push-ups to grease the groove. Finish with 30 seconds of torso rotations to open the chest before loading. Dumbbell Floor Press: 3 sets x 12 — Keep your elbows at 45 degrees from your torso, not flared wide. Press to full extension but don't let elbows hyperlock at the top. Dumbbell Overhead Press (seated or standing): 3 sets x 10 — Brace your core before each rep. Press straight up, not forward. If standing, keep a slight knee bend to protect your lower back. Push-Up with Pause: 3 sets x 8 — Lower yourself over 2 counts, pause for 1 second at the bottom, then press back up. Hands just wider than shoulder-width. Modify to knees if needed. Dumbbell Lateral Raise: 3 sets x 12 — Use lighter dumbbells than you think you need. Lead with your elbows, not your wrists. Stop when arms reach shoulder height. Tricep Overhead Extension (one dumbbell, both hands): 3 sets x 12 — Keep elbows close to your head throughout the movement. Only your forearms move. Squeeze at the top before lowering slowly. Cooldown: Finish with a 30-second doorframe chest stretch on each side and 60 seconds of slow neck rolls. Shake out your arms and take 5 deep breaths."
   },
   "meal": {
-    "id": "eccffb3d-6e40-40c0-8689-15483d7a0ab1",
-    "title": "Chicken & White Rice Bowl with Steamed Carrots",
-    "description": "A bland, easy-to-digest pre-race meal designed to fuel without shocking your gut. The soft carbs and lean protein give you glycogen without fiber or fat that slow digestion.",
-    "meal_type": "race_day",
-    "macro_profile": "performance",
+    "id": "fa34a51b-02c7-496c-912f-d7db0ff7cbb0",
+    "title": "Cotija & Black Bean Crispy Tortilla Stack",
+    "description": "Crispy baked tortilla chips layered with seasoned black beans and crumbly cotija cheese—a handheld Mexican-inspired snack with serious plant-based protein and fiber. No greasy frying, all satisfying crunch.",
+    "meal_type": "snack",
+    "macro_profile": "high_protein",
     "difficulty": "easy",
-    "cuisine": "american",
-    "calories": 582,
-    "protein_g": 41,
-    "carbs_g": 80,
-    "fat_g": 9,
-    "fiber_g": 2,
+    "cuisine": "mexican",
+    "calories": 280,
+    "protein_g": 10,
+    "carbs_g": 33,
+    "fat_g": 13,
+    "fiber_g": 5,
     "prep_minutes": 5,
-    "cook_minutes": 15,
+    "cook_minutes": 12,
     "ingredients": [
-      "150g skinless chicken breast",
-      "1.5 cups cooked white rice",
-      "1 cup steamed carrots",
-      "1 tsp salt",
-      "1 tsp light olive oil",
-      "black pepper to taste"
+      "4 small corn tortillas",
+      "1 tbsp olive oil",
+      "100g canned black beans, drained",
+      "0.5 tsp cumin",
+      "0.25 tsp chili powder",
+      "pinch of salt",
+      "30g crumbled cotija cheese"
     ],
-    "instructions": "1. Boil or steam carrots until tender, about 8 minutes.\n2. Pan-sear chicken breast in olive oil over medium-high heat for 6–7 minutes per side until internal temp reaches 165°F.\n3. Slice chicken and arrange over warm white rice.\n4. Add steamed carrots to the side.\n5. Season lightly with salt and pepper; eat 2–3 hours before race start.",
-    "tip": "White rice and carrots are low-FODMAP and low-fiber, making them ideal for race morning. Cook rice the night before and reheat, or use microwaveable rice packs for zero stress.",
+    "instructions": "1. Slice tortillas into quarters and toss with olive oil, salt, and a pinch of cumin.\n2. Spread on a baking sheet and bake at 375°F for 10–12 minutes until golden and crispy.\n3. Warm black beans in a small pan with chili powder and remaining cumin (2 minutes).\n4. Layer cooled tortilla chips with warm beans and top with cotija cheese.\n5. Eat immediately while chips are crispy.",
+    "tip": "Bake the tortilla chips in bulk on meal-prep day—they keep crisp for 3 days in an airtight container, and you can assemble the snack 5 minutes before eating.",
     "goal_affinity": [
-      "endurance",
-      "triathlon"
+      "general_fitness",
+      "recovery"
     ],
     "image_url": ""
   }
