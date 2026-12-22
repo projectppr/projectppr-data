@@ -1,35 +1,17 @@
 {
   "date": "2026-12-21",
   "dateLabel": "Monday, December 21, 2026",
-  "generatedAt": "2026-12-22T00:33:40.583Z",
+  "generatedAt": "2026-12-22T00:49:11.331Z",
   "articles": [
     {
-      "category": "LONGEVITY",
-      "topic": "Positive outlook slows aging in later years",
-      "headline": "Your Mindset About Aging Shapes How Fast You Actually Age",
-      "body": "Yale researchers tracked 4,000 adults ages 19 to 94 over three years and found something striking: 45% of adults 65+ improved in at least one area—32% improved cognitively and 28% improved physically. But here's the real finding—people who held more positive attitudes about their own aging were significantly more likely to show these gains. Your brain doesn't just respond to what happens to you. It responds to what you believe about what happens to you. If you think aging means decline, your body starts believing it too.",
-      "takeaway": "Reframe aging as a journey you control, not an inevitable decline. Research shows optimism about your own aging is one of the most predictive factors for actual improvement in strength and cognition.",
-      "source": "Geriatrics, Yale School of Public Health 2026",
-      "sourceUrl": "https://www.success.com/longevity-research-2026-new-findings",
-      "pexelsQuery": "older adult smiling strength training happy",
-      "photo": {
-        "url": "https://images.pexels.com/photos/4720761/pexels-photo-4720761.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/4720761/pexels-photo-4720761.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Ketut Subiyanto",
-        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
-        "photoPageUrl": "https://www.pexels.com/photo/man-in-blue-tank-top-exercising-with-a-dumbbell-4720761/",
-        "avgColor": "#6D6545"
-      }
-    },
-    {
-      "category": "HYDRATION",
-      "topic": "Electrolytes boost fluid retention after fasting",
-      "headline": "Electrolytes Hold Water Better Than Plain Fluids After You Fast",
-      "body": "A December 2026 study in Asia Pacific Journal of Clinical Nutrition tested what happens when you rehydrate after fasting. Plain water works, but electrolyte beverages work smarter. The electrolyte group showed lower cumulative urine output and significantly higher fluid retention compared to those drinking plain water alone. Translation: your body held onto more of what you drank. After exercise, travel, or any bout of dehydration, salt matters. It's not just about drinking more water—it's about keeping the water your body needs.",
-      "takeaway": "If you're rehydrating after intense exercise or fasting, add electrolytes. Plain water leaves more fluid in your urine. Electrolyte solutions help your body retain what it needs.",
-      "source": "Asia Pacific Journal of Clinical Nutrition, December 2026",
-      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pubmed/43162015",
-      "pexelsQuery": "electrolyte drink water bottle hydration",
+      "category": "GUT HEALTH",
+      "topic": "Tree nuts gut bacteria diabetes risk",
+      "headline": "Walnuts and Almonds Feed Your Gut. Your Gut Decides Your Diabetes Risk.",
+      "body": "New research from Harvard found that eating tree nuts rewires your gut microbiome in ways that matter. One specific bacterium, Maccoyibacter intestinihominis, showed up more in people who ate regular walnuts and almonds. And here's what matters: that one bacteria alone linked to a 39% lower diabetes risk. Each additional serving of tree nuts cut diabetes risk by roughly a third. The connection isn't coincidence. Your gut bacteria respond to what you eat, then signal metabolic changes that ripple through your whole body. Peanuts didn't trigger the same response, so it's specific to tree nuts.",
+      "takeaway": "Eat a small handful of walnuts, almonds, or pecans regularly. It's not about willpower—your gut does the work once you give it the right material.",
+      "source": "Harvard T.H. Chan School of Public Health, published in Gut",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-regular-tree-nut-intake-linked.html",
+      "pexelsQuery": "walnuts almonds tree nuts bowl",
       "product": {
         "id": "nut-001",
         "name": "Skratch Labs Hydration Mix",
@@ -51,55 +33,73 @@
         "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/8539228/pexels-photo-8539228.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/8539228/pexels-photo-8539228.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Polina Tankilevitch",
-        "photographerUrl": "https://www.pexels.com/@polina-tankilevitch",
-        "photoPageUrl": "https://www.pexels.com/photo/a-person-holding-clear-glass-bottle-8539228/",
-        "avgColor": "#AE9C84"
+        "url": "https://images.pexels.com/photos/1080070/pexels-photo-1080070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/1080070/pexels-photo-1080070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "João  Jesus",
+        "photographerUrl": "https://www.pexels.com/@joaojesusdesign",
+        "photoPageUrl": "https://www.pexels.com/photo/three-brown-nuts-1080070/",
+        "avgColor": "#926A73"
       }
     },
     {
-      "category": "GENETICS",
-      "topic": "Athletic ability shaped by hundreds of genes",
-      "headline": "Your Genes Set a Range, Not a Ceiling. Here's Why It Matters",
-      "body": "A systematic review analyzing 204 studies published through March 2026 confirms what geneticists have long suspected: athletic performance is polygenic. That means hundreds of genes—not one or two—influence your capacity for strength, endurance, speed, and how well you respond to training. Individual genes like ACTN3 or ACE have minimal impact alone. The real story is that genetics accounts for about 66% of athletic status variation, but that advantage is spread across the entire genome. The hopeful part? Nearly everyone improves substantially with consistent training, and someone with average genetics who trains hard routinely surpasses a genetically gifted person who doesn't.",
-      "takeaway": "Stop looking for the one gene that makes you athletic. Your trainability—how strongly your body responds to work—matters more than raw inherited ability. Consistency beats genetics.",
-      "source": "Sports (Basel), October 2026",
-      "sourceUrl": "https://doi.org/10.3390/sports14100461",
-      "pexelsQuery": "dna helix athlete training strength",
+      "category": "HEART HEALTH",
+      "topic": "Pomegranate urolithin A heart function",
+      "headline": "One Fruit Compound Just Showed It Can Fix a Broken Heart. Here's What You Need to Know.",
+      "body": "King's College London researchers discovered something unexpected: a compound your body makes after eating pomegranates improved heart function by up to 80% in early tests. The compound, urolithin A, comes from pomegranates, walnuts, and certain berries. It works by activating a specific protein that helps your heart muscle relax properly. This matters because heart failure with preserved ejection fraction—where your heart can't relax even though it pumps fine—is one of the hardest forms to treat. The researchers tested urolithin A on animal models and engineered human heart tissue. Both showed reduced scarring and improved muscle relaxation. It's early research, but it shows what real food compounds can do.",
+      "takeaway": "Pomegranate isn't a cure. But eating pomegranates, walnuts, and berries gives your cardiovascular system compounds your body has evolved to use.",
+      "source": "King's College London, British Heart Foundation",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
+      "pexelsQuery": "pomegranate cut fruit red",
       "photo": {
-        "url": "https://images.pexels.com/photos/16966303/pexels-photo-16966303.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/16966303/pexels-photo-16966303.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Ardit Mbrati",
-        "photographerUrl": "https://www.pexels.com/@ardit-mbrati-216809103",
-        "photoPageUrl": "https://www.pexels.com/photo/men-in-a-weightlifting-competition-16966303/",
-        "avgColor": "#4A4643"
+        "url": "https://images.pexels.com/photos/5989139/pexels-photo-5989139.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/5989139/pexels-photo-5989139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Milada Vigerova",
+        "photographerUrl": "https://www.pexels.com/@milivigerova",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-shot-of-slices-of-pomegranate-on-a-black-surface-5989139/",
+        "avgColor": "#372A2C"
       }
     },
     {
-      "category": "STRESS",
-      "topic": "Exercise cuts cortisol levels year-round",
-      "headline": "150 Minutes a Week Actually Lowers Your Resting Stress Hormone",
-      "body": "A 2026 randomized trial followed 130 midlife adults for a full year. One group did 150 minutes of aerobic exercise per week—that's the standard guideline, nothing extreme. By the end of 12 months, their long-term cortisol levels dropped measurably. This wasn't just immediate post-workout relief. This was sustained reduction in baseline stress hormone across the entire year. The standout result: meeting the guideline—not exceeding it—was enough. You don't need to become an endurance athlete to lower your stress load. Consistency at a moderate level rewires your nervous system.",
-      "takeaway": "Hit 150 minutes of aerobic exercise weekly and your body's baseline stress response actually improves. This is one of the few interventions shown to lower long-term cortisol, not just perceived stress.",
-      "source": "Journal of Sport and Health Science, October 2026",
-      "sourceUrl": "https://blog.healthafter40science.com/articles/2026-10-10-exercise-cortisol-stress-trial",
-      "pexelsQuery": "person running aerobic exercise outdoor movement",
+      "category": "HORMONES",
+      "topic": "Menstrual cycle exercise performance perception",
+      "headline": "Your Cycle Makes Hard Days Feel Harder. Your Strength Stays the Same.",
+      "body": "New research from the University of Oregon settles a question that's confused athletes for years: Does your menstrual cycle actually weaken you? No. But it changes how hard work feels. During the luteal phase, when progesterone peaks, women reported workouts felt more difficult. Their actual performance didn't drop. This distinction matters. Your nervous system perceives harder exertion when progesterone is elevated, but your muscles stay strong. The confusion happens because perception shapes behavior. When something feels harder, you might hold back. The science says your strength is stable across your cycle. Your hormones don't weaken you—they just change the signal your brain receives.",
+      "takeaway": "If your workouts feel harder mid-cycle, that's normal and temporary. Your body isn't weaker. Expect the perception shift and push through it.",
+      "source": "University of Oregon, Journal of Applied Physiology",
+      "sourceUrl": "https://news.uoregon.edu/hormonal-fluctuations-effects-womens-exercise-performance",
+      "pexelsQuery": "woman running workout fitness",
       "photo": {
-        "url": "https://images.pexels.com/photos/12932382/pexels-photo-12932382.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/12932382/pexels-photo-12932382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Atlantic Ambience",
-        "photographerUrl": "https://www.pexels.com/@freestockpro",
-        "photoPageUrl": "https://www.pexels.com/photo/a-man-listening-to-music-while-running-12932382/",
-        "avgColor": "#AEC6CA"
+        "url": "https://images.pexels.com/photos/13373623/pexels-photo-13373623.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/13373623/pexels-photo-13373623.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "ἐμμανυελ  ",
+        "photographerUrl": "https://www.pexels.com/@227888035",
+        "photoPageUrl": "https://www.pexels.com/photo/grayscale-photo-of-a-person-running-on-street-sidewalk-13373623/",
+        "avgColor": "#313131"
+      }
+    },
+    {
+      "category": "NUTRITION",
+      "topic": "Diet quality processing levels cardiometabolic health",
+      "headline": "Stop Obsessing Over Processing. Your Diet Pattern Is What Actually Works.",
+      "body": "Harvard researchers just proved what smart nutritionists have known for years: a healthy diet works whether the food is processed or not. The study looked at thousands of people tracking what they ate. Participants with the highest diet quality scores—regardless of whether they ate ultraprocessed foods—saw their cardiovascular disease risk drop 14-18%, type 2 diabetes risk drop 33-34%, and mortality risk drop 7-11%. The processing level made almost no difference. What mattered was the nutritional content. A processed whole-grain bar beats a fresh pastry. A frozen vegetable mix beats fresh-fried fast food. Stop wasting mental energy on processing labels. Focus on whether the food moves you toward the nutritional pattern you're trying to build.",
+      "takeaway": "Pick whole foods when possible, but don't avoid a frozen vegetable or canned fish just because it says processed. Diet pattern beats processing purity every time.",
+      "source": "Harvard T.H. Chan School of Public Health, European Heart Journal",
+      "sourceUrl": "https://hsph.harvard.edu/news/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes/",
+      "pexelsQuery": "healthy food meal plate vegetables",
+      "photo": {
+        "url": "https://images.pexels.com/photos/812860/pexels-photo-812860.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/812860/pexels-photo-812860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Matthew Barra",
+        "photographerUrl": "https://www.pexels.com/@matthew-barra-178916",
+        "photoPageUrl": "https://www.pexels.com/photo/round-white-ceramic-plate-and-silver-colored-fork-and-knife-on-brown-surface-812860/",
+        "avgColor": "#9E6F5A"
       }
     }
   ],
   "quote": {
-    "text": "The future of health is measured by function, not age.",
-    "author": "Thought Leaders in Longevity Science",
-    "context": "From 2026 research reframing how we define healthy aging in midlife and beyond."
+    "text": "The way you think influences the way you feel, and the way you feel determines how you act. So I will never give up, and I will never give in.",
+    "author": "Craig Sager",
+    "context": "Sports reporter and cancer survivor who redefined resilience during his battle with leukemia."
   },
   "workout": {
     "id": "c0c1498b-103f-452e-b4df-ca192c14ef5f",
@@ -161,34 +161,32 @@
     "description": "Warmup: Do 10 arm circles each direction, 10 shoulder rolls, and 10 slow push-ups to grease the groove. Finish with 30 seconds of torso rotations to open the chest before loading. Dumbbell Floor Press: 3 sets x 12 — Keep your elbows at 45 degrees from your torso, not flared wide. Press to full extension but don't let elbows hyperlock at the top. Dumbbell Overhead Press (seated or standing): 3 sets x 10 — Brace your core before each rep. Press straight up, not forward. If standing, keep a slight knee bend to protect your lower back. Push-Up with Pause: 3 sets x 8 — Lower yourself over 2 counts, pause for 1 second at the bottom, then press back up. Hands just wider than shoulder-width. Modify to knees if needed. Dumbbell Lateral Raise: 3 sets x 12 — Use lighter dumbbells than you think you need. Lead with your elbows, not your wrists. Stop when arms reach shoulder height. Tricep Overhead Extension (one dumbbell, both hands): 3 sets x 12 — Keep elbows close to your head throughout the movement. Only your forearms move. Squeeze at the top before lowering slowly. Cooldown: Finish with a 30-second doorframe chest stretch on each side and 60 seconds of slow neck rolls. Shake out your arms and take 5 deep breaths."
   },
   "meal": {
-    "id": "fa34a51b-02c7-496c-912f-d7db0ff7cbb0",
-    "title": "Cotija & Black Bean Crispy Tortilla Stack",
-    "description": "Crispy baked tortilla chips layered with seasoned black beans and crumbly cotija cheese—a handheld Mexican-inspired snack with serious plant-based protein and fiber. No greasy frying, all satisfying crunch.",
-    "meal_type": "snack",
+    "id": "f3388272-779f-4e7f-b812-ca36cc9f8883",
+    "title": "Cottage Cheese & Berries with Granola Crunch",
+    "description": "High-protein cottage cheese layered with fresh berries and a handful of granola—delivers immediate protein and carbs for muscle repair while being light enough to sit well post-training. It's also dairy-based, which research shows aids recovery.",
+    "meal_type": "post_workout",
     "macro_profile": "high_protein",
     "difficulty": "easy",
-    "cuisine": "mexican",
-    "calories": 280,
-    "protein_g": 10,
-    "carbs_g": 33,
-    "fat_g": 13,
+    "cuisine": "scandinavian",
+    "calories": 402,
+    "protein_g": 28,
+    "carbs_g": 42,
+    "fat_g": 14,
     "fiber_g": 5,
-    "prep_minutes": 5,
-    "cook_minutes": 12,
+    "prep_minutes": 2,
+    "cook_minutes": 0,
     "ingredients": [
-      "4 small corn tortillas",
-      "1 tbsp olive oil",
-      "100g canned black beans, drained",
-      "0.5 tsp cumin",
-      "0.25 tsp chili powder",
-      "pinch of salt",
-      "30g crumbled cotija cheese"
+      "200g low-fat cottage cheese",
+      "100g mixed fresh berries",
+      "35g granola",
+      "½ tsp raw honey"
     ],
-    "instructions": "1. Slice tortillas into quarters and toss with olive oil, salt, and a pinch of cumin.\n2. Spread on a baking sheet and bake at 375°F for 10–12 minutes until golden and crispy.\n3. Warm black beans in a small pan with chili powder and remaining cumin (2 minutes).\n4. Layer cooled tortilla chips with warm beans and top with cotija cheese.\n5. Eat immediately while chips are crispy.",
-    "tip": "Bake the tortilla chips in bulk on meal-prep day—they keep crisp for 3 days in an airtight container, and you can assemble the snack 5 minutes before eating.",
+    "instructions": "1. Spoon cottage cheese into a bowl.\n2. Top with mixed berries (blueberries, strawberries, raspberries—whatever you have).\n3. Sprinkle granola over the fruit.\n4. Drizzle with a small amount of honey if desired.",
+    "tip": "Buy pre-portioned berries (frozen or fresh) to eliminate prep. Cottage cheese is a recovery powerhouse and keeps for 2 weeks—stock it in the fridge for grab-and-go meals anytime.",
     "goal_affinity": [
+      "recovery",
       "general_fitness",
-      "recovery"
+      "fat_loss"
     ],
     "image_url": ""
   }
