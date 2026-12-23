@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-23",
+  "dateLabel": "Wednesday, December 23, 2026",
+  "generatedAt": "2026-12-23T11:01:54.123Z",
+  "articles": [
+    {
+      "category": "SLEEP",
+      "topic": "Vitamin D and sleep duration",
+      "headline": "Low Vitamin D Steals 20 Minutes From Your Night—Here's the Fix",
+      "body": "Adults with high vitamin D levels slept nearly 20 minutes longer each night than those with low levels, according to Johns Hopkins research on 460 people over 40. Those deficient in D got about 23 minutes less sleep and experienced more nighttime wakefulness. The relationship was particularly pronounced in Black participants. Researchers used wearable devices to track actual sleep, not just what people remembered. The findings suggest vitamin D may play a role in sleep stability, though more research is needed to confirm whether supplementing directly improves sleep.",
+      "takeaway": "If you're struggling with sleep as you age, check your vitamin D levels. Optimal levels might be the difference between 6 and 6.3 hours of sleep—which compounds over time.",
+      "source": "Johns Hopkins Bloomberg School of Public Health / The Journals of Gerontology",
+      "sourceUrl": "https://doi.org/10.1093/gerona/glag212",
+      "pexelsQuery": "vitamin D supplement pill sun",
+      "product": {
+        "id": "sup-003",
+        "name": "Thorne Vitamin D3/K2",
+        "brand": "Thorne",
+        "asin": "B0797N3F9T",
+        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "vitamin d",
+          "bone health",
+          "immune system",
+          "supplement",
+          "deficiency",
+          "longevity",
+          "sun",
+          "endurance"
+        ],
+        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/3850725/pexels-photo-3850725.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3850725/pexels-photo-3850725.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "ready made",
+        "photographerUrl": "https://www.pexels.com/@readymade",
+        "photoPageUrl": "https://www.pexels.com/photo/medicines-on-the-table-3850725/",
+        "avgColor": "#A5A08E"
+      }
+    },
+    {
+      "category": "HEART HEALTH",
+      "topic": "Plaque in neck and legs predicts heart disease",
+      "headline": "A Five-Minute Ultrasound Could Catch Heart Disease Before Symptoms",
+      "body": "Plaque buildup in your neck and leg arteries can reveal hidden disease in your heart arteries long before you have symptoms, according to the PESA study published in JACC Cardiovascular Imaging. Researchers found that cholesterol deposits in the carotid arteries (neck) and femoral arteries (legs) strongly predicted the presence and severity of coronary artery disease. About 12% of middle-aged adults without any heart symptoms had non-calcified plaques in their coronary arteries. A simple 3D ultrasound of these accessible arteries took just minutes and was more sensitive than standard calcium scans at catching early disease.",
+      "takeaway": "If you're in your 40s or 50s, ask your doctor about carotid and femoral ultrasound screening. It's a painless way to catch silent atherosclerosis before it causes a heart attack.",
+      "source": "JACC: Cardiovascular Imaging / CNIC Spain",
+      "sourceUrl": "https://www.jacc.org/article/S1936-878X(26)00123-X/abstract",
+      "pexelsQuery": "ultrasound medical imaging heart",
+      "photo": {
+        "url": "https://images.pexels.com/photos/16388113/pexels-photo-16388113.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/16388113/pexels-photo-16388113.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Jorge Chan",
+        "photographerUrl": "https://www.pexels.com/@jorge-chan-515189442",
+        "photoPageUrl": "https://www.pexels.com/photo/ultrasound-scan-on-screen-16388113/",
+        "avgColor": "#7B7B73"
+      }
+    },
+    {
+      "category": "LONGEVITY",
+      "topic": "Experimental compound reverses bone aging",
+      "headline": "A Compound Just Reversed Bone Aging in Mice—Here's What It Means for You",
+      "body": "An experimental nitric oxide-releasing compound called NO-Cbi restored bone strength in 22-month-old mice (equivalent to 70-year-old humans), according to UC San Diego research published in Bone Research. The compound increased bone formation while slowing breakdown—the two processes that normally renew bone but become unbalanced with age. Treated mice showed 50% more spongy bone volume and improved mechanical strength. Remarkably, bone-forming cells from treated mice showed less DNA damage and fewer signs of cellular aging. The compound works by activating protein kinase G, a pathway involved in cellular health.",
+      "takeaway": "This research points toward future treatments for osteoporosis that actually rebuild bone rather than just slow loss. For now, weight-bearing exercise remains your best tool for maintaining bone density.",
+      "source": "Bone Research / UC San Diego School of Medicine",
+      "sourceUrl": "https://doi.org/10.1038/s41413-026-00586-6",
+      "pexelsQuery": "bone density scan osteoporosis",
+      "product": {
+        "id": "sup-001",
+        "name": "Thorne Creatine Monohydrate",
+        "brand": "Thorne",
+        "asin": "B0013OQGO6",
+        "url": "https://www.amazon.com/dp/B0013OQGO6?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "creatine",
+          "strength",
+          "muscle",
+          "performance",
+          "supplement",
+          "brain",
+          "cognitive",
+          "aging",
+          "endurance"
+        ],
+        "blurb": "The most researched supplement in history. Works for strength, brain health, and endurance."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/7088495/pexels-photo-7088495.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7088495/pexels-photo-7088495.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "MART  PRODUCTION",
+        "photographerUrl": "https://www.pexels.com/@mart-production",
+        "photoPageUrl": "https://www.pexels.com/photo/photo-of-man-using-headphones-7088495/",
+        "avgColor": "#CDC7C1"
+      }
+    },
+    {
+      "category": "MENTAL PERFORMANCE",
+      "topic": "Grip strength linked to cognitive function",
+      "headline": "Your Grip Strength Might Predict Your Brain's Future",
+      "body": "Handgrip strength correlates with better cognitive performance and larger brain structures in older adults, according to research published in Neurology Research and Practice (December 11, 2026). The study examined 460+ adults and found that grip strength—not self-reported physical activity—predicted faster processing speed, better executive function, and improved verbal memory. Higher grip strength also associated with better white matter microstructure in the brain. The relationship appears to work through muscle-derived proteins called myokines, which travel to the brain and support cognitive function. This is one reason why strength training, not just cardio, matters for brain health.",
+      "takeaway": "Start measuring grip strength as a vital sign of your brain health. If your grip is weak, prioritize resistance training—it's one of the most direct ways to protect your cognition.",
+      "source": "Neurology Research and Practice",
+      "sourceUrl": "https://doi.org/10.1186/s42466-026-00561-w",
+      "pexelsQuery": "hand strength grip training",
+      "product": {
+        "id": "str-002",
+        "name": "Bowflex SelectTech 552 Dumbbells",
+        "brand": "Bowflex",
+        "asin": "B0FRNG2N5H",
+        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$$$",
+        "keywords": [
+          "strength",
+          "weights",
+          "dumbbells",
+          "home gym",
+          "resistance training",
+          "muscle",
+          "lifting"
+        ],
+        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/8187669/pexels-photo-8187669.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8187669/pexels-photo-8187669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Daria Liudnaya",
+        "photographerUrl": "https://www.pexels.com/@daria-liudnaya",
+        "photoPageUrl": "https://www.pexels.com/photo/black-and-white-photo-of-a-man-holding-his-forearms-8187669/",
+        "avgColor": "#A1A1A1"
+      }
+    }
+  ],
+  "quote": {
+    "text": "Motivation is what gets you started. Habit is what keeps you going.",
+    "author": "Jim Ryun",
+    "context": "Olympic runner and American distance running legend, emphasizing the gap between starting and sustaining."
+  },
+  "workout": {
+    "id": "435129ab-73f1-4b2b-87ca-b410a25b8d1e",
+    "todayType": "LOWER",
+    "type": "STRENGTH",
+    "sport": "strength",
+    "workoutType": "lower",
+    "title": "Deadlift Power Ladder: Hinge Strength for Hill & Sled Dominance",
+    "difficulty": "Intermediate",
+    "duration": "48 min",
+    "equipment": [
+      "barbell",
+      "dumbbell",
+      "power_rack"
+    ],
+    "trainingZone": "z4",
+    "tags": [
+      "barbell_required",
+      "gym_required",
+      "hinge_dominant",
+      "lower_body",
+      "muscle_gain",
+      "under_60_min"
+    ],
+    "tip": "Deadlift sets fatigue the CNS fast—prioritize the heavy doubles and triples when you're freshest. Maintain a neutral spine throughout; the posterior chain (glutes, hamstrings, lower back) should feel the primary load. For runners, stronger hip extension translates to powerful hill climbing and Hyrox sled pushes.",
+    "warmup": "6 min: 15 cat-cows, 10 glute bridges, 10 hip circles per side, 5 inchworms, 8 deadlift reps bodyweight or empty bar",
+    "exercises": [
+      {
+        "name": "Conventional Deadlift",
+        "sets": "5",
+        "reps": "5-3-3-2-2",
+        "notes": "Descending rep ladder: 5 @ RPE 7, 3 @ RPE 8, 3 @ RPE 8, 2 @ RPE 8, 2 @ RPE 9. Full hip extension, neutral spine, explosive drive through legs. Rest 3 min between heavy sets. Build raw posterior chain power."
+      },
+      {
+        "name": "Single-Leg Romanian Deadlift (Dumbbell)",
+        "sets": "3",
+        "reps": "10 per leg",
+        "notes": "Hinge on standing leg, lower dumbbell toward floor, feel hamstring stretch and activation. Unilateral balance and glute activation. Perfect for runners—builds single-leg stability on hills. Rest 75 sec."
+      },
+      {
+        "name": "Farmer Carry (Heavy)",
+        "sets": "3",
+        "reps": "40 meters",
+        "notes": "Heavy dumbbells or kettlebells. Walk with posture upright, core tight. Direct Hyrox farmer carry simulation. Grip endurance and core stability. Rest 60 sec between carries."
+      },
+      {
+        "name": "Sled Push + Light Dumbbell Lunge Superset",
+        "sets": "2",
+        "reps": "12 sled + 8 lunges per leg",
+        "notes": "Sled push 12 reps immediately into dumbbell walking lunges 8 per leg. Minimal rest (45 sec) between superset, 90 sec before round 2. Metabolic finisher that cements Hyrox sled and lunge mechanics under fatigue."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "6 min: hamstring fold 45 sec, hip flexor lunge 30 sec each side, child's pose 30 sec, glute stretch 30 sec each side",
+    "description": "A deadlift-centered lower-body power session that builds posterior chain explosiveness for marathon hills and Hyrox sled mechanics. Descending rep scheme with ascending intensity trains the nervous system while metabolic finisher conditioning bridges strength and endurance."
+  },
+  "meal": {
+    "id": "fed868bf-f822-446d-9e47-430744c43b7c",
+    "title": "Ground Turkey Tacos with Rice",
+    "description": "Seasoned turkey in corn tortillas with lettuce, cheddar and salsa, plus rice on the side.",
+    "meal_type": "dinner",
+    "macro_profile": "balanced",
+    "difficulty": "easy",
+    "cuisine": "",
+    "calories": 586,
+    "protein_g": 36,
+    "carbs_g": 70,
+    "fat_g": 19,
+    "fiber_g": 0,
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "ingredients": [
+      "4½ oz 93% lean ground turkey",
+      "1 tsp chili powder (or taco seasoning)",
+      "3 corn tortillas (6\")",
+      "¾ cup cooked white rice",
+      "½ cup shredded lettuce",
+      "2 tbsp shredded cheddar",
+      "2 tbsp salsa",
+      "Lime, cilantro"
+    ],
+    "instructions": "1. Brown the turkey in a nonstick skillet 6–8 minutes, add the seasoning and a splash of water and simmer 2 minutes. 2. Warm the tortillas. 3. Fill with turkey, lettuce, cheddar and salsa; serve the rice on the side.",
+    "tip": "",
+    "goal_affinity": [
+      "general_fitness",
+      "endurance"
+    ],
+    "image_url": ""
+  }
+}
