@@ -1,231 +1,215 @@
 {
   "date": "2026-12-23",
   "dateLabel": "Wednesday, December 23, 2026",
-  "generatedAt": "2026-12-23T11:01:54.123Z",
+  "generatedAt": "2026-12-23T20:45:57.522Z",
   "articles": [
     {
-      "category": "SLEEP",
-      "topic": "Vitamin D and sleep duration",
-      "headline": "Low Vitamin D Steals 20 Minutes From Your Night—Here's the Fix",
-      "body": "Adults with high vitamin D levels slept nearly 20 minutes longer each night than those with low levels, according to Johns Hopkins research on 460 people over 40. Those deficient in D got about 23 minutes less sleep and experienced more nighttime wakefulness. The relationship was particularly pronounced in Black participants. Researchers used wearable devices to track actual sleep, not just what people remembered. The findings suggest vitamin D may play a role in sleep stability, though more research is needed to confirm whether supplementing directly improves sleep.",
-      "takeaway": "If you're struggling with sleep as you age, check your vitamin D levels. Optimal levels might be the difference between 6 and 6.3 hours of sleep—which compounds over time.",
-      "source": "Johns Hopkins Bloomberg School of Public Health / The Journals of Gerontology",
-      "sourceUrl": "https://doi.org/10.1093/gerona/glag212",
-      "pexelsQuery": "vitamin D supplement pill sun",
+      "category": "GUT HEALTH",
+      "topic": "Centenarian gut bacteria bile acid pathway",
+      "headline": "What People Who Live to 100 Already Know About Their Gut",
+      "body": "New research from UC San Diego found something unexpected in centenarians: their gut bacteria process bile acids differently than younger adults. The study, published in Cell Metabolism, isn't saying this causes longevity. But the pattern is consistent enough that scientists think amplifying these beneficial microbial functions could eventually help more people preserve metabolic health into their later decades. The takeaway isn't to overthink it—it's just one of several biological pathways that seem to hold up well in people who actually make it to 100.",
+      "takeaway": "Centenarians show distinctive gut microbial activity patterns that may support metabolic health, though causation hasn't yet been proven.",
+      "source": "Cell Metabolism, University of California San Diego",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+      "pexelsQuery": "gut bacteria microscope",
+      "photo": {
+        "url": "https://images.pexels.com/photos/10448365/pexels-photo-10448365.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/10448365/pexels-photo-10448365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "turek",
+        "photographerUrl": "https://www.pexels.com/@turek3024",
+        "photoPageUrl": "https://www.pexels.com/photo/microorganisms-under-a-microscope-10448365/",
+        "avgColor": "#6B7278"
+      }
+    },
+    {
+      "category": "HORMONES",
+      "topic": "Menopausal hormone therapy dementia risk",
+      "headline": "Hormone Therapy Around Menopause Doesn't Change Your Dementia Risk",
+      "body": "Here's what researchers found when they pooled data on hormone therapy and dementia: starting MHT around the typical age of menopause showed no clear increase or decrease in later dementia or Alzheimer's risk. The pattern held whether women had a uterus or not. This doesn't mean hormones are irrelevant to brain health—it just means the timing matters less than many feared. For women in their 40s and 50s deciding whether to use MHT for hot flashes and night sweats, the brain protection question is now: it's not really the deciding factor.",
+      "takeaway": "MHT started near menopause doesn't significantly increase or decrease long-term dementia risk, based on moderate-certainty evidence.",
+      "source": "Alzheimer's & Dementia, December 2026",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html",
+      "pexelsQuery": "woman health vitality strength",
+      "photo": {
+        "url": "https://images.pexels.com/photos/4498294/pexels-photo-4498294.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4498294/pexels-photo-4498294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "kaboompics",
+        "photographerUrl": "https://www.pexels.com/@karola-g",
+        "photoPageUrl": "https://www.pexels.com/photo/purple-dumbbells-in-hands-of-positive-sportswoman-4498294/",
+        "avgColor": "#CEC0C4"
+      }
+    },
+    {
+      "category": "RECOVERY",
+      "topic": "Sleep deprivation recovery endurance performance",
+      "headline": "One Night of Sleep Gets Your Endurance Back",
+      "body": "Researchers looked at what happens when endurance athletes lose a full night of sleep before a workout. Result: moderate-intensity performance took a hit—perceived effort went up, and they felt more sluggish. But here's the good news: one night of recovery sleep restored performance to baseline. That doesn't mean sleep loss is harmless. It just means if you're traveling or life keeps you up, your body has remarkable bounce-back capacity. One solid night puts you back in the game for your next hard effort.",
+      "takeaway": "A single night of recovery sleep restores moderate-intensity cycling performance after 25 hours of sleep deprivation.",
+      "source": "European Journal of Applied Physiology, 2026",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40711550/",
+      "pexelsQuery": "sleeping person rest recovery",
       "product": {
-        "id": "sup-003",
-        "name": "Thorne Vitamin D3/K2",
-        "brand": "Thorne",
-        "asin": "B0797N3F9T",
-        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
+        "id": "slp-001",
+        "name": "LectroFan White Noise Machine",
+        "brand": "LectroFan",
+        "asin": "B00E6D6LQY",
+        "url": "https://www.amazon.com/dp/B00E6D6LQY?tag=chrisolson04-20",
+        "category": "sleep",
+        "price_range": "$",
         "keywords": [
-          "vitamin d",
-          "bone health",
-          "immune system",
-          "supplement",
-          "deficiency",
-          "longevity",
-          "sun",
-          "endurance"
+          "sleep",
+          "white noise",
+          "sound machine",
+          "insomnia",
+          "sleep quality",
+          "recovery",
+          "deep sleep"
         ],
-        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
+        "blurb": "Blocks ambient noise so your sleep is actually restorative."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/3850725/pexels-photo-3850725.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/3850725/pexels-photo-3850725.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "ready made",
-        "photographerUrl": "https://www.pexels.com/@readymade",
-        "photoPageUrl": "https://www.pexels.com/photo/medicines-on-the-table-3850725/",
-        "avgColor": "#A5A08E"
+        "url": "https://images.pexels.com/photos/6541121/pexels-photo-6541121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/6541121/pexels-photo-6541121.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Polina ⠀",
+        "photographerUrl": "https://www.pexels.com/@polina-kovaleva",
+        "photoPageUrl": "https://www.pexels.com/photo/asleep-woman-wearing-eye-mask-6541121/",
+        "avgColor": "#312C28"
       }
     },
     {
-      "category": "HEART HEALTH",
-      "topic": "Plaque in neck and legs predicts heart disease",
-      "headline": "A Five-Minute Ultrasound Could Catch Heart Disease Before Symptoms",
-      "body": "Plaque buildup in your neck and leg arteries can reveal hidden disease in your heart arteries long before you have symptoms, according to the PESA study published in JACC Cardiovascular Imaging. Researchers found that cholesterol deposits in the carotid arteries (neck) and femoral arteries (legs) strongly predicted the presence and severity of coronary artery disease. About 12% of middle-aged adults without any heart symptoms had non-calcified plaques in their coronary arteries. A simple 3D ultrasound of these accessible arteries took just minutes and was more sensitive than standard calcium scans at catching early disease.",
-      "takeaway": "If you're in your 40s or 50s, ask your doctor about carotid and femoral ultrasound screening. It's a painless way to catch silent atherosclerosis before it causes a heart attack.",
-      "source": "JACC: Cardiovascular Imaging / CNIC Spain",
-      "sourceUrl": "https://www.jacc.org/article/S1936-878X(26)00123-X/abstract",
-      "pexelsQuery": "ultrasound medical imaging heart",
-      "photo": {
-        "url": "https://images.pexels.com/photos/16388113/pexels-photo-16388113.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/16388113/pexels-photo-16388113.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Jorge Chan",
-        "photographerUrl": "https://www.pexels.com/@jorge-chan-515189442",
-        "photoPageUrl": "https://www.pexels.com/photo/ultrasound-scan-on-screen-16388113/",
-        "avgColor": "#7B7B73"
-      }
-    },
-    {
-      "category": "LONGEVITY",
-      "topic": "Experimental compound reverses bone aging",
-      "headline": "A Compound Just Reversed Bone Aging in Mice—Here's What It Means for You",
-      "body": "An experimental nitric oxide-releasing compound called NO-Cbi restored bone strength in 22-month-old mice (equivalent to 70-year-old humans), according to UC San Diego research published in Bone Research. The compound increased bone formation while slowing breakdown—the two processes that normally renew bone but become unbalanced with age. Treated mice showed 50% more spongy bone volume and improved mechanical strength. Remarkably, bone-forming cells from treated mice showed less DNA damage and fewer signs of cellular aging. The compound works by activating protein kinase G, a pathway involved in cellular health.",
-      "takeaway": "This research points toward future treatments for osteoporosis that actually rebuild bone rather than just slow loss. For now, weight-bearing exercise remains your best tool for maintaining bone density.",
-      "source": "Bone Research / UC San Diego School of Medicine",
-      "sourceUrl": "https://doi.org/10.1038/s41413-026-00586-6",
-      "pexelsQuery": "bone density scan osteoporosis",
+      "category": "WEARABLES & TECH",
+      "topic": "FDA-cleared smartwatch heart and sleep detection",
+      "headline": "Your Smartwatch Just Became a Legit Screening Tool",
+      "body": "In 2026, flagship smartwatches aren't just counting steps anymore. The major devices now carry FDA-cleared capabilities for atrial fibrillation detection, sleep apnea screening, blood pressure monitoring, and ECG recording. That's real clinical-grade data on your wrist. The catch: FDA clearance means they catch something, but they're meant to work alongside your doctor, not replace conversations. For busy professionals in their 40s and 50s, the upside is obvious—continuous monitoring spots patterns you'd otherwise miss during annual checkups.",
+      "takeaway": "Leading smartwatches in 2026 offer FDA-cleared screening for atrial fibrillation, sleep apnea, blood pressure, and ECG data.",
+      "source": "Healthcare Wearables Trends 2026, Multiple Sources",
+      "sourceUrl": "https://www.mindbowser.com/future-wearable-tech-healthcare/",
+      "pexelsQuery": "smartwatch wrist technology",
       "product": {
-        "id": "sup-001",
-        "name": "Thorne Creatine Monohydrate",
-        "brand": "Thorne",
-        "asin": "B0013OQGO6",
-        "url": "https://www.amazon.com/dp/B0013OQGO6?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "creatine",
-          "strength",
-          "muscle",
-          "performance",
-          "supplement",
-          "brain",
-          "cognitive",
-          "aging",
-          "endurance"
-        ],
-        "blurb": "The most researched supplement in history. Works for strength, brain health, and endurance."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/7088495/pexels-photo-7088495.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/7088495/pexels-photo-7088495.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "MART  PRODUCTION",
-        "photographerUrl": "https://www.pexels.com/@mart-production",
-        "photoPageUrl": "https://www.pexels.com/photo/photo-of-man-using-headphones-7088495/",
-        "avgColor": "#CDC7C1"
-      }
-    },
-    {
-      "category": "MENTAL PERFORMANCE",
-      "topic": "Grip strength linked to cognitive function",
-      "headline": "Your Grip Strength Might Predict Your Brain's Future",
-      "body": "Handgrip strength correlates with better cognitive performance and larger brain structures in older adults, according to research published in Neurology Research and Practice (December 11, 2026). The study examined 460+ adults and found that grip strength—not self-reported physical activity—predicted faster processing speed, better executive function, and improved verbal memory. Higher grip strength also associated with better white matter microstructure in the brain. The relationship appears to work through muscle-derived proteins called myokines, which travel to the brain and support cognitive function. This is one reason why strength training, not just cardio, matters for brain health.",
-      "takeaway": "Start measuring grip strength as a vital sign of your brain health. If your grip is weak, prioritize resistance training—it's one of the most direct ways to protect your cognition.",
-      "source": "Neurology Research and Practice",
-      "sourceUrl": "https://doi.org/10.1186/s42466-026-00561-w",
-      "pexelsQuery": "hand strength grip training",
-      "product": {
-        "id": "str-002",
-        "name": "Bowflex SelectTech 552 Dumbbells",
-        "brand": "Bowflex",
-        "asin": "B0FRNG2N5H",
-        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
-        "category": "strength",
+        "id": "watch-001",
+        "name": "Garmin Forerunner 255",
+        "brand": "Garmin",
+        "asin": "B09WTYT878",
+        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
+        "category": "wearables",
         "price_range": "$$$",
         "keywords": [
-          "strength",
-          "weights",
-          "dumbbells",
-          "home gym",
-          "resistance training",
-          "muscle",
-          "lifting"
+          "triathlon",
+          "running",
+          "cycling",
+          "swimming",
+          "gps",
+          "watch",
+          "heart rate",
+          "training load",
+          "garmin"
         ],
-        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
+        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/8187669/pexels-photo-8187669.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/8187669/pexels-photo-8187669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Daria Liudnaya",
-        "photographerUrl": "https://www.pexels.com/@daria-liudnaya",
-        "photoPageUrl": "https://www.pexels.com/photo/black-and-white-photo-of-a-man-holding-his-forearms-8187669/",
-        "avgColor": "#A1A1A1"
+        "url": "https://images.pexels.com/photos/19961775/pexels-photo-19961775.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/19961775/pexels-photo-19961775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "ahmed akeri",
+        "photographerUrl": "https://www.pexels.com/@ahmed-akeri-801514718",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-of-a-person-looking-at-the-pulse-displayed-on-a-smartwatch-19961775/",
+        "avgColor": "#785C44"
       }
     }
   ],
   "quote": {
-    "text": "Motivation is what gets you started. Habit is what keeps you going.",
-    "author": "Jim Ryun",
-    "context": "Olympic runner and American distance running legend, emphasizing the gap between starting and sustaining."
+    "text": "The best way to improve mental performance is to improve physical performance.",
+    "author": "Tim Ferriss",
+    "context": "Author, entrepreneur, and performance researcher focused on optimization and human potential."
   },
   "workout": {
-    "id": "435129ab-73f1-4b2b-87ca-b410a25b8d1e",
+    "id": "3e86c4f8-bef5-41ec-ab1e-fc5e6f9b3fda",
     "todayType": "LOWER",
     "type": "STRENGTH",
     "sport": "strength",
     "workoutType": "lower",
-    "title": "Deadlift Power Ladder: Hinge Strength for Hill & Sled Dominance",
+    "title": "Speed Deadlift & Heavy Single: Rate-of-Force Peak",
     "difficulty": "Intermediate",
-    "duration": "48 min",
+    "duration": "55 min",
     "equipment": [
       "barbell",
-      "dumbbell",
-      "power_rack"
+      "weight plates",
+      "lifting belt",
+      "deadlift platform"
     ],
-    "trainingZone": "z4",
+    "trainingZone": "z5",
     "tags": [
       "barbell_required",
       "gym_required",
-      "hinge_dominant",
-      "lower_body",
-      "muscle_gain",
-      "under_60_min"
+      "lower_body"
     ],
-    "tip": "Deadlift sets fatigue the CNS fast—prioritize the heavy doubles and triples when you're freshest. Maintain a neutral spine throughout; the posterior chain (glutes, hamstrings, lower back) should feel the primary load. For runners, stronger hip extension translates to powerful hill climbing and Hyrox sled pushes.",
-    "warmup": "6 min: 15 cat-cows, 10 glute bridges, 10 hip circles per side, 5 inchworms, 8 deadlift reps bodyweight or empty bar",
+    "tip": "On every speed double, treat the bar like it weighs 300lbs — maximum intent from the floor. The neural pattern you build at 70% with violent intent is exactly what carries over to the 92% single.",
+    "warmup": "10 min: 90-90 hip stretch 30 sec each side x2, glute bridge x15, banded clamshell x12 each side, Romanian deadlift with empty bar x8 focusing on hamstring tension, conventional deadlift at 40% 1RM x5, deadlift at 55% 1RM x3, deadlift at 65% 1RM x2 — then reset and breathe before first working set",
     "exercises": [
       {
-        "name": "Conventional Deadlift",
-        "sets": "5",
-        "reps": "5-3-3-2-2",
-        "notes": "Descending rep ladder: 5 @ RPE 7, 3 @ RPE 8, 3 @ RPE 8, 2 @ RPE 8, 2 @ RPE 9. Full hip extension, neutral spine, explosive drive through legs. Rest 3 min between heavy sets. Build raw posterior chain power."
+        "name": "Speed Deadlift (Conventional or Sumo — athlete's comp stance)",
+        "sets": "6",
+        "reps": "2 @ 70% 1RM — maximum bar speed intent",
+        "notes": "Every rep should leave the floor like an emergency. Hinge and load the hamstrings hard at setup, then drive the floor away violently — do not pull, push. Rest 90 seconds between sets. If bar speed slows noticeably on the second rep of any set, that set is done. Log your subjective speed rating (fast/medium/slow) after each set."
       },
       {
-        "name": "Single-Leg Romanian Deadlift (Dumbbell)",
+        "name": "Heavy Single Deadlift — Build to 92% 1RM",
         "sets": "3",
-        "reps": "10 per leg",
-        "notes": "Hinge on standing leg, lower dumbbell toward floor, feel hamstring stretch and activation. Unilateral balance and glute activation. Perfect for runners—builds single-leg stability on hills. Rest 75 sec."
+        "reps": "1 — Set 1: 80%, Set 2: 87%, Set 3: 92% 1RM",
+        "notes": "Rest 3–4 minutes between singles. Setup is everything — take a full breath into the belt before touching the bar, create tension through lats and upper back before any upward force is applied. At 92%, this should be a 9–9.5 RPE: hard but not a grind. If the 87% felt slow, hold at 87% for the final single rather than pushing to 92%. Belt required for all three sets."
       },
       {
-        "name": "Farmer Carry (Heavy)",
+        "name": "Romanian Deadlift",
         "sets": "3",
-        "reps": "40 meters",
-        "notes": "Heavy dumbbells or kettlebells. Walk with posture upright, core tight. Direct Hyrox farmer carry simulation. Grip endurance and core stability. Rest 60 sec between carries."
+        "reps": "6 @ 55% 1RM",
+        "notes": "This is accessory volume — not another max effort. Push hips back until you feel a strong hamstring stretch, maintain a neutral spine, and squeeze glutes hard at lockout. Controlled 3-second eccentric on every rep. Rest 90 seconds."
       },
       {
-        "name": "Sled Push + Light Dumbbell Lunge Superset",
+        "name": "Goblet Squat with Pause",
+        "sets": "3",
+        "reps": "8 — moderate load (32–48kg dumbbell or kettlebell)",
+        "notes": "2-second pause at the bottom to reinforce hip depth and anterior core bracing. This serves as hip mobility maintenance and quad volume without loading the posterior chain further. Keep torso upright and knees tracking over toes."
+      },
+      {
+        "name": "Single-Leg Hip Thrust (bodyweight or light load)",
         "sets": "2",
-        "reps": "12 sled + 8 lunges per leg",
-        "notes": "Sled push 12 reps immediately into dumbbell walking lunges 8 per leg. Minimal rest (45 sec) between superset, 90 sec before round 2. Metabolic finisher that cements Hyrox sled and lunge mechanics under fatigue."
+        "reps": "10 each side",
+        "notes": "Glute activation finisher. Drive through the heel of the working leg, fully extend the hip at the top, and hold 1 second. This is recovery-level effort — no grinding. Rest 60 seconds between sides."
       }
     ],
     "exerciseText": "",
-    "cooldown": "6 min: hamstring fold 45 sec, hip flexor lunge 30 sec each side, child's pose 30 sec, glute stretch 30 sec each side",
-    "description": "A deadlift-centered lower-body power session that builds posterior chain explosiveness for marathon hills and Hyrox sled mechanics. Descending rep scheme with ascending intensity trains the nervous system while metabolic finisher conditioning bridges strength and endurance."
+    "cooldown": "8 min: Standing hip flexor stretch 45 sec each side, supine hamstring stretch with strap or towel 45 sec each side, pigeon pose or figure-4 stretch 60 sec each side, cat-cow spinal mobility x10 slow reps, child's pose 60 sec — breathe deeply and let CNS downregulate before leaving the platform",
+    "description": "This is a power-phase lower-body session built around bar speed and peak force expression on the deadlift. Six fast doubles at 70% train rate-of-force development and motor unit recruitment, while three progressively loaded singles culminate in a 92% max-effort pull. Adaptation targets are neural drive, explosive hip extension, and confidence under near-maximal load."
   },
   "meal": {
-    "id": "fed868bf-f822-446d-9e47-430744c43b7c",
-    "title": "Ground Turkey Tacos with Rice",
-    "description": "Seasoned turkey in corn tortillas with lettuce, cheddar and salsa, plus rice on the side.",
-    "meal_type": "dinner",
-    "macro_profile": "balanced",
-    "difficulty": "easy",
-    "cuisine": "",
-    "calories": 586,
-    "protein_g": 36,
-    "carbs_g": 70,
-    "fat_g": 19,
-    "fiber_g": 0,
-    "prep_minutes": 5,
-    "cook_minutes": 15,
+    "id": "ef9cdd2f-ccf9-4ff2-af86-8e71e5b0bfc2",
+    "title": "Seared Beef Tenderloin with Roasted Potatoes & Green Beans",
+    "description": "A more substantial race-day meal for triathletes who prefer a heavier breakfast or brunch 3–4 hours before competition. Lean beef provides heme iron and sustained amino acids without digestive lag.",
+    "meal_type": "race_day",
+    "macro_profile": "performance",
+    "difficulty": "medium",
+    "cuisine": "american",
+    "calories": 626,
+    "protein_g": 34,
+    "carbs_g": 30,
+    "fat_g": 41,
+    "fiber_g": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
     "ingredients": [
-      "4½ oz 93% lean ground turkey",
-      "1 tsp chili powder (or taco seasoning)",
-      "3 corn tortillas (6\")",
-      "¾ cup cooked white rice",
-      "½ cup shredded lettuce",
-      "2 tbsp shredded cheddar",
-      "2 tbsp salsa",
-      "Lime, cilantro"
+      "150g beef tenderloin steak",
+      "150g Yukon gold potatoes",
+      "80g fresh green beans",
+      "1 tbsp olive oil",
+      "1 tsp kosher salt",
+      "0.5 tsp black pepper",
+      "1 tsp garlic powder"
     ],
-    "instructions": "1. Brown the turkey in a nonstick skillet 6–8 minutes, add the seasoning and a splash of water and simmer 2 minutes. 2. Warm the tortillas. 3. Fill with turkey, lettuce, cheddar and salsa; serve the rice on the side.",
-    "tip": "",
+    "instructions": "1. Cube potatoes into 1-inch pieces and toss with 0.5 tbsp olive oil, salt, and pepper.\n2. Roast at 400°F for 12 minutes until golden; add green beans tossed in remaining oil and cook 6 more minutes.\n3. Season beef tenderloin with salt, pepper, and garlic powder.\n4. Sear in a hot skillet over medium-high heat for 3–4 minutes per side (medium-rare).\n5. Rest 2 minutes, slice, and plate alongside potatoes and green beans. Eat 3–4 hours before race start.",
+    "tip": "Beef tenderloin is leaner than other steaks and easier to digest than fattier cuts. Cook everything the morning of; don't rely on reheating, as warm proteins are gentler on race-morning digestion.",
     "goal_affinity": [
-      "general_fitness",
-      "endurance"
+      "endurance",
+      "triathlon",
+      "strength"
     ],
     "image_url": ""
   }
