@@ -1,218 +1,182 @@
 {
   "date": "2026-12-22",
   "dateLabel": "Tuesday, December 22, 2026",
-  "generatedAt": "2026-12-22T21:31:28.737Z",
+  "generatedAt": "2026-12-23T06:00:32.744Z",
   "articles": [
     {
-      "category": "HEART HEALTH",
-      "topic": "Vitamin D deficiency and heart failure",
-      "headline": "Low Vitamin D Signals Early Heart Strain—Here's Why",
-      "body": "New research finds that vitamin D deficiency marks an early warning sign for your heart. In studies of adults with sleep apnea and type 2 diabetes, low vitamin D linked to elevated cardiac stress markers and significantly higher heart failure risk. The connection appears dose-dependent—the lower your levels, the greater the risk. Doctors increasingly view vitamin D status as a simple, measurable predictor of cardiovascular trouble you can actually do something about.",
-      "takeaway": "Get your vitamin D checked. If you're deficient, addressing it could reduce your heart disease risk and catch cardiac problems early.",
-      "source": "Frontiers in Nutrition, Frontiers in Endocrinology",
-      "sourceUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1755607/full",
-      "pexelsQuery": "blood test medical lab heart",
-      "product": {
-        "id": "sup-003",
-        "name": "Thorne Vitamin D3/K2",
-        "brand": "Thorne",
-        "asin": "B0797N3F9T",
-        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "vitamin d",
-          "bone health",
-          "immune system",
-          "supplement",
-          "deficiency",
-          "longevity",
-          "sun",
-          "endurance"
-        ],
-        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
-      },
+      "category": "GUT HEALTH",
+      "topic": "Tree nuts gut bacteria diabetes risk",
+      "headline": "Handful of Walnuts Daily Rewires Your Gut—Cuts Diabetes Risk by 34%",
+      "body": "Eating just 30 grams of tree nuts daily activates specific gut bacteria that actually predict lower diabetes risk. A major study of 7,738 people found one bacterium—Maccoyibacter intestinihominis—linked to 39% less diabetes risk. Regular tree nut eaters gained 0.5–1 kg less weight over time. The mechanism: nuts trigger unsaturated fatty acids that boost your mitochondrial metabolism. Skip the peanuts on this one; the benefit is real for walnuts, almonds, and hazelnuts but doesn't apply to peanuts.",
+      "takeaway": "Eat a small handful of unsalted tree nuts most days. The specific gut microbes they activate are what matters for your metabolic health.",
+      "source": "Gut (BMJ)",
+      "sourceUrl": "https://www.medicalnewstoday.com/articles/eating-tree-nuts-like-hazelnuts-every-day-linked-to-lower-diabetes-risk",
+      "pexelsQuery": "walnuts almonds hazelnuts nuts handful",
       "photo": {
-        "url": "https://images.pexels.com/photos/30784707/pexels-photo-30784707.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/30784707/pexels-photo-30784707.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Marta Branco",
-        "photographerUrl": "https://www.pexels.com/@martabranco",
-        "photoPageUrl": "https://www.pexels.com/photo/medical-equipment-with-test-results-on-table-30784707/",
-        "avgColor": "#D0D0D0"
+        "url": "https://images.pexels.com/photos/30854244/pexels-photo-30854244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/30854244/pexels-photo-30854244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Marian Florinel Condruz",
+        "photographerUrl": "https://www.pexels.com/@gottapics",
+        "photoPageUrl": "https://www.pexels.com/photo/assorted-mixed-nuts-close-up-for-culinary-needs-30854244/",
+        "avgColor": "#645B52"
       }
     },
     {
-      "category": "SLEEP",
-      "topic": "Light exposure and deep sleep quality",
-      "headline": "Your Daytime Light Controls Your Sleep Tonight",
-      "body": "Recent research tracked real-world sleep patterns and found something powerful: consistent daytime light exposure shapes your nighttime sleep architecture. Participants who got more bright light during the day experienced deeper, more restorative sleep with more REM cycles. The effect held true even when sleep duration stayed the same. Your body treats light as a master signal—it doesn't just tell you when to sleep, it tells your brain what kind of sleep to build.",
-      "takeaway": "Prioritize bright light exposure during daylight hours, especially morning light. Your evening sleep quality depends on it.",
-      "source": "npj Biological Timing and Sleep",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
-      "pexelsQuery": "natural sunlight window morning",
-      "product": {
-        "id": "slp-002",
-        "name": "Manta Sleep Mask",
-        "brand": "Manta",
-        "asin": "B07PRG2CQY",
-        "url": "https://www.amazon.com/dp/B07PRG2CQY?tag=chrisolson04-20",
-        "category": "sleep",
-        "price_range": "$",
-        "keywords": [
-          "sleep",
-          "light blocking",
-          "blackout",
-          "travel",
-          "sleep quality",
-          "melatonin",
-          "recovery"
-        ],
-        "blurb": "Total darkness is one of the highest-leverage sleep improvements you can make."
-      },
+      "category": "RECOVERY",
+      "topic": "Red light therapy muscle recovery 2026",
+      "headline": "Red Light + Magnetic Field Cuts Muscle Damage Faster Than Ice",
+      "body": "A 2026 CrossFit study shows photobiomodulation therapy combined with a static magnetic field (PBMT-sMF) outperforms ice, compression, and even shock wave therapy for recovery. Researchers tracked muscle damage markers LDH and TBARS—both dropped significantly within 24 hours compared to passive recovery. No benefit at one hour, but clear wins at 24–48 hours post-workout. The light works because it reduces oxidative stress at the cellular level. This is actual clinical-grade recovery, not marketing hype.",
+      "takeaway": "Apply red/near-infrared light 30 minutes after hard training. Real benefits show up at 24+ hours, not immediately.",
+      "source": "PLOS ONE",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0349880",
+      "pexelsQuery": "red light therapy lamp muscle recovery",
       "photo": {
-        "url": "https://images.pexels.com/photos/12224993/pexels-photo-12224993.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/12224993/pexels-photo-12224993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Kris Møklebust",
-        "photographerUrl": "https://www.pexels.com/@moklebust",
-        "photoPageUrl": "https://www.pexels.com/photo/person-hand-opening-curtain-indoors-12224993/",
-        "avgColor": "#46585C"
+        "url": "https://images.pexels.com/photos/4587700/pexels-photo-4587700.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4587700/pexels-photo-4587700.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Anna Shvets",
+        "photographerUrl": "https://www.pexels.com/@shvetsa",
+        "photoPageUrl": "https://www.pexels.com/photo/women-sitting-and-exercising-on-mat-4587700/",
+        "avgColor": "#AAAAB1"
       }
     },
     {
-      "category": "MOBILITY",
-      "topic": "Exercise types for bone density aging",
-      "headline": "Tai Chi and Weights Beat Everything for Aging Bones",
-      "body": "A major analysis of 81 randomized trials found which exercises actually preserve bone density in adults over 60. Tai chi and qigong ranked highest for spine and hip bone protection, with resistance training close behind. The key: exercise must challenge your bones with varied forces. Walking alone won't cut it. The good news? Multiple exercise types worked, so you can pick what fits your life and stick with it.",
-      "takeaway": "If bone health matters to you, add resistance training or tai chi twice weekly. Both deliver measurable bone density gains without pills.",
-      "source": "BMC Geriatrics",
-      "sourceUrl": "https://medicalxpress.com/news/2026-12-centuries-older-adults-bone-density.html",
-      "pexelsQuery": "older woman weights strength training",
-      "product": {
-        "id": "str-001",
-        "name": "Gymnastic Rings - Double Circle Wood",
-        "brand": "Double Circle",
-        "asin": "B076X32LFY",
-        "url": "https://www.amazon.com/dp/B076X32LFY?tag=chrisolson04-20",
-        "category": "strength",
-        "price_range": "$",
-        "keywords": [
-          "gymnastics",
-          "rings",
-          "strength",
-          "bodyweight",
-          "upper body",
-          "pull-ups",
-          "dips",
-          "core",
-          "home gym"
-        ],
-        "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
-      },
+      "category": "HORMONES",
+      "topic": "Menstrual cycle length insulin resistance women",
+      "headline": "If Your Cycle Swings 8+ Days Month-to-Month, Your Insulin May Be Struggling",
+      "body": "New December research confirms what functional medicine practitioners have known: cycle irregularity signals underlying insulin resistance. Women with significantly longer or more variable cycles showed greater insulin resistance and metabolic stress. The connection runs deep—irregular cycles often precede type 2 diabetes diagnosis by years. Progesterone naturally dampens insulin sensitivity in the luteal phase, but if your cycles are erratic (jumping 7–8+ days between months), that irregularity suggests your metabolic system is already taxed. This matters because catching it early changes everything.",
+      "takeaway": "Track your cycle length consistently. High variability (more than 7 days swing) is worth investigating with your doctor as a metabolic signal.",
+      "source": "International Journal of Pharmacy Research & Technology",
+      "sourceUrl": "https://ijprt.org/index.php/pub/article/download/2966/2524/6679",
+      "pexelsQuery": "calendar menstrual cycle tracking women health",
       "photo": {
-        "url": "https://images.pexels.com/photos/5714273/pexels-photo-5714273.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/5714273/pexels-photo-5714273.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "kaboompics",
-        "photographerUrl": "https://www.pexels.com/@karola-g",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-lifting-violet-dumbbell-5714273/",
-        "avgColor": "#D6CFC8"
+        "url": "https://images.pexels.com/photos/7805662/pexels-photo-7805662.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7805662/pexels-photo-7805662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Leeloo The First",
+        "photographerUrl": "https://www.pexels.com/@leeloothefirst",
+        "photoPageUrl": "https://www.pexels.com/photo/a-close-up-shot-of-a-calendar-with-a-schedule-7805662/",
+        "avgColor": "#D2C3CA"
       }
     },
     {
       "category": "STRESS",
-      "topic": "Cortisol stress response individual differences",
-      "headline": "Who Stresses Hard and Who Doesn't—Science Just Figured It Out",
-      "body": "New machine learning research identified what actually predicts how your body handles acute stress. Sex emerged as the strongest factor—men mount larger cortisol responses. But mindset matters too. A neutral stress perspective (versus catastrophic thinking) improved cortisol response odds. Moderate body weight also predicted better stress response capacity. The takeaway? Your genes load the gun, but your mindset pulls the trigger.",
-      "takeaway": "Your stress response isn't fixed. Reframe stressful events as challenges, not threats. It literally changes how your body handles them.",
-      "source": "Psychoneuroendocrinology",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42762636/",
-      "pexelsQuery": "meditation breathing calm person",
-      "product": {
-        "id": "sup-004",
-        "name": "Pure Encapsulations Magnesium Glycinate",
-        "brand": "Pure Encapsulations",
-        "asin": "B0058HWV9S",
-        "url": "https://www.amazon.com/dp/B0058HWV9S?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "sleep",
-          "magnesium",
-          "recovery",
-          "muscle cramps",
-          "relaxation",
-          "insomnia",
-          "stress",
-          "supplement"
-        ],
-        "blurb": "The most underused sleep and recovery tool. Most athletes are deficient."
-      },
+      "topic": "Pet interaction emotional well-being stress",
+      "headline": "Your Pet Doesn't Lower Your Stress—It Does Something Better",
+      "body": "December research flips the script on pets as stress-buffers. Scientists found that the emotional boost you feel petting your dog or cat isn't because pets reduce stress in that moment—it's something different entirely. The positive effects are genuine and measurable, but they work through a different mechanism than stress buffering. The takeaway: stop expecting your pet to solve your cortisol problem in the moment. Instead, the sustained emotional engagement from regular pet interaction builds resilience over time. It's real, just not the way you thought.",
+      "takeaway": "Don't expect pets to emergency-calm your nervous system. Regular pet interaction builds long-term emotional resilience differently than acute stress relief.",
+      "source": "Frontiers in Psychology",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
+      "pexelsQuery": "person petting dog cat pet interaction",
       "photo": {
-        "url": "https://images.pexels.com/photos/17641619/pexels-photo-17641619.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/17641619/pexels-photo-17641619.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "David Kouakou",
-        "photographerUrl": "https://www.pexels.com/@david-kouakou-536418893",
-        "photoPageUrl": "https://www.pexels.com/photo/young-woman-sitting-on-ground-near-old-building-meditating-17641619/",
-        "avgColor": "#6B6660"
+        "url": "https://images.pexels.com/photos/35656851/pexels-photo-35656851.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/35656851/pexels-photo-35656851.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Nothing Ahead",
+        "photographerUrl": "https://www.pexels.com/@ian-panelo",
+        "photoPageUrl": "https://www.pexels.com/photo/relaxed-cat-being-petted-on-wooden-table-35656851/",
+        "avgColor": "#9A8069"
       }
     }
   ],
   "quote": {
-    "text": "Discipline is forever. It's a skill that can be built and maintained. If you exercise discipline in your day to day tasks and continue to execute at a high level, there will be no limit to what you can accomplish.",
-    "author": "Andy Frisella",
-    "context": "Entrepreneur and mindset coach known for his no-nonsense approach to building lasting performance habits."
+    "text": "The body does not want you to do this. As you run up the hill, your legs get heavy, your lungs scream, but your mind must be stronger than your body.",
+    "author": "David Goggins",
+    "context": "Former Navy SEAL and ultramarathon runner known for extreme mental toughness and endurance feats"
   },
   "workout": {
-    "id": "3fa7649c-6ea1-4c13-9d36-2d88207bdfc1",
+    "id": "ebff590f-125f-4991-aee9-d75a3cfaa690",
     "todayType": "RUN",
     "type": "RUN",
     "sport": "run",
-    "workoutType": "treadmill",
-    "title": "Steady State Continuous: The 20-Minute Milestone",
-    "difficulty": "Beginner",
-    "duration": "27 min",
+    "workoutType": "long",
+    "title": "Race Pace Progression: Long Run Sustain Build",
+    "difficulty": "Intermediate",
+    "duration": "90 min",
     "equipment": [],
-    "trainingZone": "z2",
+    "trainingZone": "mixed",
     "tags": [
-      "beginner_friendly",
       "cardio",
-      "indoor",
-      "low_impact",
-      "treadmill_ok",
-      "under_30_min"
+      "marathon",
+      "outdoor",
+      "race_prep",
+      "triathlon"
     ],
-    "tip": "Aim for a pace where you can hold a conversation but not sing. If you're gasping, drop your speed by 0.3–0.5 mph. Consistency beats speed at this stage; 20 minutes at 5.2 mph today beats a burnout attempt at 5.8 mph.",
-    "warmup": "2 min @ 3.0 mph / 0% incline (easy walk) + 2 min @ 4.0 mph / 0% incline (brisk walk) + 1 min @ 4.8 mph / 0% incline (light jog to settle into pace)",
+    "tip": "Practice your race-day fueling strategy during the first Z2 block (5-7 min in). Consume 150–200 cal of carbs every 45 min during race-pace blocks. This trains your gut to absorb fuel at effort, reducing GI distress on race day.",
+    "warmup": "10 min easy jog, 6×20 sec strides at 85% effort with 90 sec recovery jog between each",
     "exercises": [
       {
-        "name": "Continuous Steady-State Run",
+        "name": "Easy Aerobic Base (Z2)",
         "sets": "1",
-        "reps": "1 × 20 minutes",
-        "notes": "Run continuously @ 5.0–5.3 mph / 0% incline for the full 20-minute block. Stay in zone 2 (easy aerobic)—you should feel like you could extend this run if needed, not like you're sprinting. Focus on rhythmic breathing (e.g., 3 steps in, 2 steps out) and relaxed shoulders. This builds mitochondrial density and teaches your body to sustain aerobic effort."
+        "reps": "15 minutes",
+        "notes": "Conversational pace, HR 60–70% max. Focus on smooth cadence (170–180 rpm), relaxed shoulders. This is your primer block."
+      },
+      {
+        "name": "Race Pace Block 1",
+        "sets": "1",
+        "reps": "8 minutes",
+        "notes": "Shift to half-marathon goal pace (or marathon goal pace if training for full marathon). HR 80–85% max. Stay controlled; you have two more blocks ahead."
+      },
+      {
+        "name": "Active Recovery Jog",
+        "sets": "1",
+        "reps": "4 minutes",
+        "notes": "Easy Z2 pace. Allow HR to drop 10–15 bpm. Consume 50–75 cal carbs (sports drink, gel, or energy chew). Mental reset."
+      },
+      {
+        "name": "Race Pace Block 2",
+        "sets": "1",
+        "reps": "10 minutes",
+        "notes": "Extend into goal race pace. HR should feel stable at 80–85% max. Mentally reinforce pacing discipline—resist accelerating even if you feel strong."
+      },
+      {
+        "name": "Active Recovery Jog",
+        "sets": "1",
+        "reps": "4 minutes",
+        "notes": "Drop back to Z2. Consume another 50–75 cal carbs. Check breathing and form; shake out any tension in legs."
+      },
+      {
+        "name": "Race Pace Block 3",
+        "sets": "1",
+        "reps": "12 minutes",
+        "notes": "Final push at goal race pace. HR 80–85% max. This simulates the mental fatigue of the final miles of a race—stay composed and controlled."
+      },
+      {
+        "name": "Cool-Down Easy Jog",
+        "sets": "1",
+        "reps": "8 minutes",
+        "notes": "Z2 easy pace. Gradually lower HR, allow legs to flush. Consume final 50–75 cal carbs to begin recovery."
       }
     ],
     "exerciseText": "",
-    "cooldown": "2 min @ 3.0 mph / 0% incline (easy walk). Post-run: hamstring stretch 45 sec each leg, quad stretch 45 sec each leg, calf stretch 30 sec each leg, chest and shoulder opener 30 sec.",
-    "description": "A straightforward continuous-run session at conversational pace designed for beginners who can sustain 20 minutes of non-stop treadmill running. This builds aerobic base, improves running economy, and creates the mental toughness needed for 5K racing and consistent fat loss."
+    "cooldown": "5 min walking, then: quad stretch 45 sec each leg, hamstring fold 60 sec, hip flexor lunge 45 sec each side, calf stretch 30 sec each. Rehydrate and refuel within 30 min.",
+    "description": "A 90-minute structured long run blending easy aerobic running with extended race-pace segments, designed to build marathon-specific fitness while practicing mid-run fueling. Athletes progress from Z2 cruising into three separate race-pace blocks with active recovery jogs between, simulating the mental and physical demands of race day. Perfect for half-marathon and marathon athletes in their build phase."
   },
   "meal": {
-    "id": "f04e1f63-f9b6-49c0-af46-50b5c3bac920",
-    "title": "Pan-Seared Duck Breast with White Bean Puree and Wilted Spinach",
-    "description": "Starting duck skin-side down in a cold pan instead of a hot one is the key to getting that crackling-crispy skin without burning it. Patience pays off here.",
-    "meal_type": "dinner",
+    "id": "d8b9603b-49e1-45a3-a0a5-e83fd63d31ba",
+    "title": "Cottage Cheese & Pepperoni Bowl with Everything Crackers",
+    "description": "A savory, high-protein snack combining creamy cottage cheese with salty pepperoni and crunchy crackers—designed to fuel strength training recovery and muscle repair.",
+    "meal_type": "snack",
     "macro_profile": "high_protein",
     "difficulty": "easy",
-    "cuisine": "",
-    "calories": 480,
-    "protein_g": 42,
-    "carbs_g": 28,
-    "fat_g": 20,
-    "fiber_g": 0,
-    "prep_minutes": 20,
+    "cuisine": "american",
+    "calories": 396,
+    "protein_g": 23,
+    "carbs_g": 27,
+    "fat_g": 21,
+    "fiber_g": 1,
+    "prep_minutes": 2,
     "cook_minutes": 0,
-    "ingredients": [],
-    "instructions": "Ingredients:\n2 duck breasts (about 5 oz each), skin scored in crosshatch\n1 can (15 oz) cannellini beans, drained and rinsed\n3 cups fresh spinach\n3 garlic cloves, minced\n1 tablespoon olive oil\nJuice of half a lemon\n1 teaspoon fresh thyme or dried thyme\nSalt and black pepper to taste\nPinch of red pepper flakes (optional)\n\nInstructions:\n1. Score the duck skin, season both sides with salt, pepper, and thyme. Place skin-side down in a cold pan over medium heat. Let the fat render for 8 to 10 minutes until skin is golden and crispy. Flip and cook 3 to 4 more minutes for medium. Rest 5 minutes before slicing. 2. While duck rests, drain most of the rendered fat from the pan (save a teaspoon). Add garlic and cook 30 seconds. Add cannellini beans with a splash of water, lemon juice, and a pinch of salt. Mash roughly with a fork or blend smooth, then keep warm. 3. In the same pan, add spinach and red pepper flakes and wilt for 1 to 2 minutes. 4. Plate the bean puree, top with sliced duck breast and wilted spinach.",
-    "tip": "",
-    "goal_affinity": [],
+    "ingredients": [
+      "150g full-fat cottage cheese",
+      "20g pepperoni slices, roughly chopped",
+      "¼ tsp black pepper",
+      "8 everything seasoning crackers",
+      "¼ tsp hot sauce (optional)"
+    ],
+    "instructions": "1. Scoop cottage cheese into a small bowl.\n2. Top with chopped pepperoni and a crack of black pepper.\n3. Add hot sauce if you like heat.\n4. Serve crackers on the side for dipping or crumbling on top.\n5. Eat standing or sitting—works either way.",
+    "tip": "Buy full-fat cottage cheese, not low-fat—it tastes better and keeps you fuller longer. The salt and fat from pepperoni makes this snack naturally satisfying and requires zero cooking.",
+    "goal_affinity": [
+      "strength",
+      "general_fitness"
+    ],
     "image_url": ""
   }
 }
