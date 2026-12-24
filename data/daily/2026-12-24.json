@@ -1,168 +1,258 @@
 {
   "date": "2026-12-24",
   "dateLabel": "Thursday, December 24, 2026",
-  "generatedAt": "2026-12-24T11:02:40.626Z",
+  "generatedAt": "2026-12-24T15:33:27.154Z",
   "articles": [
     {
       "category": "LONGEVITY",
-      "topic": "Gut bacteria modifications linked to exceptional longevity",
-      "headline": "What People Who Live to 100 Already Know About Their Gut",
-      "body": "UC San Diego researchers discovered that centenarians share a distinctive gut bacteria pattern. These microbes modify bile acids differently than in younger people, and this difference appears connected to exceptional longevity. The study analyzed both animal models and human aging data, finding that this bile acid modification pathway is consistent across people who reach 100 and beyond. The research doesn't prove these bacteria changes cause longevity, but it suggests they correlate with it. The exciting part: unlike many aging markers, your microbiome is something you can actually change and potentially optimize.",
-      "takeaway": "Your gut bacteria composition shifts with age, and the pattern in centenarians looks different. Focus on foods and practices that support beneficial microbial bile acid metabolism.",
+      "topic": "Muscle loss signals dementia warning",
+      "headline": "Weak Muscles May Be Your Brain's First Warning Sign",
+      "body": "Australian researchers analyzed over 80 studies and found that people with sarcopenia—age-related muscle loss and weakness—had a 42% higher risk of dementia. The link held steady across both middle-aged and older adults. The study suggests muscle health matters as much as body weight when assessing dementia risk. A simple handgrip test can spot early warning signs. This isn't proven causation, but it's enough to make strength training look like brain insurance, not just gym insurance.",
+      "takeaway": "Start tracking grip strength now. Weak hands could signal brain risk down the road. Build strength before 65, when the metabolism shifts.",
+      "source": "Curtin University / International Journal of Food Sciences and Nutrition",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+      "pexelsQuery": "older adult doing handgrip strength test",
+      "product": {
+        "id": "str-001",
+        "name": "Gymnastic Rings - Double Circle Wood",
+        "brand": "Double Circle",
+        "asin": "B076X32LFY",
+        "url": "https://www.amazon.com/dp/B076X32LFY?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$",
+        "keywords": [
+          "gymnastics",
+          "rings",
+          "strength",
+          "bodyweight",
+          "upper body",
+          "pull-ups",
+          "dips",
+          "core",
+          "home gym"
+        ],
+        "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/8949833/pexels-photo-8949833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8949833/pexels-photo-8949833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Kampus Production",
+        "photographerUrl": "https://www.pexels.com/@kampus",
+        "photoPageUrl": "https://www.pexels.com/photo/a-doctor-doing-a-medical-examination-on-an-elderly-man-at-home-8949833/",
+        "avgColor": "#A9A8A3"
+      }
+    },
+    {
+      "category": "SUPPLEMENTS",
+      "topic": "Creatine builds muscle without exercise",
+      "headline": "Creatine Works Even When You Skip the Gym",
+      "body": "A 12-week study of 64 healthy adults aged 45 to 65 found that creatine supplementation increased lean tissue mass and strength—even without structured exercise. Those taking creatine gained about 2.4 pounds of lean tissue. When paired with exercise and diet, results were even bigger. The supplement appears to work by boosting ATP production in muscle cells. Researchers say this matters for aging adults trying to maintain muscle while losing fat. It's not a replacement for training, but it's solid insurance against age-related muscle decline.",
+      "takeaway": "Add 10 grams daily. Best results come with training, but it works solo too. Expect modest gains in 12 weeks.",
+      "source": "Journal of the International Society of Sports Nutrition",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+      "pexelsQuery": "creatine powder supplement scoop",
+      "product": {
+        "id": "sup-001",
+        "name": "Thorne Creatine Monohydrate",
+        "brand": "Thorne",
+        "asin": "B0013OQGO6",
+        "url": "https://www.amazon.com/dp/B0013OQGO6?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "creatine",
+          "strength",
+          "muscle",
+          "performance",
+          "supplement",
+          "brain",
+          "cognitive",
+          "aging",
+          "endurance"
+        ],
+        "blurb": "The most researched supplement in history. Works for strength, brain health, and endurance."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/17820732/pexels-photo-17820732.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/17820732/pexels-photo-17820732.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Jonathan Borba",
+        "photographerUrl": "https://www.pexels.com/@jonathanborba",
+        "photoPageUrl": "https://www.pexels.com/photo/capsules-on-powder-17820732/",
+        "avgColor": "#D04694"
+      }
+    },
+    {
+      "category": "SLEEP",
+      "topic": "Vitamin D boosts sleep duration",
+      "headline": "Higher Vitamin D = 20 More Minutes of Sleep Each Night",
+      "body": "A Johns Hopkins study of 460 older adults found that higher vitamin D levels linked to about 24 minutes more total sleep per night and fewer nighttime wakings. Participants with vitamin D deficiency slept the worst. The connection was stronger in Black participants, who have higher rates of both low vitamin D and sleep problems. The researchers used wrist-worn devices to track actual sleep, not just self-reported numbers. This shows correlation, not causation—low vitamin D doesn't necessarily cause poor sleep, but the association is real and consistent.",
+      "takeaway": "Get vitamin D levels checked. If deficient, supplementing might improve sleep quality. Worth a blood test to know where you stand.",
+      "source": "Johns Hopkins Bloomberg School of Public Health / Journal of Gerontology",
+      "sourceUrl": "https://www.global-agriculture.com/food-nutrition-wellness/low-vitamin-d-linked-to-shorter-sleep-in-older-adults-johns-hopkins-study-finds/",
+      "pexelsQuery": "vitamin D supplement pills sunlight",
+      "product": {
+        "id": "sup-003",
+        "name": "Thorne Vitamin D3/K2",
+        "brand": "Thorne",
+        "asin": "B0797N3F9T",
+        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "vitamin d",
+          "bone health",
+          "immune system",
+          "supplement",
+          "deficiency",
+          "longevity",
+          "sun",
+          "endurance"
+        ],
+        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/3850688/pexels-photo-3850688.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3850688/pexels-photo-3850688.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "ready made",
+        "photographerUrl": "https://www.pexels.com/@readymade",
+        "photoPageUrl": "https://www.pexels.com/photo/medicines-in-form-of-dragees-and-capsules-scattered-on-gray-board-3850688/",
+        "avgColor": "#B0A59A"
+      }
+    },
+    {
+      "category": "BRAIN HEALTH",
+      "topic": "Aged garlic activates fat-brain-muscle pathway",
+      "headline": "One Compound in Aged Garlic Could Preserve Strength as You Age",
+      "body": "Japanese researchers discovered that S-1-propenyl-L-cysteine (S1PC), a compound in aged garlic extract, activates a hidden communication pathway between fat tissue, the brain, and muscles. In aging mice, S1PC improved muscle function and reduced frailty. The compound triggers a chain reaction that releases eNAMPT, a protein that travels to the brain's hypothalamus, which then signals muscles to maintain strength. A small human study showed S1PC raised blood levels of eNAMPT. The finding opens new angles on how organs talk to preserve muscle with age.",
+      "takeaway": "Aged garlic extract has centuries of safe use. Early research suggests it activates an anti-aging pathway. Worth trying if you're 50+.",
       "source": "Cell Metabolism",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
-      "pexelsQuery": "gut bacteria microscope laboratory science",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+      "pexelsQuery": "aged black garlic cloves",
+      "product": {
+        "id": "sup-002",
+        "name": "Nordic Naturals Omega-3 Fish Oil",
+        "brand": "Nordic Naturals",
+        "asin": "B002CQU564",
+        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "fish oil",
+          "omega-3",
+          "heart health",
+          "brain health",
+          "inflammation",
+          "supplement",
+          "DHA",
+          "EPA",
+          "recovery"
+        ],
+        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
+      },
       "photo": {
-        "url": "https://images.pexels.com/photos/10448365/pexels-photo-10448365.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/10448365/pexels-photo-10448365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "turek",
-        "photographerUrl": "https://www.pexels.com/@turek3024",
-        "photoPageUrl": "https://www.pexels.com/photo/microorganisms-under-a-microscope-10448365/",
-        "avgColor": "#6B7278"
-      }
-    },
-    {
-      "category": "MENTAL PERFORMANCE",
-      "topic": "Daily cognitive sharpness drives productivity gains",
-      "headline": "Your Brain's Sharp Days Are Worth 40 Extra Minutes of Work",
-      "body": "New research from University of Toronto shows that day-to-day fluctuations in cognitive precision directly impact how much you actually accomplish. When your mental sharpness peaks, you gain roughly 40 minutes of productive work in a regular day. The worst days versus your best days? That gap approaches 80 minutes. The surprising part: this applies to any task, not just desk work. Motivation and focus amplify the effect, while depressive mood cuts it short. Cognitive performance also trends stronger earlier in the day, then declines. The takeaway isn't that some days are write-offs, it's that understanding your personal cognitive rhythm helps you schedule your hardest work intentionally.",
-      "takeaway": "Track when your cognitive sharpness peaks during the day and schedule your most important work then. The productivity gains are measurable and consistent.",
-      "source": "Science Advances",
-      "sourceUrl": "https://www.sciencealert.com/peak-mental-sharpness-can-boost-your-productivity-by-40-minutes-a-day",
-      "pexelsQuery": "person working focused desk laptop thinking",
-      "photo": {
-        "url": "https://images.pexels.com/photos/5908769/pexels-photo-5908769.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/5908769/pexels-photo-5908769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "kaboompics",
-        "photographerUrl": "https://www.pexels.com/@karola-g",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-using-laptop-and-wearing-headphones-5908769/",
-        "avgColor": "#A4A09C"
-      }
-    },
-    {
-      "category": "HEART HEALTH",
-      "topic": "Genetic map reveals inherited coronary artery disease pathways",
-      "headline": "Your DNA's Role in Heart Health Just Got a Lot Clearer",
-      "body": "Washington University researchers created the first comprehensive genetic map showing how inherited DNA variations influence coronary artery health. Scientists identified hundreds of genetic changes linked to coronary artery disease, but understanding exactly how they cause problems has been difficult until now. The breakthrough: they connected specific genetic variations to their effects inside coronary artery cells, revealing that genetic changes interfering with arterial contraction are particularly important. This matters because it opens new treatment possibilities. Rather than just managing symptoms, doctors might eventually target these underlying genetic pathways. The study appeared in Nature and involved an international research consortium.",
-      "takeaway": "If heart disease runs in your family, your genetics matter, but so does lifestyle. Understanding your genetic risk can motivate preventive action like movement, stress management, and regular checkups.",
-      "source": "Nature",
-      "sourceUrl": "https://scitechdaily.com/hidden-in-your-dna-scientists-discover-new-clues-to-heart-disease/",
-      "pexelsQuery": "heart cardiovascular health DNA genetic research",
-      "photo": {
-        "url": "https://images.pexels.com/photos/32292593/pexels-photo-32292593.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/32292593/pexels-photo-32292593.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Marta Branco",
-        "photographerUrl": "https://www.pexels.com/@martabranco",
-        "photoPageUrl": "https://www.pexels.com/photo/digital-blood-pressure-monitor-with-medication-32292593/",
-        "avgColor": "#A7A7A7"
-      }
-    },
-    {
-      "category": "WEARABLES & TECH",
-      "topic": "Smart rings emerge as mainstream health tracking devices",
-      "headline": "Smart Rings Are Finally Becoming the Real Deal for Tracking Health",
-      "body": "Smart rings went from niche curiosity to mainstream health trackers in 2026. The Oura Ring Gen 4, Samsung Galaxy Ring, and competitors are now winning at sleep and recovery data while weighing under 6 grams and disappearing on your finger. Unlike smartwatches, rings don't need charging constantly—most offer 7-14 day battery life. The FDA cleared the Oura Ring for sleep apnea detection, marking the shift from pure fitness tracking to clinical-grade health monitoring. Meanwhile, smartwatches like Apple Watch Series 11 still do the heaviest lifting for all-day tracking with ECG, blood oxygen, and detailed sleep stages. The trend: wearables are becoming smaller, smarter, and more health-focused, with on-device AI doing the analysis instead of just collecting data.",
-      "takeaway": "If you want passive health tracking that you forget you're wearing, smart rings are finally reliable. For comprehensive daily metrics, flagship smartwatches remain the standard.",
-      "source": "TechACB and Healthcare Wearable Reports",
-      "sourceUrl": "https://techacb.com/news/best-wearable-health-tech-devices-to-watch-in-2026/",
-      "pexelsQuery": "smart ring wearable technology hand tracking health",
-      "photo": {
-        "url": "https://images.pexels.com/photos/697679/pexels-photo-697679.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/697679/pexels-photo-697679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Phils Wei",
-        "photographerUrl": "https://www.pexels.com/@phils",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-wearing-white-off-shoulder-crop-top-holding-black-cube-697679/",
-        "avgColor": "#443F3D"
+        "url": "https://images.pexels.com/photos/10432360/pexels-photo-10432360.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/10432360/pexels-photo-10432360.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "RDNE Stock project",
+        "photographerUrl": "https://www.pexels.com/@rdne",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-crushing-garlic-with-knife-10432360/",
+        "avgColor": "#92866E"
       }
     }
   ],
   "quote": {
-    "text": "I think laughing keeps you healthy and happy.",
-    "author": "Mel Brooks",
-    "context": "The 99-year-old comedian shared his simple philosophy on longevity in January 2026."
+    "text": "The goal is not simply to add years to life, but life to years.",
+    "author": "Arthur Schawlow",
+    "context": "Nobel Prize-winning physicist known for work on lifespan research and healthy aging."
   },
   "workout": {
-    "id": "a5957fec-017d-41dc-bb75-d23267c96c57",
+    "id": "ddb35beb-28c4-4436-90f1-b0233d6a29a5",
     "todayType": "PULL",
     "type": "STRENGTH",
     "sport": "strength",
     "workoutType": "pull",
-    "title": "Barbell Row Power Density: Heavy 5s + Pin Rows for Back Thickness",
+    "title": "Hang, Row, and Brace: Back and Core in 30",
     "difficulty": "Intermediate",
-    "duration": "50 min",
+    "duration": "30 min",
     "equipment": [
-      "barbell",
-      "power_rack",
-      "weight_plates",
-      "pins"
+      "pull-up bar or sturdy door frame",
+      "resistance band (optional)",
+      "floor space"
     ],
-    "trainingZone": "z5",
+    "trainingZone": "mixed",
     "tags": [
-      "barbell_required",
-      "muscle_gain",
-      "power_rack_required",
+      "beginner_friendly",
+      "core",
+      "minimal_equipment",
       "pull_dominant",
-      "under_60_min",
+      "under_30_min",
       "upper_body"
     ],
-    "tip": "Keep your chest up and shoulders back throughout the barbell row—initiate the pull by driving your elbows back, not your hands forward. This cue ensures maximal back engagement over arm dominance.",
-    "warmup": "5 min: 10 arm circles each direction, 5 scapular push-ups, 8 cat-cows, 10 band pull-aparts, 5 empty-bar rows",
+    "tip": "If you only have 20 minutes, cut rest periods to 45 seconds and drop one set per exercise. The dead hang alone is worth doing every single day.",
+    "warmup": "Spend 3 minutes doing arm circles, shoulder rolls, and slow cat-cow on the floor. Finish with 10 scapular shrugs while hanging from the bar, just packing your shoulder blades down without pulling with your arms.",
     "exercises": [
       {
-        "name": "Barbell Bent-Over Row",
-        "sets": "5",
-        "reps": "5",
-        "notes": "Work to 80–85% 1RM. Control the eccentric (lower) for 2 seconds, drive hips forward to initiate the pull. Full lockout at top, no momentum."
-      },
-      {
-        "name": "Barbell Pin Press Row (Seated in Power Rack)",
-        "sets": "4",
-        "reps": "8",
-        "notes": "Set pins at mid-back height. This eliminates the stretch reflex and forces pure concentric strength. Keep chest proud, drive elbows high and tight. Rest 60 sec between sets."
-      },
-      {
-        "name": "Dumbbell Single-Arm Row",
+        "name": "Dead Hang",
         "sets": "3",
-        "reps": "10 each side",
-        "notes": "Emphasize unilateral stability and grip. Row dumbbell to hip, squeeze back at the top for 1 second. Prevent rotation through the torso."
+        "reps": "20-40 seconds",
+        "notes": "Use an overhand grip. Let your shoulders fully elevate at the start, then gently pull them down and back before you begin your hold. This decompresses the spine and builds grip strength. Bend knees if feet touch the floor."
+      },
+      {
+        "name": "Inverted Row (use a table edge, low bar, or rings)",
+        "sets": "3",
+        "reps": "10-12",
+        "notes": "Body straight as a plank, heels on the floor. Pull your chest to the bar and squeeze your shoulder blades together at the top. The more horizontal your body, the harder it gets. If it is too easy, elevate your feet on a chair."
+      },
+      {
+        "name": "Band Pull-Apart",
+        "sets": "3",
+        "reps": "15",
+        "notes": "Hold a resistance band at shoulder height with both hands, arms straight. Pull the band apart until it touches your chest, squeezing your rear delts. If you have no band, do prone Y raises lying face-down on the floor."
+      },
+      {
+        "name": "Scapular Pull-Up",
+        "sets": "3",
+        "reps": "8-10",
+        "notes": "Hang from the bar with straight arms. Without bending your elbows, depress your shoulder blades to lift your body 1 to 2 inches. Hold for one second, then lower fully. This is the foundation of a full pull-up and most people skip it entirely."
+      },
+      {
+        "name": "Hollow Body Hold",
+        "sets": "3",
+        "reps": "20-30 seconds",
+        "notes": "Lie on your back, press your lower back into the floor, arms extended overhead, and legs straight and raised a few inches. This is harder than it looks. If your lower back lifts off the floor, raise your legs higher or bend your knees slightly."
       }
     ],
     "exerciseText": "",
-    "cooldown": "8 min: prone shoulder stretch 40 sec each arm, child's pose 60 sec, lat stretch (arm overhead into side bend) 40 sec each side, thoracic rotation on foam roller or floor 30 sec each side",
-    "description": "A strength-focused pulling session alternating heavy barbell bent-over rows with pin-press rows to build posterior chain power and mid-back thickness. This format develops both maximal strength and hypertrophic stimulus, ideal for powerlifters and strength athletes seeking dense back development."
+    "cooldown": "Finish with a 90/90 hip stretch on each side and a doorway chest opener for 60 seconds per side. Shake out your hands and forearms after the dead hangs.",
+    "description": "Warmup: Spend 3 minutes doing arm circles, shoulder rolls, and slow cat-cow on the floor. Finish with 10 scapular shrugs while hanging from the bar, just packing your shoulder blades down without pulling with your arms. Dead Hang: 3 sets x 20-40 seconds — Use an overhand grip. Let your shoulders fully elevate at the start, then gently pull them down and back before you begin your hold. This decompresses the spine and builds grip strength. Bend knees if feet touch the floor. Inverted Row (use a table edge, low bar, or rings): 3 sets x 10-12 — Body straight as a plank, heels on the floor. Pull your chest to the bar and squeeze your shoulder blades together at the top. The more horizontal your body, the harder it gets. If it is too easy, elevate your feet on a chair. Band Pull-Apart: 3 sets x 15 — Hold a resistance band at shoulder height with both hands, arms straight. Pull the band apart until it touches your chest, squeezing your rear delts. If you have no band, do prone Y raises lying face-down on the floor. Scapular Pull-Up: 3 sets x 8-10 — Hang from the bar with straight arms. Without bending your elbows, depress your shoulder blades to lift your body 1 to 2 inches. Hold for one second, then lower fully. This is the foundation of a full pull-up and most people skip it entirely. Hollow Body Hold: 3 sets x 20-30 seconds — Lie on your back, press your lower back into the floor, arms extended overhead, and legs straight and raised a few inches. This is harder than it looks. If your lower back lifts off the floor, raise your legs higher or bend your knees slightly. Cooldown: Finish with a 90/90 hip stretch on each side and a doorway chest opener for 60 seconds per side. Shake out your hands and forearms after the dead hangs."
   },
   "meal": {
-    "id": "eb99add5-60d1-443a-af3a-609e65616224",
-    "title": "Seared Tuna and Edamame Rice Bowl with Sesame Ginger Glaze",
-    "description": "Do not overcook the tuna. Pull it the moment the outside turns opaque. Overcooking dries it out and kills the texture. Sixty seconds per side on screaming-hot heat is all you need.",
-    "meal_type": "lunch",
-    "macro_profile": "high_protein",
+    "id": "fe8c75c1-40c0-44a2-8f7f-614905f1db1a",
+    "title": "Date & Cashew Butter Energy Bites",
+    "description": "No-bake bites made from Medjool dates, cashew butter, and a pinch of cinnamon—pure carb and fat fuel in handheld form. Endurance athletes love these for reliable energy that's easy to digest 45 minutes before a long effort.",
+    "meal_type": "pre_workout",
+    "macro_profile": "high_carb",
     "difficulty": "easy",
-    "cuisine": "",
-    "calories": 480,
-    "protein_g": 48,
-    "carbs_g": 37,
-    "fat_g": 15,
-    "fiber_g": 0,
-    "prep_minutes": 15,
+    "cuisine": "american",
+    "calories": 203,
+    "protein_g": 3,
+    "carbs_g": 39,
+    "fat_g": 6,
+    "fiber_g": 3,
+    "prep_minutes": 10,
     "cook_minutes": 0,
     "ingredients": [
-      "2 ahi tuna steaks (approx. 5 oz each)",
-      "1 cup cooked brown rice",
-      "1 cup shelled edamame (thawed from frozen)",
-      "1 tbsp low-sodium soy sauce",
-      "1 tsp sesame oil",
-      "1 tsp fresh grated ginger",
-      "1 tsp honey",
-      "1 clove garlic, minced",
-      "1 tbsp olive oil (for searing)",
-      "1 tsp sesame seeds",
-      "2 scallions, sliced",
-      "Lime wedge for serving"
+      "8 Medjool dates",
+      "3 tbsp natural cashew butter",
+      "1/4 tsp ground cinnamon",
+      "pinch of sea salt"
     ],
-    "instructions": "1. Mix soy sauce, sesame oil, ginger, honey, and garlic in a small bowl. Set aside. 2. Pat tuna steaks dry, season lightly with salt and pepper. Heat olive oil in a skillet over high heat and sear tuna for 60-90 seconds per side, leaving the center pink. Remove and slice. 3. In the same pan over medium heat, warm edamame for 2 minutes then toss with half the glaze. 4. Build the bowl: brown rice on the bottom, edamame and sliced tuna on top. Drizzle with remaining glaze and finish with sesame seeds and scallions.",
-    "tip": "",
-    "goal_affinity": [],
+    "instructions": "1. Remove pits from dates and chop roughly.\n2. Blend or food-process dates and cashew butter until sticky and well combined.\n3. Fold in cinnamon and salt.\n4. Roll into 6 equal balls (approximately 2 bites per ball).\n5. Store in an airtight container in the fridge for up to 5 days.",
+    "tip": "Make a full batch on Sunday—grab one 30–45 minutes before any endurance session. Dates are nature's performance fuel; the natural sugars digest fast without the artificial taste of most energy gels.",
+    "goal_affinity": [
+      "endurance",
+      "marathon",
+      "triathlon"
+    ],
     "image_url": ""
   }
 }
