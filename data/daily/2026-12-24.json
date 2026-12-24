@@ -1,258 +1,160 @@
 {
   "date": "2026-12-24",
   "dateLabel": "Thursday, December 24, 2026",
-  "generatedAt": "2026-12-24T15:33:27.154Z",
+  "generatedAt": "2026-12-24T21:43:01.760Z",
   "articles": [
     {
       "category": "LONGEVITY",
-      "topic": "Muscle loss signals dementia warning",
-      "headline": "Weak Muscles May Be Your Brain's First Warning Sign",
-      "body": "Australian researchers analyzed over 80 studies and found that people with sarcopenia—age-related muscle loss and weakness—had a 42% higher risk of dementia. The link held steady across both middle-aged and older adults. The study suggests muscle health matters as much as body weight when assessing dementia risk. A simple handgrip test can spot early warning signs. This isn't proven causation, but it's enough to make strength training look like brain insurance, not just gym insurance.",
-      "takeaway": "Start tracking grip strength now. Weak hands could signal brain risk down the road. Build strength before 65, when the metabolism shifts.",
-      "source": "Curtin University / International Journal of Food Sciences and Nutrition",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
-      "pexelsQuery": "older adult doing handgrip strength test",
-      "product": {
-        "id": "str-001",
-        "name": "Gymnastic Rings - Double Circle Wood",
-        "brand": "Double Circle",
-        "asin": "B076X32LFY",
-        "url": "https://www.amazon.com/dp/B076X32LFY?tag=chrisolson04-20",
-        "category": "strength",
-        "price_range": "$",
-        "keywords": [
-          "gymnastics",
-          "rings",
-          "strength",
-          "bodyweight",
-          "upper body",
-          "pull-ups",
-          "dips",
-          "core",
-          "home gym"
-        ],
-        "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
-      },
+      "topic": "Quality over pure lifespan extension",
+      "headline": "Living Longer Means Nothing Without Living Better",
+      "body": "New research challenges the obsession with just adding years. Scientists now argue that extending healthy lifespan requires far more than reversing aging alone. The real win? Maintaining functionality, reducing frailty, and preserving what makes life worth living. Without psychological and social well-being woven in, you're just piling on years without the vitality to enjoy them. The goal isn't immortality. It's staying strong and sharp enough to matter.",
+      "takeaway": "Focus on healthspan, not just lifespan. Build strength, maintain cognition, and stay engaged—that's what longevity actually means.",
+      "source": "Aging-US",
+      "sourceUrl": "https://www.aging-us.com/article/206436/text",
+      "pexelsQuery": "elderly people active outdoors together",
       "photo": {
-        "url": "https://images.pexels.com/photos/8949833/pexels-photo-8949833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/8949833/pexels-photo-8949833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Kampus Production",
-        "photographerUrl": "https://www.pexels.com/@kampus",
-        "photoPageUrl": "https://www.pexels.com/photo/a-doctor-doing-a-medical-examination-on-an-elderly-man-at-home-8949833/",
-        "avgColor": "#A9A8A3"
-      }
-    },
-    {
-      "category": "SUPPLEMENTS",
-      "topic": "Creatine builds muscle without exercise",
-      "headline": "Creatine Works Even When You Skip the Gym",
-      "body": "A 12-week study of 64 healthy adults aged 45 to 65 found that creatine supplementation increased lean tissue mass and strength—even without structured exercise. Those taking creatine gained about 2.4 pounds of lean tissue. When paired with exercise and diet, results were even bigger. The supplement appears to work by boosting ATP production in muscle cells. Researchers say this matters for aging adults trying to maintain muscle while losing fat. It's not a replacement for training, but it's solid insurance against age-related muscle decline.",
-      "takeaway": "Add 10 grams daily. Best results come with training, but it works solo too. Expect modest gains in 12 weeks.",
-      "source": "Journal of the International Society of Sports Nutrition",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-      "pexelsQuery": "creatine powder supplement scoop",
-      "product": {
-        "id": "sup-001",
-        "name": "Thorne Creatine Monohydrate",
-        "brand": "Thorne",
-        "asin": "B0013OQGO6",
-        "url": "https://www.amazon.com/dp/B0013OQGO6?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "creatine",
-          "strength",
-          "muscle",
-          "performance",
-          "supplement",
-          "brain",
-          "cognitive",
-          "aging",
-          "endurance"
-        ],
-        "blurb": "The most researched supplement in history. Works for strength, brain health, and endurance."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/17820732/pexels-photo-17820732.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/17820732/pexels-photo-17820732.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Jonathan Borba",
-        "photographerUrl": "https://www.pexels.com/@jonathanborba",
-        "photoPageUrl": "https://www.pexels.com/photo/capsules-on-powder-17820732/",
-        "avgColor": "#D04694"
-      }
-    },
-    {
-      "category": "SLEEP",
-      "topic": "Vitamin D boosts sleep duration",
-      "headline": "Higher Vitamin D = 20 More Minutes of Sleep Each Night",
-      "body": "A Johns Hopkins study of 460 older adults found that higher vitamin D levels linked to about 24 minutes more total sleep per night and fewer nighttime wakings. Participants with vitamin D deficiency slept the worst. The connection was stronger in Black participants, who have higher rates of both low vitamin D and sleep problems. The researchers used wrist-worn devices to track actual sleep, not just self-reported numbers. This shows correlation, not causation—low vitamin D doesn't necessarily cause poor sleep, but the association is real and consistent.",
-      "takeaway": "Get vitamin D levels checked. If deficient, supplementing might improve sleep quality. Worth a blood test to know where you stand.",
-      "source": "Johns Hopkins Bloomberg School of Public Health / Journal of Gerontology",
-      "sourceUrl": "https://www.global-agriculture.com/food-nutrition-wellness/low-vitamin-d-linked-to-shorter-sleep-in-older-adults-johns-hopkins-study-finds/",
-      "pexelsQuery": "vitamin D supplement pills sunlight",
-      "product": {
-        "id": "sup-003",
-        "name": "Thorne Vitamin D3/K2",
-        "brand": "Thorne",
-        "asin": "B0797N3F9T",
-        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "vitamin d",
-          "bone health",
-          "immune system",
-          "supplement",
-          "deficiency",
-          "longevity",
-          "sun",
-          "endurance"
-        ],
-        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/3850688/pexels-photo-3850688.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/3850688/pexels-photo-3850688.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "ready made",
-        "photographerUrl": "https://www.pexels.com/@readymade",
-        "photoPageUrl": "https://www.pexels.com/photo/medicines-in-form-of-dragees-and-capsules-scattered-on-gray-board-3850688/",
-        "avgColor": "#B0A59A"
+        "url": "https://images.pexels.com/photos/5643166/pexels-photo-5643166.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/5643166/pexels-photo-5643166.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Bulat Khamitov",
+        "photographerUrl": "https://www.pexels.com/@bulat",
+        "photoPageUrl": "https://www.pexels.com/photo/two-people-walking-while-holding-ski-poles-5643166/",
+        "avgColor": "#C1BFC7"
       }
     },
     {
       "category": "BRAIN HEALTH",
-      "topic": "Aged garlic activates fat-brain-muscle pathway",
-      "headline": "One Compound in Aged Garlic Could Preserve Strength as You Age",
-      "body": "Japanese researchers discovered that S-1-propenyl-L-cysteine (S1PC), a compound in aged garlic extract, activates a hidden communication pathway between fat tissue, the brain, and muscles. In aging mice, S1PC improved muscle function and reduced frailty. The compound triggers a chain reaction that releases eNAMPT, a protein that travels to the brain's hypothalamus, which then signals muscles to maintain strength. A small human study showed S1PC raised blood levels of eNAMPT. The finding opens new angles on how organs talk to preserve muscle with age.",
-      "takeaway": "Aged garlic extract has centuries of safe use. Early research suggests it activates an anti-aging pathway. Worth trying if you're 50+.",
-      "source": "Cell Metabolism",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
-      "pexelsQuery": "aged black garlic cloves",
-      "product": {
-        "id": "sup-002",
-        "name": "Nordic Naturals Omega-3 Fish Oil",
-        "brand": "Nordic Naturals",
-        "asin": "B002CQU564",
-        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "fish oil",
-          "omega-3",
-          "heart health",
-          "brain health",
-          "inflammation",
-          "supplement",
-          "DHA",
-          "EPA",
-          "recovery"
-        ],
-        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
-      },
+      "topic": "Grip strength predicts cognitive decline",
+      "headline": "Your Handgrip Reveals Your Brain's Age",
+      "body": "Here's what researchers just confirmed: how hard you can squeeze tells you more about your brain than you think. In a study of 2,618 adults, stronger handgrip correlated directly with better brain structure, faster processing speed, and sharper memory. Meanwhile, self-reported exercise didn't show the same connection. The science is clear: muscular fitness—especially grip strength—is a physical window into neurological health. Weak grip? That's a red flag worth taking seriously.",
+      "takeaway": "Build grip strength deliberately. It's not vanity—it's a measurable marker of brain integrity.",
+      "source": "Neurology Research & Practice",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43173449",
+      "pexelsQuery": "hands demonstrating grip strength squeeze",
       "photo": {
-        "url": "https://images.pexels.com/photos/10432360/pexels-photo-10432360.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/10432360/pexels-photo-10432360.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "RDNE Stock project",
-        "photographerUrl": "https://www.pexels.com/@rdne",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-crushing-garlic-with-knife-10432360/",
-        "avgColor": "#92866E"
+        "url": "https://images.pexels.com/photos/14423610/pexels-photo-14423610.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/14423610/pexels-photo-14423610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Doğu Tuncer",
+        "photographerUrl": "https://www.pexels.com/@dogu-tuncer-339534179",
+        "photoPageUrl": "https://www.pexels.com/photo/man-practising-at-the-gym-14423610/",
+        "avgColor": "#3A302E"
+      }
+    },
+    {
+      "category": "SLEEP",
+      "topic": "Daylight exposure drives sleep quality",
+      "headline": "Brighter Days Build Deeper Sleep",
+      "body": "Forget the sleep hack supplements. Researchers at Manchester just proved it: daylight exposure is the sleep lever you've been overlooking. More consistent daily light—especially earlier in the day—correlates with earlier bedtimes, better sleep quality, and deeper rest. Your body's circadian rhythm isn't negotiable. It runs on light, not willpower. The best part? This costs nothing and works every day. Get outside early. The rest handles itself.",
+      "takeaway": "Prioritize morning light exposure. It's the highest-leverage sleep intervention available to you.",
+      "source": "npj Biological Timing and Sleep",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+      "pexelsQuery": "person sleeping peacefully in bedroom with sunlight",
+      "photo": {
+        "url": "https://images.pexels.com/photos/7445315/pexels-photo-7445315.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7445315/pexels-photo-7445315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "KATRIN  BOLOVTSOVA",
+        "photographerUrl": "https://www.pexels.com/@ekaterina-bolovtsova",
+        "photoPageUrl": "https://www.pexels.com/photo/person-in-white-shirt-sleeping-7445315/",
+        "avgColor": "#C9C3BE"
+      }
+    },
+    {
+      "category": "RECOVERY",
+      "topic": "Compression garments reduce muscle soreness",
+      "headline": "What Actually Works to Kill Post-Workout Soreness",
+      "body": "Forget foam rolling or ice baths—a new network meta-analysis found compression garments genuinely reduce perceived fatigue and muscle soreness after hard workouts. The data shows they outperform passive recovery alone, reducing soreness by significant margins and cutting perceived fatigue. It's not flashy. It's not complicated. But the evidence is clean: compression works. Wear them after your next hard session and watch the difference.",
+      "takeaway": "Compression garments aren't a luxury—they're an affordable, evidence-backed recovery tool.",
+      "source": "Life",
+      "sourceUrl": "https://www.mdpi.com/2075-1729/16/12/2101",
+      "pexelsQuery": "athlete wearing compression sleeve on leg muscle",
+      "photo": {
+        "url": "https://images.pexels.com/photos/4804323/pexels-photo-4804323.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4804323/pexels-photo-4804323.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ketut Subiyanto",
+        "photographerUrl": "https://www.pexels.com/@ketut-subiyanto",
+        "photoPageUrl": "https://www.pexels.com/photo/man-stretching-holding-his-feet-4804323/",
+        "avgColor": "#50504B"
       }
     }
   ],
   "quote": {
-    "text": "The goal is not simply to add years to life, but life to years.",
-    "author": "Arthur Schawlow",
-    "context": "Nobel Prize-winning physicist known for work on lifespan research and healthy aging."
+    "text": "The most important attribute a player must have is mental toughness.",
+    "author": "Mia Hamm",
+    "context": "Two-time Olympic gold medalist and soccer legend who understood that mental resilience outlasts physical talent."
   },
   "workout": {
-    "id": "ddb35beb-28c4-4436-90f1-b0233d6a29a5",
+    "id": "f915ebef-ed2d-4079-b3bf-12f9e886e5d8",
     "todayType": "PULL",
     "type": "STRENGTH",
     "sport": "strength",
     "workoutType": "pull",
-    "title": "Hang, Row, and Brace: Back and Core in 30",
-    "difficulty": "Intermediate",
-    "duration": "30 min",
+    "title": "Band-Assisted Pull-Up Foundation: Scapular Strength & Lat Activation",
+    "difficulty": "Beginner",
+    "duration": "35 min",
     "equipment": [
-      "pull-up bar or sturdy door frame",
-      "resistance band (optional)",
-      "floor space"
+      "pull-up_bar",
+      "resistance_bands",
+      "dumbbells"
     ],
-    "trainingZone": "mixed",
+    "trainingZone": "z3",
     "tags": [
       "beginner_friendly",
-      "core",
-      "minimal_equipment",
+      "gym_required",
+      "muscle_gain",
       "pull_dominant",
-      "under_30_min",
+      "under_60_min",
       "upper_body"
     ],
-    "tip": "If you only have 20 minutes, cut rest periods to 45 seconds and drop one set per exercise. The dead hang alone is worth doing every single day.",
-    "warmup": "Spend 3 minutes doing arm circles, shoulder rolls, and slow cat-cow on the floor. Finish with 10 scapular shrugs while hanging from the bar, just packing your shoulder blades down without pulling with your arms.",
+    "tip": "Before pulling, practice 5 dead hangs (5–10 seconds each) to activate your lats and shoulders. Think 'elbows to hips' rather than 'hands to chest' — this cue locks in proper lat recruitment and prevents arm dominance.",
+    "warmup": "5 min: 10 arm circles forward & backward, 10 band pull-aparts (light resistance), 5 scapular pulls on bar (no leg drive), 10 shoulder rolls, 3 assisted dead hangs (3–5 sec each)",
     "exercises": [
       {
-        "name": "Dead Hang",
-        "sets": "3",
-        "reps": "20-40 seconds",
-        "notes": "Use an overhand grip. Let your shoulders fully elevate at the start, then gently pull them down and back before you begin your hold. This decompresses the spine and builds grip strength. Bend knees if feet touch the floor."
+        "name": "Band-Assisted Pull-Ups",
+        "sets": "4",
+        "reps": "6–8",
+        "notes": "Loop medium or heavy band under feet; grip shoulder-width, pull elbows down and back, pause 1 sec at top. Band reduces load while you build strength. If too difficult, use thicker band; if too easy, use thinner band next week."
       },
       {
-        "name": "Inverted Row (use a table edge, low bar, or rings)",
+        "name": "Dumbbell Single-Arm Row (Tempo)",
         "sets": "3",
-        "reps": "10-12",
-        "notes": "Body straight as a plank, heels on the floor. Pull your chest to the bar and squeeze your shoulder blades together at the top. The more horizontal your body, the harder it gets. If it is too easy, elevate your feet on a chair."
+        "reps": "10 each side",
+        "notes": "2-second eccentric (lower), row to hip, squeeze scapula at top. This unilateral work corrects imbalances and reinforces single-side lat activation. Keep torso stable—don't twist."
       },
       {
-        "name": "Band Pull-Apart",
+        "name": "Face Pulls with Resistance Band",
         "sets": "3",
         "reps": "15",
-        "notes": "Hold a resistance band at shoulder height with both hands, arms straight. Pull the band apart until it touches your chest, squeezing your rear delts. If you have no band, do prone Y raises lying face-down on the floor."
+        "notes": "Anchor band at eye level, pull elbows high and wide, externally rotate shoulders at end range. This strengthens rear delts and upper back, critical for posture correction and shoulder health."
       },
       {
-        "name": "Scapular Pull-Up",
-        "sets": "3",
-        "reps": "8-10",
-        "notes": "Hang from the bar with straight arms. Without bending your elbows, depress your shoulder blades to lift your body 1 to 2 inches. Hold for one second, then lower fully. This is the foundation of a full pull-up and most people skip it entirely."
-      },
-      {
-        "name": "Hollow Body Hold",
-        "sets": "3",
-        "reps": "20-30 seconds",
-        "notes": "Lie on your back, press your lower back into the floor, arms extended overhead, and legs straight and raised a few inches. This is harder than it looks. If your lower back lifts off the floor, raise your legs higher or bend your knees slightly."
+        "name": "Scapular Pulls (Dead Hang Activation)",
+        "sets": "2",
+        "reps": "12",
+        "notes": "Hang on bar, depress scapula (pull shoulders down), then elevate (shrug). No leg drive, no full pull-up—just scapular movement. Builds foundational lat and rhomboid control."
       }
     ],
     "exerciseText": "",
-    "cooldown": "Finish with a 90/90 hip stretch on each side and a doorway chest opener for 60 seconds per side. Shake out your hands and forearms after the dead hangs.",
-    "description": "Warmup: Spend 3 minutes doing arm circles, shoulder rolls, and slow cat-cow on the floor. Finish with 10 scapular shrugs while hanging from the bar, just packing your shoulder blades down without pulling with your arms. Dead Hang: 3 sets x 20-40 seconds — Use an overhand grip. Let your shoulders fully elevate at the start, then gently pull them down and back before you begin your hold. This decompresses the spine and builds grip strength. Bend knees if feet touch the floor. Inverted Row (use a table edge, low bar, or rings): 3 sets x 10-12 — Body straight as a plank, heels on the floor. Pull your chest to the bar and squeeze your shoulder blades together at the top. The more horizontal your body, the harder it gets. If it is too easy, elevate your feet on a chair. Band Pull-Apart: 3 sets x 15 — Hold a resistance band at shoulder height with both hands, arms straight. Pull the band apart until it touches your chest, squeezing your rear delts. If you have no band, do prone Y raises lying face-down on the floor. Scapular Pull-Up: 3 sets x 8-10 — Hang from the bar with straight arms. Without bending your elbows, depress your shoulder blades to lift your body 1 to 2 inches. Hold for one second, then lower fully. This is the foundation of a full pull-up and most people skip it entirely. Hollow Body Hold: 3 sets x 20-30 seconds — Lie on your back, press your lower back into the floor, arms extended overhead, and legs straight and raised a few inches. This is harder than it looks. If your lower back lifts off the floor, raise your legs higher or bend your knees slightly. Cooldown: Finish with a 90/90 hip stretch on each side and a doorway chest opener for 60 seconds per side. Shake out your hands and forearms after the dead hangs."
+    "cooldown": "5 min: dead hang 15 sec, chest doorway stretch 20 sec each side, lat stretch (arm overhead, gentle side bend) 20 sec each side, shoulder external rotation (band or towel) 15 sec each side",
+    "description": "A beginner-friendly pull progression using band assistance to build scapular stability, lat engagement, and pulling mechanics. This session teaches proper shoulder positioning and progressively reduces dependency on band support through targeted lat rows and activation drills. Perfect for busy professionals establishing a solid pulling foundation before advancing to harder progressions."
   },
   "meal": {
-    "id": "fe8c75c1-40c0-44a2-8f7f-614905f1db1a",
-    "title": "Date & Cashew Butter Energy Bites",
-    "description": "No-bake bites made from Medjool dates, cashew butter, and a pinch of cinnamon—pure carb and fat fuel in handheld form. Endurance athletes love these for reliable energy that's easy to digest 45 minutes before a long effort.",
-    "meal_type": "pre_workout",
-    "macro_profile": "high_carb",
+    "id": "efb9898b-7a32-4c52-a799-a93409bcfc41",
+    "title": "Seared Tuna and Edamame Rice Bowl",
+    "description": "Canned solid albacore works just as well as fresh for this bowl on a busy weekday. Keep a few cans in your pantry and this goes from zero to done in under ten minutes.",
+    "meal_type": "lunch",
+    "macro_profile": "high_protein",
     "difficulty": "easy",
-    "cuisine": "american",
-    "calories": 203,
-    "protein_g": 3,
-    "carbs_g": 39,
-    "fat_g": 6,
-    "fiber_g": 3,
-    "prep_minutes": 10,
+    "cuisine": "",
+    "calories": 520,
+    "protein_g": 46,
+    "carbs_g": 42,
+    "fat_g": 14,
+    "fiber_g": 0,
+    "prep_minutes": 15,
     "cook_minutes": 0,
-    "ingredients": [
-      "8 Medjool dates",
-      "3 tbsp natural cashew butter",
-      "1/4 tsp ground cinnamon",
-      "pinch of sea salt"
-    ],
-    "instructions": "1. Remove pits from dates and chop roughly.\n2. Blend or food-process dates and cashew butter until sticky and well combined.\n3. Fold in cinnamon and salt.\n4. Roll into 6 equal balls (approximately 2 bites per ball).\n5. Store in an airtight container in the fridge for up to 5 days.",
-    "tip": "Make a full batch on Sunday—grab one 30–45 minutes before any endurance session. Dates are nature's performance fuel; the natural sugars digest fast without the artificial taste of most energy gels.",
-    "goal_affinity": [
-      "endurance",
-      "marathon",
-      "triathlon"
-    ],
+    "ingredients": [],
+    "instructions": "Ingredients:\n2 sushi-grade or canned solid albacore tuna steaks (6 oz total) OR 2 cans solid white albacore tuna in water, drained\n1 cup cooked brown rice or jasmine rice\n1/2 cup shelled edamame (frozen and thawed)\n1/4 cucumber, thinly sliced\n1/4 avocado, sliced\n2 tbsp low-sodium soy sauce or tamari\n1 tsp sesame oil\n1 tsp rice vinegar\n1/2 tsp grated ginger (fresh or jarred)\n1 tsp sesame seeds\nOptional: red pepper flakes, sliced green onion\n\nInstructions:\n1. If using fresh tuna: pat dry and season lightly with salt. Heat a dry skillet over high heat, sear tuna 60 to 90 seconds per side until just opaque on the outside. Slice. If using canned tuna: drain well and flake. 2. Whisk together soy sauce, sesame oil, rice vinegar, and ginger in a small bowl to make the dressing. 3. Build the bowl: rice on the bottom, then tuna, edamame, cucumber, and avocado arranged on top. 4. Drizzle dressing over everything, finish with sesame seeds and optional toppings.",
+    "tip": "",
+    "goal_affinity": [],
     "image_url": ""
   }
 }
