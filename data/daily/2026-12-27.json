@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-27",
+  "dateLabel": "Sunday, December 27, 2026",
+  "generatedAt": "2026-12-27T11:01:50.749Z",
+  "articles": [
+    {
+      "category": "TRAINING",
+      "topic": "Exercise programs reduce running injuries",
+      "headline": "Online Exercise Programs Cut Running Injuries by 47% in Nine Months",
+      "body": "A new randomized controlled trial tested whether simple online workouts could reduce running injuries. 264 recreational runners either followed an 11-exercise program (core, flexibility, balance) for 15-30 minutes, 2-4 times weekly, or continued normal training. The intervention group had significantly fewer overall injuries: 4.62 per 1,000 running hours versus 8.71 for controls. Overuse injury rates dropped even more. Acute injuries didn't differ between groups. The takeaway: consistency beats intensity for injury prevention.",
+      "takeaway": "Twenty minutes of targeted core, flexibility, and balance work 2-4 times per week cuts overuse injury risk by roughly half.",
+      "source": "Research in Sports Medicine, 2026",
+      "sourceUrl": "https://www.tandfonline.com/doi/abs/10.1080/15438627.2026",
+      "pexelsQuery": "runner exercising core stretching stability",
+      "product": {
+        "id": "book-004",
+        "name": "80/20 Running - Matt Fitzgerald Audiobook",
+        "brand": "Matt Fitzgerald",
+        "asin": "B071D4481W",
+        "url": "https://www.amazon.com/dp/B071D4481W?tag=chrisolson04-20",
+        "category": "books",
+        "price_range": "$$",
+        "keywords": [
+          "running",
+          "training",
+          "zone 2",
+          "easy running",
+          "book",
+          "audiobook",
+          "marathon",
+          "performance"
+        ],
+        "blurb": "Why 80% of your running should be easy. The science behind training smarter."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/3768918/pexels-photo-3768918.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3768918/pexels-photo-3768918.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Andrea Piacquadio",
+        "photographerUrl": "https://www.pexels.com/@olly",
+        "photoPageUrl": "https://www.pexels.com/photo/exercising-keeps-oneself-healthy-3768918/",
+        "avgColor": "#B0AFB6"
+      }
+    },
+    {
+      "category": "SUPPLEMENTS",
+      "topic": "Caffeine timing and dose for performance",
+      "headline": "3-6 Milligrams Per Kilogram of Caffeine Wins. Everything Else Loses.",
+      "body": "A new narrative review and multiple meta-analyses confirm what endurance athletes already know: caffeine works, but only at the right dose and time. The effective range is 3-6 mg per kilogram of body weight—for an 80 kg person, roughly 240-480 mg. Time it 30-60 minutes before exercise, ideally as caffeine anhydrous (capsule or powder) for predictable absorption. Below 3 mg/kg, effects are mild. Above 6 mg/kg, you get more side effects without better performance. Genetics matters: some people metabolize it fast and see gains; others metabolize it slowly and perform worse.",
+      "takeaway": "Start at 3 mg/kg, taken 60 minutes before hard work. Avoid daily use if racing matters—tolerance builds in days.",
+      "source": "Journal of the International Society of Sports Nutrition, 2026",
+      "sourceUrl": "https://www.tandfonline.com/doi/abs/10.1080/15502783.2026.2727204",
+      "pexelsQuery": "coffee cup capsule supplement pre-workout",
+      "photo": {
+        "url": "https://images.pexels.com/photos/39731785/pexels-photo-39731785.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/39731785/pexels-photo-39731785.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Natalie Bond",
+        "photographerUrl": "https://www.pexels.com/@natalie-bond-320378",
+        "photoPageUrl": "https://www.pexels.com/photo/blue-capsules-on-a-reflective-glass-surface-39731785/",
+        "avgColor": "#91B1BE"
+      }
+    },
+    {
+      "category": "MOBILITY",
+      "topic": "Movement breaks beat perfect posture for desk pain",
+      "headline": "Stop Chasing Perfect Posture. Move Instead.",
+      "body": "A 2026 study of 460 desk workers found that 83% had adjustable chairs but 65.9% still had lower back pain. The culprit isn't the chair—it's holding any single posture too long. In trials comparing movement breaks to continuous sitting, neck pain fell from 44% to 17%, and low back pain dropped from 33% to 7-9%. Poor sleep quality also predicted pain independent of posture. The research is clear: static sitting, not incorrect positioning, drives desk-related musculoskeletal pain.",
+      "takeaway": "Five minutes of movement every hour beats the most ergonomic chair money can buy.",
+      "source": "Medicine, 2026",
+      "sourceUrl": "https://journals.lww.com/md-journal",
+      "pexelsQuery": "office desk worker standing stretching movement",
+      "photo": {
+        "url": "https://images.pexels.com/photos/9077357/pexels-photo-9077357.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/9077357/pexels-photo-9077357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "cottonbro studio",
+        "photographerUrl": "https://www.pexels.com/@cottonbro",
+        "photoPageUrl": "https://www.pexels.com/photo/man-resting-his-legs-on-the-table-9077357/",
+        "avgColor": "#8F9095"
+      }
+    },
+    {
+      "category": "HEART HEALTH",
+      "topic": "Resistance training lowers heart disease risk in women",
+      "headline": "Two Hours of Lifting Per Week Cuts Women's Heart Attack Risk by 44%",
+      "body": "A large Harvard-led study of over 117,000 women tracked their strength training, aerobic activity, and heart disease outcomes over 15 years. Women who did two or more hours of resistance training weekly had a 20% lower risk of major cardiovascular disease and 44% lower risk of myocardial infarction compared with those who did none. Each additional hour per week of lifting added a 5% reduction in heart disease risk and 14% reduction in MI specifically. Benefits stacked when combined with aerobic exercise and low sedentary screen time.",
+      "takeaway": "Two strength sessions per week is a clinical-strength heart health move. Start now.",
+      "source": "Journal of the American College of Cardiology, June 2026",
+      "sourceUrl": "https://www.jacc.org/doi/10.1016/j.jacc.2026.04.036",
+      "pexelsQuery": "woman weights dumbbell strength training gym",
+      "product": {
+        "id": "str-002",
+        "name": "Bowflex SelectTech 552 Dumbbells",
+        "brand": "Bowflex",
+        "asin": "B0FRNG2N5H",
+        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$$$",
+        "keywords": [
+          "strength",
+          "weights",
+          "dumbbells",
+          "home gym",
+          "resistance training",
+          "muscle",
+          "lifting"
+        ],
+        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/16679756/pexels-photo-16679756.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/16679756/pexels-photo-16679756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Marga Ramos García",
+        "photographerUrl": "https://www.pexels.com/@marga-ramos-garcia-527581296",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-of-1-5kg-dumbbells-16679756/",
+        "avgColor": "#B56A67"
+      }
+    }
+  ],
+  "quote": {
+    "text": "Discipline equals freedom. Embrace the grind, and you'll find liberation in every challenge.",
+    "author": "Jocko Willink",
+    "context": "Former Navy SEAL commander and leadership author known for writings on discipline and mental toughness."
+  },
+  "workout": {
+    "id": "446e73a2-bb38-4226-ac66-237f814d0e9b",
+    "todayType": "RECOVERY",
+    "type": "RECOVERY",
+    "sport": "recovery",
+    "workoutType": "yoga",
+    "title": "Standing Sequence Flow: Balance & Hip Opener Integration",
+    "difficulty": "Beginner",
+    "duration": "40 min",
+    "equipment": [
+      "yoga_mat",
+      "yoga_block"
+    ],
+    "trainingZone": "z1",
+    "tags": [
+      "beginner_friendly",
+      "indoor",
+      "joint_friendly",
+      "low_impact",
+      "lower_body",
+      "mobility_focused",
+      "under_60_min"
+    ],
+    "tip": "Press your feet firmly into the mat during standing poses—this activates stabilizer muscles in the arch and ankle, improving proprioceptive feedback that transfers directly to running and trail stability.",
+    "warmup": "4 min: standing march in place (1 min), arm circles forward and back (8 each direction), standing quad stretch 20 sec each leg, 10 gentle hip circles",
+    "exercises": [
+      {
+        "name": "Tree Pose (Vrksasana) - Single-Leg Balance",
+        "sets": "2",
+        "reps": "10 breaths each side",
+        "notes": "Press foot into inner thigh, reach arms overhead or hands to chest. Build focus point (drishti) on eye level. Strengthens ankle stabilizers and proprioception—critical for trail running and preventing ankle injuries."
+      },
+      {
+        "name": "Warrior II (Virabhadrasana II) - Hip Engagement",
+        "sets": "3",
+        "reps": "10 breaths each side",
+        "notes": "Wide stance, front knee stacked over ankle, back foot 45°, arms extended at shoulder height. Square shoulders to side wall. Builds hip external rotator strength and glute engagement while maintaining ankle stability."
+      },
+      {
+        "name": "Extended Side Angle (Utthita Parsvakonasana) - Full-Body Integration",
+        "sets": "2",
+        "reps": "8 breaths each side",
+        "notes": "From Warrior II, extend torso over front thigh, forearm to thigh or hand to block, top arm reaches overhead. Opens hips, obliques, and shoulders; increases single-leg strength endurance for balance and coordination."
+      },
+      {
+        "name": "Low Lunge with Hip Flexor Release",
+        "sets": "2",
+        "reps": "10 breaths each side",
+        "notes": "Drop back knee to mat, front knee stacked over ankle, press hips forward gently. Hold then lean torso forward for deeper hip flexor stretch. Releases tightness from sitting and improves hip extension range of motion."
+      },
+      {
+        "name": "Half-Pigeon Pose (Eka Pada Rajakapotasana Prep) - Deep Hip Opener",
+        "sets": "2",
+        "reps": "12 breaths each side",
+        "notes": "Front shin parallel to mat (or angle toward hip), fold forward over front leg. Releases external hip rotators and piriformis. Use a block under hip if tight. Foundational mobility for runners and cyclists."
+      },
+      {
+        "name": "Seated Forward Fold with Spinal Flexion",
+        "sets": "1",
+        "reps": "15 breaths",
+        "notes": "Legs extended, fold forward from hips. Let head and neck relax. Stretches entire posterior chain—hamstrings, glutes, erector spinae. Activates parasympathetic nervous system to support fat-loss recovery goals."
+      },
+      {
+        "name": "Reclined Figure Four (Supine Pigeon) - Final Hip Release",
+        "sets": "2",
+        "reps": "12 breaths each side",
+        "notes": "Lie on back, one ankle across opposite thigh, pull knee toward chest. Gentler version of pigeon; ideal for deep external hip opener without excessive load on lower back."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "4 min: supine twist 30 sec each side, happy baby pose 30 sec, savasana (corpse pose) 2 min with focus on progressive muscle relaxation from toes to crown",
+    "description": "A 40-minute beginner yoga session combining standing poses with gentle hip and hamstring openers. This workout improves proprioception, ankle stability, and lower-body flexibility—essential for runners, cyclists, and anyone building a resilient body. The flow moves systematically from grounding poses to dynamic sequences."
+  },
+  "meal": {
+    "id": "e0e13450-d980-4510-823a-d46b38e4eaa4",
+    "title": "Cod & Potato Hash with Dill",
+    "description": "A hearty, carb-driven dinner that combines lean white fish with starchy potatoes for sustained energy storage before endurance events. The quick-digesting carbs refill glycogen while omega-3s support recovery.",
+    "meal_type": "dinner",
+    "macro_profile": "high_carb",
+    "difficulty": "easy",
+    "cuisine": "american",
+    "calories": 422,
+    "protein_g": 32,
+    "carbs_g": 41,
+    "fat_g": 15,
+    "fiber_g": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "ingredients": [
+      "150g cod fillet",
+      "200g diced potatoes",
+      "1 cup diced bell peppers",
+      "1 tbsp olive oil",
+      "1 tsp fresh dill",
+      "½ tsp salt",
+      "Lemon juice",
+      "Black pepper"
+    ],
+    "instructions": "1. Heat olive oil in a large skillet over medium-high heat.\n2. Add diced potatoes and cook for 8–10 minutes until starting to soften and brown.\n3. Add bell peppers and cook for 3 more minutes.\n4. Push vegetables to the side and add cod fillet; cook for 6–8 minutes until opaque.\n5. Break cod into chunks, mix with vegetables, and season with salt, pepper, dill, and lemon juice.\n6. Serve hot.",
+    "tip": "Prep the potatoes and peppers the night before and store in the fridge. This meal is glycogen-loading friendly—perfect the night before a long training run or race.",
+    "goal_affinity": [
+      "endurance",
+      "recovery"
+    ],
+    "image_url": ""
+  }
+}
