@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-28",
+  "dateLabel": "Monday, December 28, 2026",
+  "generatedAt": "2026-12-28T11:01:57.381Z",
+  "articles": [
+    {
+      "category": "LONGEVITY",
+      "topic": "Healthspan beats pure lifespan extension",
+      "headline": "Stop Chasing Years. Chase Functionality Instead.",
+      "body": "A new research perspective from geroscience experts argues that the real win isn't living longer—it's staying capable longer. The study examined whether pushing human lifespan beyond its ~120-year biological limit is even worth pursuing. The answer: not necessarily. Instead, researchers emphasize reducing frailty, maintaining physical and cognitive function, and ensuring those extra years are compatible with what actually makes life worth living. Quality of life beats quantity, every time.",
+      "takeaway": "Focus your health efforts on preserving strength, mobility, and mental sharpness rather than obsessing over total lifespan numbers.",
+      "source": "Aging (journal)",
+      "sourceUrl": "https://doi.org/10.18632/aging.206436",
+      "pexelsQuery": "older adults hiking outdoors active",
+      "photo": {
+        "url": "https://images.pexels.com/photos/7787429/pexels-photo-7787429.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7787429/pexels-photo-7787429.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Kampus Production",
+        "photographerUrl": "https://www.pexels.com/@kampus",
+        "photoPageUrl": "https://www.pexels.com/photo/a-man-and-woman-carrying-a-backpack-7787429/",
+        "avgColor": "#878684"
+      }
+    },
+    {
+      "category": "TRAINING",
+      "topic": "Caffeine timing and endurance performance",
+      "headline": "Your Caffeine Timing Window Is Narrower Than You Think",
+      "body": "New 2026 research confirms what matters most: not just that caffeine helps endurance, but when and how much you take. Peak blood caffeine concentration hits 45-60 minutes after ingestion, with performance effects lasting 3-5 hours. The optimal dose lands between 3-6 milligrams per kilogram of body weight. For an 80kg person, that's roughly 240-480mg—or two to four cups of brewed coffee. Strength and power? Caffeine helps less. Endurance work? That's where it shines.",
+      "takeaway": "Take your caffeine 45-60 minutes before endurance training or racing, using 3-6mg per kilogram of body weight for best results.",
+      "source": "Sports Performance Research 2026",
+      "sourceUrl": "https://roid.app/news/caffeine-exercise-performance-dosing-timing-2026",
+      "pexelsQuery": "coffee cup pre-workout preparation",
+      "photo": {
+        "url": "https://images.pexels.com/photos/39622358/pexels-photo-39622358.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/39622358/pexels-photo-39622358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "ZhiCheng Zhang",
+        "photographerUrl": "https://www.pexels.com/@zhicheng-zhang-312594413",
+        "photoPageUrl": "https://www.pexels.com/photo/traditional-turkish-coffee-being-poured-39622358/",
+        "avgColor": "#5E4A3F"
+      }
+    },
+    {
+      "category": "HEART HEALTH",
+      "topic": "Exercise reduces irregular heartbeat severity",
+      "headline": "One Year of Guided Exercise Cut Atrial Fibrillation in Half",
+      "body": "A major Norwegian trial tested whether structured exercise could actually treat irregular heartbeats. 295 inactive adults with atrial fibrillation were randomized to either a year of supervised exercise or standard care. The results were striking: the exercise group spent just 3.9% of the year in atrial fibrillation, compared to 7.1% in the standard care group—a 45% relative reduction. They also became measurably fitter and had fewer hospitalizations related to the condition. Exercise isn't just prevention; it's treatment.",
+      "takeaway": "If you have an irregular heartbeat, consistent guided exercise can meaningfully reduce symptom severity and hospitalizations.",
+      "source": "The BMJ (NEXAF trial)",
+      "sourceUrl": "https://sandiegopremiertraining.com/top-fitness-and-nutrition-studies-of-2026/",
+      "pexelsQuery": "person cycling outdoor exercise bike",
+      "photo": {
+        "url": "https://images.pexels.com/photos/32200977/pexels-photo-32200977.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/32200977/pexels-photo-32200977.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Karl  Byron",
+        "photographerUrl": "https://www.pexels.com/@karl-byron-568836130",
+        "photoPageUrl": "https://www.pexels.com/photo/cyclist-enjoying-a-ride-in-green-park-32200977/",
+        "avgColor": "#818960"
+      }
+    },
+    {
+      "category": "BRAIN HEALTH",
+      "topic": "Structured multidomain cognitive intervention",
+      "headline": "Structure Beats Individual Habits When It Comes to Brain Health",
+      "body": "A two-year trial across 11 Latin American countries tested whether combining exercise, diet, cognitive training, and heart health checks—with structured coaching—could prevent cognitive decline better than general health advice. It worked. Participants in the structured program showed greater annual improvement in global cognition, episodic memory, executive function, and processing speed. The takeaway isn't that any single habit is magic. It's that systems matter. Accountability, consistency, and integration across multiple health domains outperformed random healthy choices.",
+      "takeaway": "Build a system that integrates exercise, nutrition, cognitive training, and social connection. Structured consistency beats heroic individual efforts.",
+      "source": "Alzheimer's & Dementia (LatAm-FINGERS)",
+      "sourceUrl": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz71969_014381",
+      "pexelsQuery": "group fitness class people exercising together",
+      "photo": {
+        "url": "https://images.pexels.com/photos/6150627/pexels-photo-6150627.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/6150627/pexels-photo-6150627.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "AirFit",
+        "photographerUrl": "https://www.pexels.com/@airfit",
+        "photoPageUrl": "https://www.pexels.com/photo/people-jogging-in-place-6150627/",
+        "avgColor": "#79736C"
+      }
+    }
+  ],
+  "quote": {
+    "text": "What you are thinking, what shape your mind is in, is what makes the biggest difference of all.",
+    "author": "Willie Mays",
+    "context": "Baseball legend with 660 career home runs, emphasizing that cognitive state determines performance outcomes more than physical conditioning alone."
+  },
+  "workout": {
+    "id": "53ee7f2f-fc15-4c8e-986a-b9c39f640b1d",
+    "todayType": "PUSH",
+    "type": "STRENGTH",
+    "sport": "strength",
+    "workoutType": "push",
+    "title": "Bench Press Strength Block: Max-Effort Horizontal Pressing",
+    "difficulty": "Intermediate",
+    "duration": "50 min",
+    "equipment": [
+      "barbell",
+      "bench",
+      "squat rack",
+      "weight plates"
+    ],
+    "trainingZone": "z4",
+    "tags": [
+      "barbell_required",
+      "gym_required",
+      "muscle_gain"
+    ],
+    "tip": "Before every heavy bench set, retract and depress your shoulder blades into the bench, plant your feet firmly on the floor, and take your grip — only then unrack. This setup should feel identical every single time.",
+    "warmup": "8 min: 10 arm circles forward and back; 10 band pull-aparts; 10 scapular push-ups; 10 dumbbell chest press with light weight (3-sec descent); 1 set × 8 reps barbell bench at 40% 1RM; 1 set × 5 reps at 60% 1RM; 1 set × 2 reps at 72% 1RM — 90 sec rest between buildup sets",
+    "exercises": [
+      {
+        "name": "Barbell Bench Press",
+        "sets": "5",
+        "reps": "3–5 @ 82–85% 1RM",
+        "notes": "Touch bar lightly to chest — no bounce. Control the descent for 2 seconds, then press with maximal intent. Drive your feet through the floor and create full-body tension on every rep. Sets 1–2 aim for 5 reps; sets 3–5 hold 3 reps if bar speed drops. Rest 3–4 min between sets — full recovery is mandatory at these loads."
+      },
+      {
+        "name": "Close-Grip Bench Press",
+        "sets": "3",
+        "reps": "8 @ RPE 7–8",
+        "notes": "Grip approximately 16–18 inches apart (just inside shoulder-width). This is a tricep-dominant movement — keep elbows tucked at roughly 45 degrees and feel the triceps fully extend at the top. Load should be approximately 65–70% of your bench press 1RM. Rest 90 sec between sets."
+      },
+      {
+        "name": "Dumbbell Lateral Raise",
+        "sets": "3",
+        "reps": "12–15 @ RPE 6",
+        "notes": "Light weight, slow tempo. Lead with your elbows, not your wrists. Stop at shoulder height. This is a shoulder health accessory — not a strength movement. Keep it controlled and avoid shrugging."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "7 min: 60-sec doorway or band chest stretch each side; 60-sec cross-body shoulder stretch each side; 60-sec overhead tricep stretch each arm; 60-sec neck side-tilt hold each side; 30-sec thoracic extension over foam roller",
+    "description": "This push session centers on the barbell bench press at 82–85% 1RM for 5 sets of 3–5 reps, targeting maximal horizontal pressing strength and pectoral, deltoid, and tricep neural recruitment. Close-grip bench follows as a targeted accessory to build lockout strength and tricep hypertrophy, reinforcing the sticking point of the primary lift. This structure is designed for intermediate lifters in a dedicated strength phase."
+  },
+  "meal": {
+    "id": "eab4d4fd-d1c1-4adb-9327-cde89cbbf4e3",
+    "title": "Risotto ai Funghi with Roasted Chicken Thigh & Garlic Greens",
+    "description": "Creamy arborio rice with sautéed mushrooms paired with juicy roasted chicken thigh—a sophisticated endurance dinner that delivers quick-absorbing carbs from risotto, lean protein, and B vitamins for sustained energy and recovery.",
+    "meal_type": "dinner",
+    "macro_profile": "high_carb",
+    "difficulty": "hard",
+    "cuisine": "italian",
+    "calories": 664,
+    "protein_g": 28,
+    "carbs_g": 66,
+    "fat_g": 29,
+    "fiber_g": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "ingredients": [
+      "150g chicken thigh, skin-on",
+      "0.75 cup arborio rice",
+      "4 oz mixed mushrooms, sliced",
+      "2 cups low-sodium chicken stock, warmed",
+      "0.5 small onion, finely diced",
+      "2 cloves garlic, minced",
+      "2 oz fresh spinach",
+      "1 tbsp olive oil",
+      "1 tbsp butter",
+      "0.25 cup dry white wine",
+      "1 oz Parmigiano-Reggiano, grated",
+      "Salt and pepper to taste",
+      "Fresh thyme for garnish"
+    ],
+    "instructions": "1. Preheat oven to 425°F. Season chicken thigh with salt, pepper, and thyme. Place skin-side up on a sheet pan and roast for 25–30 minutes until skin is crispy and internal temp reaches 165°F. Rest 5 minutes.\n2. While chicken roasts, heat 1 tbsp olive oil in a large, heavy-bottomed pan over medium-high heat. Sauté mushrooms until golden, about 5 minutes. Remove and set aside.\n3. In the same pan, add butter and remaining oil. Sauté diced onion until translucent, about 3 minutes. Add garlic and cook 1 minute.\n4. Add arborio rice and stir constantly for 2 minutes—you'll hear it click against the pan. This is essential.\n5. Deglaze with white wine, stirring until absorbed, about 1 minute.\n6. Add warm stock one ladle (about 0.75 cup) at a time, stirring frequently. Wait until liquid is mostly absorbed before adding the next ladle. This takes about 18–20 minutes total. Rice should be creamy and tender but still have a slight firmness in the center.\n7. Fold in mushrooms, spinach, and Parmigiano-Reggiano. Cook 1 minute until spinach wilts. Taste and adjust salt/pepper.\n8. Serve risotto with chicken thigh on top, drizzle of any pan juices, and fresh thyme.",
+    "tip": "Keep your stock warm in a separate pot—cold stock stops the cooking process and breaks the creamy emulsion. If risotto seems dry at the end, add a splash of warm water or stock, not cold liquid. Chicken thigh is superior to breast for athletes: it's more forgiving and delivers more iron and B vitamins.",
+    "goal_affinity": [
+      "endurance",
+      "marathon",
+      "recovery",
+      "general_fitness"
+    ],
+    "image_url": ""
+  }
+}
