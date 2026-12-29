@@ -1,227 +1,144 @@
 {
   "date": "2026-12-29",
   "dateLabel": "Tuesday, December 29, 2026",
-  "generatedAt": "2026-12-29T17:47:47.703Z",
+  "generatedAt": "2026-12-29T23:19:50.664Z",
   "articles": [
     {
-      "category": "SUPPLEMENTS",
-      "topic": "Creatine builds lean tissue without exercise",
-      "headline": "Creatine Gains Lean Tissue and Strength—Even Without Workouts",
-      "body": "Adults aged 45 to 65 who took 10 grams of creatine daily for 12 weeks gained about 2.4 pounds of lean tissue and improved their strength, all without changing their exercise habits. When combined with training and calorie reduction, participants gained nearly three pounds of lean tissue while shedding more body fat than the placebo group. The study published in the Journal of the International Society of Sports Nutrition confirms creatine works to preserve and build muscle tissue during your midlife years, particularly when you need it most.",
-      "takeaway": "If you're over 45 and strength training, creatine supplementation can amplify your lean tissue gains and help you hold onto muscle when you're cutting calories.",
-      "source": "Journal of the International Society of Sports Nutrition via aSweatLife",
-      "sourceUrl": "https://asweatlife.com/2026/12/creatine-without-exercise-study/",
-      "pexelsQuery": "creatine powder scoop supplements",
-      "product": {
-        "id": "sup-001",
-        "name": "Thorne Creatine Monohydrate",
-        "brand": "Thorne",
-        "asin": "B0013OQGO6",
-        "url": "https://www.amazon.com/dp/B0013OQGO6?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "creatine",
-          "strength",
-          "muscle",
-          "performance",
-          "supplement",
-          "brain",
-          "cognitive",
-          "aging",
-          "endurance"
-        ],
-        "blurb": "The most researched supplement in history. Works for strength, brain health, and endurance."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/12625114/pexels-photo-12625114.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/12625114/pexels-photo-12625114.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Towfiqu barbhuiya",
-        "photographerUrl": "https://www.pexels.com/@towfiqu-barbhuiya-3440682",
-        "photoPageUrl": "https://www.pexels.com/photo/photo-of-a-white-powder-and-a-scoop-lying-on-the-blue-background-12625114/",
-        "avgColor": "#8FBBC4"
-      }
-    },
-    {
-      "category": "SLEEP",
-      "topic": "Cannabis use worsens sleep quality",
-      "headline": "Cannabis Doesn't Help Sleep—It Quietly Destroys It",
-      "body": "A decades-long study tracking 1,266 adults from their 20s into middle age found that both lifetime and recent cannabis use were linked to worse objectively measured sleep, with more fragmentation and lower efficiency. The surprising part: users didn't notice the decline. Wearable devices detected the sleep disruption that people themselves couldn't perceive. This contradicts the common belief that marijuana helps with sleep, suggesting cannabis may actually undermine your rest without you realizing it's happening.",
-      "takeaway": "If you're using cannabis as a sleep aid, the science suggests it's backfiring. Your sleep quality is likely worse than it feels.",
-      "source": "ScienceDaily / Northwestern Medicine study",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-      "pexelsQuery": "sleep disruption insomnia bed night",
-      "product": {
-        "id": "slp-002",
-        "name": "Manta Sleep Mask",
-        "brand": "Manta",
-        "asin": "B07PRG2CQY",
-        "url": "https://www.amazon.com/dp/B07PRG2CQY?tag=chrisolson04-20",
-        "category": "sleep",
-        "price_range": "$",
-        "keywords": [
-          "sleep",
-          "light blocking",
-          "blackout",
-          "travel",
-          "sleep quality",
-          "melatonin",
-          "recovery"
-        ],
-        "blurb": "Total darkness is one of the highest-leverage sleep improvements you can make."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/6951509/pexels-photo-6951509.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/6951509/pexels-photo-6951509.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "cottonbro studio",
-        "photographerUrl": "https://www.pexels.com/@cottonbro",
-        "photoPageUrl": "https://www.pexels.com/photo/photo-of-a-woman-sitting-on-the-bed-while-covered-by-a-white-blanket-6951509/",
-        "avgColor": "#241E16"
-      }
-    },
-    {
       "category": "LONGEVITY",
-      "topic": "Vitamin D levels affect sleep duration in aging",
-      "headline": "Low Vitamin D Costs You 20+ Minutes of Sleep Every Night",
-      "body": "Adults with low vitamin D levels slept roughly 23 minutes less per night than those with adequate levels, according to a Johns Hopkins study of 460 older adults. Those with higher vitamin D tended to wake less frequently during the night. The connection appeared strongest in Black participants, who commonly have both vitamin D deficiency and sleep disturbances. While this doesn't prove vitamin D supplementation will fix sleep, it suggests maintaining adequate levels matters as you age and sleep becomes harder to come by.",
-      "takeaway": "If you're over 50 and struggling with sleep, checking your vitamin D level is worth a conversation with your doctor. Even modest deficiency correlates with noticeably shorter sleep.",
-      "source": "Johns Hopkins Bloomberg School of Public Health",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
-      "pexelsQuery": "vitamin D supplement sunlight healthy aging",
-      "product": {
-        "id": "sup-003",
-        "name": "Thorne Vitamin D3/K2",
-        "brand": "Thorne",
-        "asin": "B0797N3F9T",
-        "url": "https://www.amazon.com/dp/B0797N3F9T?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
-        "keywords": [
-          "vitamin d",
-          "bone health",
-          "immune system",
-          "supplement",
-          "deficiency",
-          "longevity",
-          "sun",
-          "endurance"
-        ],
-        "blurb": "Most adults are deficient. D3 with K2 is the combination that actually works."
-      },
+      "topic": "Healthspan over lifespan extension",
+      "headline": "What Actually Matters: Why Living Longer Means Nothing Without Living Better",
+      "body": "New research challenges the obsession with maximum lifespan. A December 2026 paper in Aging argues that adding years without quality is a hollow victory. Instead of chasing 120 years, the focus should shift to healthspan: decades free from chronic disease and functional decline. The research emphasizes maintaining strength, mobility, mental sharpness, and social connection. So stop obsessing over longevity hacks and start asking the real question: Are these years worth living? Build a life that feels good at 70, 80, and 90. That's the win.",
+      "takeaway": "Focus on the years you live well, not just the total number of years. Quality trumps quantity every time.",
+      "source": "Aging-US (Impact Journals LLC)",
+      "sourceUrl": "https://www.aging-us.com/article/206436/text",
+      "pexelsQuery": "older adults hiking outdoors active",
       "photo": {
-        "url": "https://images.pexels.com/photos/1458713/pexels-photo-1458713.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/1458713/pexels-photo-1458713.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Erik Jermaniš",
-        "photographerUrl": "https://www.pexels.com/@erikjermanis",
-        "photoPageUrl": "https://www.pexels.com/photo/grass-near-trees-1458713/",
-        "avgColor": "#484643"
+        "url": "https://images.pexels.com/photos/7787429/pexels-photo-7787429.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/7787429/pexels-photo-7787429.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Kampus Production",
+        "photographerUrl": "https://www.pexels.com/@kampus",
+        "photoPageUrl": "https://www.pexels.com/photo/a-man-and-woman-carrying-a-backpack-7787429/",
+        "avgColor": "#878684"
       }
     },
     {
-      "category": "GUT HEALTH",
-      "topic": "Stool test detects colorectal cancer via bacteria",
-      "headline": "A Stool Sample Detects Colorectal Cancer Better Than You'd Expect",
-      "body": "Researchers at the University of Geneva used machine learning to analyze gut bacteria at unprecedented detail, then trained a model that detected 90% of colorectal cancer cases using just a stool sample. That's nearly as accurate as colonoscopy's 94% detection rate and better than all current non-invasive screening methods. The breakthrough shows that bacteria behave differently at the subspecies level—some drive cancer risk, others don't. A clinical trial is underway to determine which cancer stages the method can catch.",
-      "takeaway": "Within a few years, a simple stool test may become a primary screening tool for colorectal cancer, making earlier detection accessible and far less invasive.",
-      "source": "ScienceDaily / University of Geneva",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "pexelsQuery": "laboratory test microscope analysis health screening",
-      "product": {
-        "id": "body-002",
-        "name": "Greater Goods Digital Food Scale",
-        "brand": "Greater Goods",
-        "asin": "B09QFWXSD8",
-        "url": "https://www.amazon.com/dp/B09QFWXSD8?tag=chrisolson04-20",
-        "category": "kitchen",
-        "price_range": "$",
-        "keywords": [
-          "nutrition",
-          "calories",
-          "macros",
-          "meal prep",
-          "food tracking",
-          "portion",
-          "weight loss",
-          "protein"
-        ],
-        "blurb": "Measure your food for two weeks and you will understand your body better than any diet book."
-      },
+      "category": "HYDRATION",
+      "topic": "Electrolytes recover better than water",
+      "headline": "After Hard Training, Plain Water Leaves You 50% Dehydrated",
+      "body": "A December 2026 meta-analysis of 358 exercise-dehydrated adults reveals a hard truth: water alone doesn't cut it. Three hours after drinking plain water, participants retained only about 48 percent of it. Add sodium, and that retention jumps dramatically. Moderate-sodium drinks were retained 8-13 percent more than water. High-sodium drinks? 17-31 percent more. This matters for anyone doing hard work in heat or pushing long sessions. Your sweat isn't just water; it's water plus electrolytes. Replace both or you're leaving recovery on the table. The takeaway is blunt: if you're only drinking water during or after hard efforts, you're half-failing at hydration.",
+      "takeaway": "Sodium matters more than you think. After hard training, electrolyte-rich drinks keep you hydrated significantly better than water alone.",
+      "source": "Dr. Lewis Nutrition (citing Rezaei et al., 2026)",
+      "sourceUrl": "https://drlewisnutrition.com/blogs/news/do-you-need-electrolytes-who-benefits-and-who-does-not",
+      "pexelsQuery": "sports drink electrolyte powder hydration",
       "photo": {
-        "url": "https://images.pexels.com/photos/8442097/pexels-photo-8442097.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/8442097/pexels-photo-8442097.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Pavel Danilyuk",
-        "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-in-white-protective-suit-wearing-white-face-mask-looking-through-the-microscope-8442097/",
-        "avgColor": "#B5BDC0"
+        "url": "https://images.pexels.com/photos/2470021/pexels-photo-2470021.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/2470021/pexels-photo-2470021.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "RUN 4 FFWPU",
+        "photographerUrl": "https://www.pexels.com/@runffwpu",
+        "photoPageUrl": "https://www.pexels.com/photo/man-drinking-water-2470021/",
+        "avgColor": "#9B8984"
+      }
+    },
+    {
+      "category": "STRESS",
+      "topic": "Mindfulness cuts cortisol measurably",
+      "headline": "Mindfulness Actually Works: 2026 Meta-Analysis Proves It Cuts Stress Hormones",
+      "body": "Stop hearing mindfulness as woo. A 2026 meta-analysis of 39 studies involving over 2,000 participants found that structured mindfulness-based stress reduction (MBSR) produces measurable drops in cortisol, your body's main stress hormone. The effect was statistically significant, especially in randomized controlled trials. MBSR beat inactive control conditions and held its own against active comparisons. This isn't about feeling zen; it's about biology. Cortisol controls metabolism, immunity, sleep, memory, and mood regulation. Lower cortisol from practice doesn't just feel better—it shifts your nervous system. Twenty minutes a day of real mindfulness practice can reset your stress dial.",
+      "takeaway": "Mindfulness-based stress reduction cuts cortisol measurably. The science is solid. Regular practice works.",
+      "source": "Health Psychology (Johnson et al., 2026)",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42691284/",
+      "pexelsQuery": "meditation mindfulness practice calm person",
+      "photo": {
+        "url": "https://images.pexels.com/photos/31124901/pexels-photo-31124901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/31124901/pexels-photo-31124901.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Nimit N",
+        "photographerUrl": "https://www.pexels.com/@nimitclix",
+        "photoPageUrl": "https://www.pexels.com/photo/youth-meditating-outdoors-with-headphones-31124901/",
+        "avgColor": "#B1B4BB"
+      }
+    },
+    {
+      "category": "COLD THERAPY",
+      "topic": "Ice baths: When they help and when they don't",
+      "headline": "Ice Baths Work for One Thing—And Fail at Everything Else",
+      "body": "November 2026 research cuts through the ice-bath hype. Cold-water immersion does reduce muscle soreness for up to four days after hard work. But here's what it doesn't do: improve muscle strength recovery, boost endurance performance long-term, or enhance muscle growth. In fact, for bodybuilders chasing size, ice baths backfire—they blunt the muscle-building signal. Heat treatments—hot water, saunas—actually triggered better muscle repair markers. The sweet spot for ice: immerse in 50-59°F water for 10-15 minutes when recovery time is limited (tournaments, back-to-back sessions). Use it for soreness relief, not for performance gains. And if you're trying to build muscle or power, ice is the wrong tool entirely.",
+      "takeaway": "Ice baths reduce soreness but don't speed strength recovery. Heat works better for actual muscle repair. Use ice for comfort, not performance.",
+      "source": "Sports Medicine - Open (Berjisian et al., 2026)",
+      "sourceUrl": "https://medicalxpress.com/news/2026-11-cold-hard-facts-ice.html",
+      "pexelsQuery": "ice bath cold water recovery athlete",
+      "photo": {
+        "url": "https://images.pexels.com/photos/19695727/pexels-photo-19695727.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/19695727/pexels-photo-19695727.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Jonathan Borba",
+        "photographerUrl": "https://www.pexels.com/@jonathanborba",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-sitting-in-a-bath-19695727/",
+        "avgColor": "#39362F"
       }
     }
   ],
   "quote": {
-    "text": "Exercise might be the most important longevity drug that we have for extending the quality and perhaps quantity of our years of life.",
-    "author": "Dr. Peter Attia",
-    "context": "Medical doctor, longevity researcher, and author of Outlive"
+    "text": "I really think a champion is defined not by their wins but by how they can recover when they fall.",
+    "author": "Serena Williams",
+    "context": "Tennis legend and one of the greatest athletes of all time, emphasizing resilience over perfection."
   },
   "workout": {
-    "id": "8e803b3a-eccc-4ea1-9bb3-e7ba0983e265",
+    "id": "b1c69610-9dd3-4066-9236-99e806192c61",
     "todayType": "RUN",
     "type": "RUN",
     "sport": "run",
-    "workoutType": "easy",
-    "title": "Fartlek Flow: 45-Minute Unstructured Aerobic Play Run",
+    "workoutType": "intervals",
+    "title": "5K Pace Track Ladder: 400m Repeat Pyramid",
     "difficulty": "Intermediate",
-    "duration": "45 min",
+    "duration": "40 min",
     "equipment": [],
-    "trainingZone": "z2",
+    "trainingZone": "z4",
     "tags": [
       "cardio",
-      "low_impact",
+      "lactate_work",
       "no_equipment",
-      "outdoor"
+      "outdoor",
+      "race_prep",
+      "under_60_min"
     ],
-    "tip": "Use landmarks (mailbox, tree, lamppost) to define your pick-ups rather than time—fartlek means \"speed play\" in Swedish, so it should feel spontaneous, not regimented. Keep pick-ups at 7–8/10 effort (not maximal), lasting 30–90 seconds. The recovery jog between them should return you fully to Z2 breathing before the next surge.",
-    "warmup": "5 min easy jog + 8 × 20 sec strides at 85% effort (not sprints), 2 min easy walking between each",
+    "tip": "Aim for even splits on each 400m repeat—don't chase the first one. Your quads will feel the fatigue on repeats 4–6; use shorter, quicker strides to maintain cadence rather than grinding with long strides.",
+    "warmup": "8 min: 2 min easy jog, 6×100m stride-outs with 50m walk recovery between each",
     "exercises": [
       {
-        "name": "Fartlek Pick-Ups in Zone 2 Base",
-        "sets": "1",
-        "reps": "45 min total (approx. 6–8 pick-ups of 30–90 sec at 7–8/10 effort interspersed with easy Z2 running)",
-        "notes": "Start with 3–4 min easy Z2 jog, then insert natural pick-ups: a 60 sec surge to the next corner, 90 sec faster to a visible landmark, etc. Between each pick-up, return to comfortable Z2 pace (conversational) for 2–3 min recovery. The overall session stays aerobic because the surges are moderate and recovery periods are long. This develops speed endurance without the fatigue of threshold work."
+        "name": "6×400m @ 5K Pace",
+        "sets": "6",
+        "reps": "1",
+        "notes": "Run each 400m at your 5K goal pace (e.g., if 5K goal is 20 min, that's ~6:25/km or 10:20/mile = ~90 sec per 400m). Focus on controlled acceleration in the first 100m, hold steady in the middle, kick slightly in the final 100m."
+      },
+      {
+        "name": "90-Second Recovery Jog",
+        "sets": "5",
+        "reps": "1",
+        "notes": "Between each 400m repeat, jog at conversational pace (about 65–70% max heart rate). This active recovery clears lactate and keeps your heart rate elevated for the next effort."
       }
     ],
     "exerciseText": "",
-    "cooldown": "4 min easy walking + deep lunge stretch 45 sec each side, torso twist (hands behind head) 30 sec each side, standing calf stretch 30 sec each leg",
-    "description": "A playful Zone 2 run punctuated by natural pick-ups—short surges at perceived effort (not all-out sprints) woven into easy running. This is the antidote to rigid training schedules: intermediate athletes get aerobic base work *and* light central nervous system stimulation without the structure of a true interval session. Perfect for recovery weeks or as a mental refresh during monotonous build phases."
+    "cooldown": "4 min: easy jog at conversational pace, followed by 3 min of standing quad stretch (30 sec each leg), hamstring fold (60 sec), and calf stretch against a wall (30 sec each side)",
+    "description": "A classic pyramid structure that builds speed sustainability at 5K race pace. Athletes run 400m repeats at progressively harder efforts (6×400m with 90-second recovery jogs), teaching the body to maintain turnover under fatigue. Perfect for 5K and 10K runners who need to sharpen leg speed before race season."
   },
   "meal": {
-    "id": "f505b8c4-3c56-4de9-86c6-edb6f0cc96c2",
-    "title": "Pork Tenderloin & Sweet Potato Toast",
-    "description": "A carb-forward lunch combining lean pork with roasted sweet potato for glycogen replenishment after endurance training. The natural sweetness and quick-digesting carbs make this ideal for recovery-focused eating.",
+    "id": "efb9898b-7a32-4c52-a799-a93409bcfc41",
+    "title": "Seared Tuna and Edamame Rice Bowl",
+    "description": "Canned solid albacore works just as well as fresh for this bowl on a busy weekday. Keep a few cans in your pantry and this goes from zero to done in under ten minutes.",
     "meal_type": "lunch",
-    "macro_profile": "high_carb",
-    "difficulty": "medium",
-    "cuisine": "american",
-    "calories": 408,
-    "protein_g": 29,
-    "carbs_g": 31,
-    "fat_g": 19,
-    "fiber_g": 4,
-    "prep_minutes": 8,
-    "cook_minutes": 18,
-    "ingredients": [
-      "120g pork tenderloin, sliced thin",
-      "1 large sweet potato",
-      "1 tbsp olive oil",
-      "½ tsp smoked paprika",
-      "¼ tsp garlic powder",
-      "Salt and pepper",
-      "Fresh cilantro"
-    ],
-    "instructions": "1. Slice sweet potato lengthwise into ¼-inch thick planks.\n2. Brush both sides lightly with half the olive oil and roast at 425°F for 12–14 minutes until tender and slightly crispy at edges.\n3. Meanwhile, season pork slices with paprika, garlic powder, salt, and pepper.\n4. Heat remaining olive oil in a skillet over medium-high heat.\n5. Cook pork for 3–4 minutes per side until cooked through.\n6. Arrange sweet potato planks on a plate, top with pork, and garnish with cilantro.\n7. Serve warm.",
-    "tip": "Meal prep by cooking both components on Sunday and eating cold or reheated. Pork is leaner than beef and digests quickly, making this perfect for endurance athletes who need to refill glycogen without excess fat.",
-    "goal_affinity": [
-      "endurance",
-      "recovery"
-    ],
+    "macro_profile": "high_protein",
+    "difficulty": "easy",
+    "cuisine": "",
+    "calories": 520,
+    "protein_g": 46,
+    "carbs_g": 42,
+    "fat_g": 14,
+    "fiber_g": 0,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "ingredients": [],
+    "instructions": "Ingredients:\n2 sushi-grade or canned solid albacore tuna steaks (6 oz total) OR 2 cans solid white albacore tuna in water, drained\n1 cup cooked brown rice or jasmine rice\n1/2 cup shelled edamame (frozen and thawed)\n1/4 cucumber, thinly sliced\n1/4 avocado, sliced\n2 tbsp low-sodium soy sauce or tamari\n1 tsp sesame oil\n1 tsp rice vinegar\n1/2 tsp grated ginger (fresh or jarred)\n1 tsp sesame seeds\nOptional: red pepper flakes, sliced green onion\n\nInstructions:\n1. If using fresh tuna: pat dry and season lightly with salt. Heat a dry skillet over high heat, sear tuna 60 to 90 seconds per side until just opaque on the outside. Slice. If using canned tuna: drain well and flake. 2. Whisk together soy sauce, sesame oil, rice vinegar, and ginger in a small bowl to make the dressing. 3. Build the bowl: rice on the bottom, then tuna, edamame, cucumber, and avocado arranged on top. 4. Drizzle dressing over everything, finish with sesame seeds and optional toppings.",
+    "tip": "",
+    "goal_affinity": [],
     "image_url": ""
   }
 }
