@@ -1,192 +1,186 @@
 {
   "date": "2026-12-29",
   "dateLabel": "Tuesday, December 29, 2026",
-  "generatedAt": "2026-12-29T11:01:51.780Z",
+  "generatedAt": "2026-12-29T13:48:34.758Z",
   "articles": [
     {
       "category": "LONGEVITY",
-      "topic": "Aging mindset impacts cognitive and physical gains",
-      "headline": "What You Believe About Aging Actually Changes How You Age",
-      "body": "A Yale study tracking nearly 4,000 adults over three years found that 45% of those 65 and older improved in at least one area of health—32% improved cognition, 28% improved physically. Here's what matters: people with more positive attitudes about aging were significantly more likely to show these gains. Decline isn't automatic. It's not biology alone. Your beliefs about whether you can still improve appear to shape whether you actually do.",
-      "takeaway": "Start upgrading your internal narrative about aging. Mindset is not woo. It's linked to measurable changes in brain and body function.",
-      "source": "Yale School of Public Health, Geriatrics",
-      "sourceUrl": "https://www.success.com/longevity-research-2026-new-findings",
-      "pexelsQuery": "older adults exercising strength training",
+      "topic": "Strength training sweet spot for lifespan",
+      "headline": "90 Minutes of Weights Per Week Cuts Death Risk by 13%",
+      "body": "A 30-year Harvard study tracking nearly 150,000 people found the longevity sweet spot: 90-120 minutes of weekly strength training. This dose was linked to 13% lower all-cause mortality, 19% lower cardiovascular death risk, and 27% lower neurological disease death risk. The benefits plateaued after two hours per week. Add aerobic training to the mix and mortality risk dropped by about 45%. The takeaway: consistency and reasonable volume beat extreme training volume when it comes to living longer.",
+      "takeaway": "Two short strength sessions weekly—about 45-60 minutes each—delivers the biggest longevity return. More is fine, but won't add extra years.",
+      "source": "British Journal of Sports Medicine / Harvard School of Public Health",
+      "sourceUrl": "https://www.washingtonpost.com/wellness/2026/06/16/this-exercise-sweet-spot-is-linked-greater-longevity/",
+      "pexelsQuery": "woman lifting weights gym strength training",
+      "product": {
+        "id": "str-002",
+        "name": "Bowflex SelectTech 552 Dumbbells",
+        "brand": "Bowflex",
+        "asin": "B0FRNG2N5H",
+        "url": "https://www.amazon.com/dp/B0FRNG2N5H?tag=chrisolson04-20",
+        "category": "strength",
+        "price_range": "$$$",
+        "keywords": [
+          "strength",
+          "weights",
+          "dumbbells",
+          "home gym",
+          "resistance training",
+          "muscle",
+          "lifting"
+        ],
+        "blurb": "Replace 15 sets of dumbbells. The best space-saving home gym investment."
+      },
       "photo": {
-        "url": "https://images.pexels.com/photos/6922173/pexels-photo-6922173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/6922173/pexels-photo-6922173.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Kampus Production",
-        "photographerUrl": "https://www.pexels.com/@kampus",
-        "photoPageUrl": "https://www.pexels.com/photo/elderly-man-in-red-long-sleeve-shirt-lifting-dumbbells-6922173/",
-        "avgColor": "#5C3C35"
-      }
-    },
-    {
-      "category": "SLEEP",
-      "topic": "Sleep regularity predicts heart health better than duration",
-      "headline": "Consistency Beats Hours: What Your Sleep Pattern Really Says About Your Heart",
-      "body": "New research in PNAS found that short sleep, irregular sleep, and low sleep efficiency (time spent awake in bed) all linked with higher cardiometabolic risk. The surprise: consistency mattered more than the absolute number of hours. Workers with the most erratic bedtimes had twice the risk of major cardiovascular events compared to those with stable sleep schedules. If you can't get eight hours, get the same seven every night. Your heart's tracking it.",
-      "takeaway": "Build a fixed sleep schedule before you worry about sleep duration. Cardiovascular outcomes depend on predictability.",
-      "source": "PNAS, Sleep Research 2026",
-      "sourceUrl": "https://delvia.health/blog/how-much-sleep-do-i-need",
-      "pexelsQuery": "person sleeping in bed alarm clock",
-      "photo": {
-        "url": "https://images.pexels.com/photos/7622509/pexels-photo-7622509.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/7622509/pexels-photo-7622509.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Miriam Alonso",
-        "photographerUrl": "https://www.pexels.com/@miriam-alonso",
-        "photoPageUrl": "https://www.pexels.com/photo/sleepy-woman-waking-up-on-bed-in-morning-7622509/",
-        "avgColor": "#B7BABB"
+        "url": "https://images.pexels.com/photos/13219986/pexels-photo-13219986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/13219986/pexels-photo-13219986.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Jordan Bergendahl",
+        "photographerUrl": "https://www.pexels.com/@jordan-bergendahl-2628960",
+        "photoPageUrl": "https://www.pexels.com/photo/a-woman-lifting-barbell-13219986/",
+        "avgColor": "#070A11"
       }
     },
     {
       "category": "RECOVERY",
-      "topic": "Heat therapy beats cold for muscle regeneration after injury",
-      "headline": "Heat, Not Ice: Why Hot Water Actually Heals Faster After Muscle Damage",
-      "body": "New research examined thermal therapy after simulated muscle injury. Cold water immersion didn't reduce muscle pain or accelerate recovery. Hot water immersion, by contrast, improved muscle regeneration and reduced injury area. The mechanism: heat therapy boosts blood flow and protein synthesis in damaged muscle tissue. This flips conventional wisdom for anyone who's defaulted to ice. When you have a large muscle injury, heat works better. The old playbook needs updating.",
-      "takeaway": "Save ice for inflammation and pain. For muscle regeneration after hard training or injury, heat is your recovery tool.",
-      "source": "Journal of Physiology, Muscle Regeneration Research 2025-2026",
-      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12666504/",
-      "pexelsQuery": "hot water bath spa therapy",
+      "topic": "Paralysis reversal with electrical stimulation",
+      "headline": "Spinal Implant Restores Leg Movement in All 47 Paralyzed Patients",
+      "body": "In the largest study of its kind, researchers reported that targeted electrical stimulation through surgically implanted electrodes enabled all 47 patients with complete spinal cord injury to voluntarily move their legs. The stimulation didn't directly trigger movement—instead, it helped the brain reconnect with dormant but intact spinal circuits. Remarkably, results appeared immediately without any training. One case study showed similar results using non-invasive skin electrodes. This challenges decades of assumptions about paralysis being irreversible.",
+      "takeaway": "Even severe, years-old spinal cord injuries may retain untapped neural pathways. The brain's resilience is greater than previously thought.",
+      "source": "Proceedings of the National Academy of Sciences",
+      "sourceUrl": "https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html",
+      "pexelsQuery": "person in wheelchair legs recovery therapy",
       "photo": {
-        "url": "https://images.pexels.com/photos/19695967/pexels-photo-19695967.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/19695967/pexels-photo-19695967.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Jonathan Borba",
-        "photographerUrl": "https://www.pexels.com/@jonathanborba",
-        "photoPageUrl": "https://www.pexels.com/photo/feet-in-a-bowl-of-water-19695967/",
-        "avgColor": "#4A362B"
+        "url": "https://images.pexels.com/photos/8346699/pexels-photo-8346699.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8346699/pexels-photo-8346699.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Kampus Production",
+        "photographerUrl": "https://www.pexels.com/@kampus",
+        "photoPageUrl": "https://www.pexels.com/photo/a-man-with-prosthetic-leg-sitting-on-the-ground-8346699/",
+        "avgColor": "#9C8E8B"
       }
     },
     {
-      "category": "STRESS",
-      "topic": "Social connection buffers stress and anxiety in busy adults",
-      "headline": "Your Relationships Are Stress Medicine. Here's How",
-      "body": "A December 2026 study found that perceived social support directly reduced anxiety and weakened the stress-anxiety link. When stress was high but social support was strong, anxiety stayed lower. Rumination (brooding overthinking) was the common pathway that made stress worse. The fix: investment in close friendships. College students with more close friends experienced fewer negative emotions and greater resilience to stress, even when physically separated. Your network isn't a luxury. It's a clinical intervention.",
-      "takeaway": "In high-stress periods, prioritize quality time with close friends. Social connection is one of the highest-leverage stress reducers available.",
-      "source": "Frontiers in Psychology, December 2026",
-      "sourceUrl": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1919420/full",
-      "pexelsQuery": "friends gathering coffee conversation",
+      "category": "WEARABLES & TECH",
+      "topic": "Red wine compounds and heart function",
+      "headline": "Red Wine's Heart Effects Come From Compounds, Not Alcohol",
+      "body": "Lab tests on human heart tissue from transplant patients show that red wine compounds—not the alcohol—improve heart muscle contractions and widen constricted blood vessels. Both regular and dealcoholized red wine produced similar effects on tissue samples, widening lung arteries by roughly 80%. The compounds responsible are polyphenols with antioxidant and anti-inflammatory properties. However, this doesn't prove drinking wine protects your heart. The study examined tissue in isolation, not whole-body effects or long-term outcomes.",
+      "takeaway": "The active compounds in wine show promise in lab conditions, but the evidence doesn't yet support daily wine drinking for heart health.",
+      "source": "ESC Heart Failure",
+      "sourceUrl": "https://www.vinetur.com/en/20261202112411/red-wine-compounds-boost-heart-muscle-contractions-in-lab-tests-without-alcohol.html",
+      "pexelsQuery": "red wine glass heart health cardiovascular",
       "photo": {
-        "url": "https://images.pexels.com/photos/15747246/pexels-photo-15747246.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/15747246/pexels-photo-15747246.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Khoa Võ",
-        "photographerUrl": "https://www.pexels.com/@khoa-vo-2347168",
-        "photoPageUrl": "https://www.pexels.com/photo/people-sitting-in-a-cafe-15747246/",
-        "avgColor": "#4A463B"
+        "url": "https://images.pexels.com/photos/6902854/pexels-photo-6902854.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/6902854/pexels-photo-6902854.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ramaz Bluashvili",
+        "photographerUrl": "https://www.pexels.com/@ramazphotos",
+        "photoPageUrl": "https://www.pexels.com/photo/clear-wine-glasses-with-red-liquid-6902854/",
+        "avgColor": "#87696E"
+      }
+    },
+    {
+      "category": "SLEEP",
+      "topic": "One night sleep restores endurance",
+      "headline": "One Night of Sleep Erases Endurance Performance Losses",
+      "body": "A European study found that one night of sleep deprivation impaired moderate-intensity cycling performance through higher perceived effort, but a single recovery night fully restored performance to baseline. Interestingly, the 20-minute time trial wasn't affected by sleep loss. The finding matters for busy professionals and athletes: strategic recovery sleep acts as a reset button. After 25 hours without sleep, one night was enough to bounce back completely.",
+      "takeaway": "Sleep debt doesn't require weeks to repay. One solid night restores your endurance capacity if you catch it early.",
+      "source": "European Journal of Applied Physiology",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40711550/",
+      "pexelsQuery": "person sleeping bed recovery rest night",
+      "photo": {
+        "url": "https://images.pexels.com/photos/9787924/pexels-photo-9787924.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/9787924/pexels-photo-9787924.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Marcus Aurelius",
+        "photographerUrl": "https://www.pexels.com/@marcus-aurelius",
+        "photoPageUrl": "https://www.pexels.com/photo/a-woman-sleeping-beside-her-smartphone-9787924/",
+        "avgColor": "#C1C2C4"
       }
     }
   ],
   "quote": {
-    "text": "Recovery enables performance.",
-    "author": "Project PPR Editorial",
-    "context": "The principle underlying sustainable health: strength isn't built during training. It's built during recovery. Same with life."
+    "text": "The single strongest predictor of longevity isn't genetics, diet, or exercise—it's the quality of your close relationships.",
+    "author": "Dr. Robert Waldinger",
+    "context": "Harvard researcher who led the 85-year Study of Adult Development tracking longevity and life quality"
   },
   "workout": {
-    "id": "015fafe8-f991-4aca-975f-9c72a87a4e27",
+    "id": "b7aec979-95d8-46c1-8977-8be1ea4e6447",
     "todayType": "RUN",
     "type": "RUN",
     "sport": "run",
-    "workoutType": "tempo",
-    "title": "Cruise Interval Lactate Builder: 5×4 Min Threshold Repeats",
+    "workoutType": "treadmill",
+    "title": "Negative Split Climb: Progressive Incline Intervals for Half-Marathon Endurance",
     "difficulty": "Intermediate",
-    "duration": "42 min",
+    "duration": "48 min",
     "equipment": [],
-    "trainingZone": "z4",
+    "trainingZone": "z3",
     "tags": [
       "cardio",
-      "lactate_work",
-      "outdoor",
+      "indoor",
+      "lower_body",
       "race_prep",
+      "treadmill_ok",
       "under_60_min"
     ],
-    "tip": "Start the first repeat conservatively—aim for effort, not speed. If your pacing drifts 10+ seconds faster on repeat 1, you'll suffer on repeats 4–5. Find the pace that feels 'hard but holdable' and lock it in.",
-    "warmup": "10 min easy jog at conversational pace, then 2 min at tempo effort to prime lactate clearance, 2 min easy recovery",
+    "tip": "Keep your torso upright as incline climbs; lean slightly forward from the ankles, not the hips. Maintain the same perceived effort (conversational but challenged) across all intervals—your pace will naturally slow on steep grades, and that's correct.",
+    "warmup": "5 min walk/jog transition: 2 min @ 3.5 mph / 0% incline, 3 min @ 5.5 mph / 0% incline",
     "exercises": [
       {
-        "name": "Repeat 1: 4 min @ Threshold Effort",
-        "sets": "1",
-        "reps": "4 min",
-        "notes": "Comfortably hard effort—should be able to speak only 1–2 words. Focus on controlled breathing and relaxed shoulders. This is NOT a sprint; it's a sustained push."
+        "name": "Interval 1: Steady Climb Block",
+        "sets": "4 × 3 min",
+        "reps": "Progressive incline",
+        "notes": "Min 1–3: 6.2 mph / 2% incline. Min 4–6: 6.2 mph / 4% incline. Min 7–9: 6.2 mph / 6% incline. Min 10–12: 6.2 mph / 8% incline. Maintain composure; breathing should be steady and rhythmic. Focus on cadence (170–180 steps/min) staying constant."
       },
       {
-        "name": "Recovery Jog",
-        "sets": "1",
-        "reps": "90 sec",
-        "notes": "Easy, conversational pace. Allow HR to drop 20–30 bpm before next repeat. Breath should normalize."
+        "name": "Recovery Float",
+        "sets": "1 × 2 min",
+        "reps": "Active recovery",
+        "notes": "5.8 mph / 2% incline. Allows heart rate to drop slightly but maintains forward momentum. Use this to reset breathing and prepare for next block."
       },
       {
-        "name": "Repeat 2: 4 min @ Threshold Effort",
-        "sets": "1",
-        "reps": "4 min",
-        "notes": "Match the pace and effort of Repeat 1. Fatigue is starting; focus on cadence (aim for 170–180 steps/min) to maintain rhythm."
+        "name": "Interval 2: Peak Endurance Block",
+        "sets": "3 × 4 min",
+        "reps": "Sustained effort",
+        "notes": "Min 15–18: 6.0 mph / 6% incline (perceived effort Z3, hard but sustainable). Min 19–22: 6.3 mph / 4% incline (pace pickup on flatter grade—this is your negative split moment). Min 23–26: 6.5 mph / 2% incline (final push, fastest segment). Dial into how your legs feel; the second half should feel earned, not desperate."
       },
       {
-        "name": "Recovery Jog",
-        "sets": "1",
-        "reps": "90 sec",
-        "notes": "Same as above—easy effort, controlled breathing."
-      },
-      {
-        "name": "Repeat 3: 4 min @ Threshold Effort",
-        "sets": "1",
-        "reps": "4 min",
-        "notes": "This is the mental checkpoint. Pace may naturally slow by 3–5 sec/km due to accumulated lactate. This is normal. Maintain effort, not pace."
-      },
-      {
-        "name": "Recovery Jog",
-        "sets": "1",
-        "reps": "90 sec",
-        "notes": "Stay patient. Two more repeats remain."
-      },
-      {
-        "name": "Repeat 4: 4 min @ Threshold Effort",
-        "sets": "1",
-        "reps": "4 min",
-        "notes": "Legs feel heavy now. Drive through glutes and quads; avoid leaning forward. Mental toughness zone—this is race-specific fitness."
-      },
-      {
-        "name": "Recovery Jog",
-        "sets": "1",
-        "reps": "90 sec",
-        "notes": "One left. Shorten your stride if needed; focus on turnover, not stride length."
-      },
-      {
-        "name": "Repeat 5: 4 min @ Threshold Effort",
-        "sets": "1",
-        "reps": "4 min",
-        "notes": "The finisher. Even if pace drops 5–8 sec/km, holding threshold effort teaches resilience. This is what a 10K feels like in the final km."
+        "name": "Cooldown Float",
+        "sets": "1 × 3 min",
+        "reps": "Easy pace",
+        "notes": "5.2 mph / 0% incline. Walk out any residual tightness in the calves and shins. Gradually decrease speed over final 90 seconds."
       }
     ],
     "exerciseText": "",
-    "cooldown": "5 min easy jog, then 5 min static stretching: calves 60 sec each leg, hamstrings 60 sec, quad stretch 45 sec each leg, hip flexor lunge 45 sec each side",
-    "description": "This workout develops lactate threshold through sustained 4-minute cruise intervals at comfortably hard effort, with short recovery between repeats. Designed for 10K and half-marathon runners who need to practice holding race pace while building aerobic capacity. The format teaches your body to clear lactate efficiently while maintaining consistent speed under fatigue."
+    "cooldown": "3 min: calf stretch (treadmill edge) 45 sec each leg, standing quad pull 45 sec each leg, forward fold (touch toes) 60 sec, walking 1 min at 3.0 mph",
+    "description": "This treadmill workout builds half-marathon sustainability by progressively increasing incline while maintaining steady pace, simulating the mental and physical demands of running uphill on race day. Athletes start at flat grade and climb incrementally, teaching the body to sustain effort as terrain gets harder—a critical skill for half-marathon success. The negative split structure (faster second half relative to perceived effort) builds confidence and trains the aerobic system to adapt mid-workout."
   },
   "meal": {
-    "id": "dfaca06c-6368-4331-9da9-5240276ce3dd",
-    "title": "Roasted Chickpea & Rosemary Cluster",
-    "description": "A crunchy, herb-forward snack with plant-based protein and fiber—great for general fitness athletes seeking a savory alternative to typical processed snacks.",
-    "meal_type": "snack",
-    "macro_profile": "balanced",
-    "difficulty": "easy",
-    "cuisine": "mediterranean",
-    "calories": 170,
-    "protein_g": 6,
-    "carbs_g": 18,
-    "fat_g": 9,
+    "id": "ef9cdd2f-ccf9-4ff2-af86-8e71e5b0bfc2",
+    "title": "Seared Beef Tenderloin with Roasted Potatoes & Green Beans",
+    "description": "A more substantial race-day meal for triathletes who prefer a heavier breakfast or brunch 3–4 hours before competition. Lean beef provides heme iron and sustained amino acids without digestive lag.",
+    "meal_type": "race_day",
+    "macro_profile": "performance",
+    "difficulty": "medium",
+    "cuisine": "american",
+    "calories": 626,
+    "protein_g": 34,
+    "carbs_g": 30,
+    "fat_g": 41,
     "fiber_g": 4,
-    "prep_minutes": 5,
-    "cook_minutes": 25,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
     "ingredients": [
-      "1 can (400g) chickpeas, drained and patted dry",
-      "1.5 tbsp olive oil",
-      "1 tsp fresh rosemary leaves",
-      "0.5 tsp sea salt",
-      "0.25 tsp black pepper"
+      "150g beef tenderloin steak",
+      "150g Yukon gold potatoes",
+      "80g fresh green beans",
+      "1 tbsp olive oil",
+      "1 tsp kosher salt",
+      "0.5 tsp black pepper",
+      "1 tsp garlic powder"
     ],
-    "instructions": "1. Preheat oven to 400°F (200°C).\n2. Toss drained chickpeas with olive oil, rosemary, salt, and pepper.\n3. Spread on a sheet pan in a single layer.\n4. Roast for 25 minutes, shaking the pan halfway through, until golden and crispy.\n5. Cool slightly before eating; they'll continue to crisp up as they cool.",
-    "tip": "Make a batch on Sunday and store in an airtight container for up to 4 days—perfect for grab-and-go all week.",
+    "instructions": "1. Cube potatoes into 1-inch pieces and toss with 0.5 tbsp olive oil, salt, and pepper.\n2. Roast at 400°F for 12 minutes until golden; add green beans tossed in remaining oil and cook 6 more minutes.\n3. Season beef tenderloin with salt, pepper, and garlic powder.\n4. Sear in a hot skillet over medium-high heat for 3–4 minutes per side (medium-rare).\n5. Rest 2 minutes, slice, and plate alongside potatoes and green beans. Eat 3–4 hours before race start.",
+    "tip": "Beef tenderloin is leaner than other steaks and easier to digest than fattier cuts. Cook everything the morning of; don't rely on reheating, as warm proteins are gentler on race-morning digestion.",
     "goal_affinity": [
-      "general_fitness"
+      "endurance",
+      "triathlon",
+      "strength"
     ],
     "image_url": ""
   }
