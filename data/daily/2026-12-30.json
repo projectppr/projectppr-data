@@ -1,116 +1,157 @@
 {
   "date": "2026-12-30",
   "dateLabel": "Wednesday, December 30, 2026",
-  "generatedAt": "2026-12-30T11:01:57.156Z",
+  "generatedAt": "2026-12-30T18:25:04.189Z",
   "articles": [
     {
-      "category": "GUT HEALTH",
-      "topic": "gut bacteria stool cancer detection",
-      "headline": "A Stool Sample Can Catch Colorectal Cancer 90% of the Time",
-      "body": "Geneva researchers trained an AI model on detailed gut bacteria patterns and found it detected colorectal cancer in 90% of cases using just a stool sample. That rivals the 94% detection rate of colonoscopy and beats every other non-invasive method. The breakthrough used machine learning to identify subtle bacterial subspecies differences that standard species-level analysis misses. A clinical trial is next to see which cancer stages and lesions the method can catch.",
-      "takeaway": "A stool test based on gut bacteria analysis could soon offer a less invasive way to screen for colorectal cancer that's nearly as effective as colonoscopy.",
-      "source": "ScienceDaily",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "pexelsQuery": "stool sample test laboratory",
+      "category": "SUPPLEMENTS",
+      "topic": "Creatine builds lean tissue independent of exercise",
+      "headline": "Creatine Alone Strengthens Middle-Aged Adults—Even Without the Gym",
+      "body": "A 12-week study from Texas A&M tracked 64 adults ages 45-65 taking creatine versus placebo. Those who took creatine without exercising gained about 2.4 pounds of lean tissue and improved bench press and leg press strength. When combined with exercise and diet, creatine users gained nearly three pounds of lean tissue while reducing body fat by over 3 percentage points—a first in research. The supplement works partly through cellular water retention, so not all the gain is new muscle. But the strength improvements suggest real benefits beyond the scale.",
+      "takeaway": "If you're sedentary and over 40, creatine can help preserve strength and lean tissue even without training. Combined with exercise, it amplifies fat loss and muscle gains.",
+      "source": "Journal of the International Society of Sports Nutrition, Texas A&M University",
+      "sourceUrl": "https://asweatlife.com/2026/12/creatine-without-exercise-study/",
+      "pexelsQuery": "creatine powder supplement scoop",
+      "product": {
+        "id": "sup-001",
+        "name": "Thorne Creatine Monohydrate",
+        "brand": "Thorne",
+        "asin": "B0013OQGO6",
+        "url": "https://www.amazon.com/dp/B0013OQGO6?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "creatine",
+          "strength",
+          "muscle",
+          "performance",
+          "supplement",
+          "brain",
+          "cognitive",
+          "aging",
+          "endurance"
+        ],
+        "blurb": "The most researched supplement in history. Works for strength, brain health, and endurance."
+      },
       "photo": {
-        "url": "https://images.pexels.com/photos/9628850/pexels-photo-9628850.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/9628850/pexels-photo-9628850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Ivan S",
-        "photographerUrl": "https://www.pexels.com/@ivan-s",
-        "photoPageUrl": "https://www.pexels.com/photo/close-up-shot-of-test-tubes-9628850/",
-        "avgColor": "#999592"
+        "url": "https://images.pexels.com/photos/33921585/pexels-photo-33921585.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/33921585/pexels-photo-33921585.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Gupta Sahil",
+        "photographerUrl": "https://www.pexels.com/@gupta-sahil-140074270",
+        "photoPageUrl": "https://www.pexels.com/photo/creatine-monohydrate-supplement-in-kitchen-33921585/",
+        "avgColor": "#B49277"
       }
     },
     {
       "category": "RECOVERY",
-      "topic": "caffeine post-exercise sleep impact",
-      "headline": "Caffeine Doesn't Help You Recover—It Might Hurt Your Sleep",
-      "body": "Randomized evidence does not show that acute caffeine accelerates recovery after exercise. A December 2026 systematic review found that caffeine may impair sleep, does not clearly improve perceptual or physiological recovery, and may impair sleep after evening workouts. The key finding: while caffeine might modestly boost functional performance during recovery, the sleep hit isn't worth it. If you're tempted by coffee after hard training, stick to morning sessions only.",
-      "takeaway": "Skip post-workout caffeine, especially before evening training. It won't speed recovery and will likely worsen your next night's sleep.",
-      "source": "Frontiers in Physiology",
-      "sourceUrl": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1960273/full",
-      "pexelsQuery": "coffee cup morning caffeine",
-      "photo": {
-        "url": "https://images.pexels.com/photos/12125694/pexels-photo-12125694.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/12125694/pexels-photo-12125694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Duygu  M",
-        "photographerUrl": "https://www.pexels.com/@duygu-m-3564360",
-        "photoPageUrl": "https://www.pexels.com/photo/a-close-up-shot-of-a-cup-of-coffee-12125694/",
-        "avgColor": "#403D36"
-      }
-    },
-    {
-      "category": "SUPPLEMENTS",
-      "topic": "selenium inflammation immune resolution",
-      "headline": "One Mineral Flips Your Immune System's \"Off\" Switch for Inflammation",
-      "body": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. When you get enough dietary selenium, your immune cells produce selenoprotein W, which triggers immune cells to clean up cellular debris left behind after inflammation. The discovery was made in mouse models and human immune cells. If your diet is low in selenium-rich foods like Brazil nuts, seafood, and eggs, it might be harder for your body to turn off the inflammatory switch.",
-      "takeaway": "Make sure you're getting adequate dietary selenium—it's essential for helping your body actually resolve inflammation, not just suppress it.",
-      "source": "Penn State / Science Advances",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-      "pexelsQuery": "brazil nuts seafood eggs food",
+      "topic": "Cold water immersion reduces muscle soreness effectively",
+      "headline": "Cold Water Actually Works for Muscle Soreness—Here's the Temperature That Matters",
+      "body": "A July 2026 meta-analysis of 52 studies confirmed what athletes have suspected: cold water immersion reduces delayed-onset muscle soreness (DOMS). Water around 10-15°C for 15 minutes works best—significantly better than temperatures below 5°C. The cold numbs pain signals and reduces swelling, with effects strongest at 24-48 hours post-exercise. But researchers warn it won't eliminate soreness completely, and chronic use after strength training can blunt muscle growth. This isn't a replacement for training—it's a tool for the first few days when stairs feel impossible.",
+      "takeaway": "After hard workouts, immerse in 50-55°F water for 15 minutes within two hours. You'll feel better in 24 hours. Skip it if maximum muscle growth is your priority.",
+      "source": "Frontiers in Sports and Active Living, 2026 Meta-Analysis",
+      "sourceUrl": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1738075/full",
+      "pexelsQuery": "ice bath cold plunge recovery athlete",
       "product": {
-        "id": "sup-002",
-        "name": "Nordic Naturals Omega-3 Fish Oil",
-        "brand": "Nordic Naturals",
-        "asin": "B002CQU564",
-        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
-        "category": "supplements",
-        "price_range": "$$",
+        "id": "rec-001",
+        "name": "TriggerPoint GRID Foam Roller",
+        "brand": "TriggerPoint",
+        "asin": "B0040EGNIU",
+        "url": "https://www.amazon.com/dp/B0040EGNIU?tag=chrisolson04-20",
+        "category": "recovery",
+        "price_range": "$",
         "keywords": [
-          "fish oil",
-          "omega-3",
-          "heart health",
-          "brain health",
-          "inflammation",
-          "supplement",
-          "DHA",
-          "EPA",
-          "recovery"
+          "foam roller",
+          "recovery",
+          "muscle soreness",
+          "flexibility",
+          "mobility",
+          "IT band",
+          "running",
+          "triathlon"
         ],
-        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
+        "blurb": "Five minutes of rolling saves hours of stiffness. Non-negotiable on hard training days."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/32655177/pexels-photo-32655177.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/32655177/pexels-photo-32655177.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Daigoro Folz",
-        "photographerUrl": "https://www.pexels.com/@daigofotos",
-        "photoPageUrl": "https://www.pexels.com/photo/delicious-brazilian-feijoada-with-sides-32655177/",
-        "avgColor": "#BB9F93"
+        "url": "https://images.pexels.com/photos/35342402/pexels-photo-35342402.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/35342402/pexels-photo-35342402.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Sebastien LOEILLOT",
+        "photographerUrl": "https://www.pexels.com/@sebastien-loeillot-2157627328",
+        "photoPageUrl": "https://www.pexels.com/photo/athletic-man-stretching-on-beach-sand-35342402/",
+        "avgColor": "#989085"
       }
     },
     {
       "category": "STRESS",
-      "topic": "resilience building interventions adults",
-      "headline": "Resilience Training Actually Works—Here's the Evidence",
-      "body": "A systematic review and network meta-analysis of 150 randomized controlled trials with 13,657 participants showed an overall positive effect of interventions on resilience outcomes relative to controls. The interventions ranged from cognitive training to mindfulness to social support programs. Intervention type, training duration and training sessions emerged as significant moderators—meaning the right approach, done long enough, really sticks. If you're feeling overwhelmed, structured resilience work isn't just feel-good talk. It's proven.",
-      "takeaway": "Deliberate resilience training works. Find an approach that fits your life and commit to it consistently—that's what moves the needle.",
-      "source": "npj Mental Health Research",
-      "sourceUrl": "https://www.nature.com/articles/s44184-026-00262-x",
-      "pexelsQuery": "meditation mindfulness resilience training",
+      "topic": "Chronic loneliness significantly raises dementia risk",
+      "headline": "Chronic Loneliness Raises Dementia Risk by 38%—Occasional Isolation Doesn't",
+      "body": "A new 30-year study published in Aging & Mental Health found that older adults with chronic loneliness had a 38% higher dementia risk compared to those who never felt lonely. The key word: chronic. Researchers found no significant dementia risk from occasional loneliness. How it works: persistent loneliness triggers sustained inflammation through prolonged stress and immune activation. The body stays in a heightened threat state, wearing down neural defenses over decades. It's not just mood—it's biology. For busy professionals isolated by work, this is a wake-up call: your calendar is a health decision.",
+      "takeaway": "Chronic loneliness is modifiable. Prioritize regular, meaningful social connection—not just acquaintances, but people you trust. Your brain depends on it.",
+      "source": "Medical News Today, Aging & Mental Health Journal",
+      "sourceUrl": "https://www.medicalnewstoday.com/articles/chronic-loneliness-linked-38-higher-dementia-risk-30-year-study",
+      "pexelsQuery": "people connection friendship conversation group",
       "photo": {
-        "url": "https://images.pexels.com/photos/8711309/pexels-photo-8711309.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/8711309/pexels-photo-8711309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "RDNE Stock project",
-        "photographerUrl": "https://www.pexels.com/@rdne",
-        "photoPageUrl": "https://www.pexels.com/photo/thumb-touching-index-finger-8711309/",
-        "avgColor": "#C5BBB9"
+        "url": "https://images.pexels.com/photos/10578913/pexels-photo-10578913.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/10578913/pexels-photo-10578913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "cottonbro studio",
+        "photographerUrl": "https://www.pexels.com/@cottonbro",
+        "photoPageUrl": "https://www.pexels.com/photo/smiling-man-and-women-at-party-10578913/",
+        "avgColor": "#75635F"
+      }
+    },
+    {
+      "category": "WEARABLES & TECH",
+      "topic": "FDA-cleared smartwatch clinical detection capabilities",
+      "headline": "Your Smartwatch Just Became a Legit Clinical Tool—Here's What It Can Actually Detect",
+      "body": "In 2026, smartwatches crossed a threshold: FDA-cleared clinical capabilities. Leading devices now detect atrial fibrillation, sleep apnea, blood pressure irregularities, and ECG abnormalities with clinically validated accuracy. Samsung launched blood pressure monitoring in March 2026. Apple's hypertension notification was cleared in September 2025. Smart rings like Oura Gen 4 added FDA-cleared sleep apnea detection. This isn't fitness tracking anymore—it's early warning. AI-driven analysis flags patterns weeks before symptoms appear. For people over 40, continuous passive monitoring catches cardiovascular drift you'd never feel. The tradeoff: accuracy improves with consistent wear, and some features require manual calibration.",
+      "takeaway": "If you're over 40, invest in an FDA-cleared smartwatch with ECG and continuous heart rate. Daily passive monitoring catches problems most annual physicals miss.",
+      "source": "Mindbowser, 2026 Wearable Healthcare Trends",
+      "sourceUrl": "https://www.mindbowser.com/future-wearable-tech-healthcare/",
+      "pexelsQuery": "smartwatch health monitoring fitness band wrist",
+      "product": {
+        "id": "watch-001",
+        "name": "Garmin Forerunner 255",
+        "brand": "Garmin",
+        "asin": "B09WTYT878",
+        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
+        "category": "wearables",
+        "price_range": "$$$",
+        "keywords": [
+          "triathlon",
+          "running",
+          "cycling",
+          "swimming",
+          "gps",
+          "watch",
+          "heart rate",
+          "training load",
+          "garmin"
+        ],
+        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4498483/pexels-photo-4498483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4498483/pexels-photo-4498483.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "kaboompics",
+        "photographerUrl": "https://www.pexels.com/@karola-g",
+        "photoPageUrl": "https://www.pexels.com/photo/anonymous-sportswoman-checking-smart-watch-and-sitting-on-mat-4498483/",
+        "avgColor": "#959BA1"
       }
     }
   ],
   "quote": {
-    "text": "Mental will is a muscle that needs exercise, just like the muscles of the body.",
-    "author": "Lynn Jennings",
-    "context": "Olympic distance runner who won multiple national championships in cross-country and track."
+    "text": "The ideal attitude is to be physically loose and mentally tight.",
+    "author": "Arthur Ashe",
+    "context": "Tennis legend and advocate for peak performance, speaking about the optimal state for athletic and life excellence."
   },
   "workout": {
-    "id": "af9f3777-6c73-4dc1-a767-eef345b48909",
+    "id": "4bba45ab-9821-41f8-9b27-04cc0214d76e",
     "todayType": "LOWER",
     "type": "STRENGTH",
     "sport": "strength",
     "workoutType": "lower",
-    "title": "Hinge, Squat & Press: Lower-Body Power in 30",
+    "title": "Squat, Hinge, Lunge: Lower-Body Power in 35",
     "difficulty": "Intermediate",
-    "duration": "30 min",
+    "duration": "35 min",
     "equipment": [
       "dumbbells"
     ],
@@ -121,65 +162,71 @@
       "minimal_equipment",
       "muscle_gain",
       "squat_dominant",
-      "under_30_min"
+      "under_60_min"
     ],
-    "tip": "If your lower back rounds at the bottom of a Romanian deadlift, shorten your range of motion. Control beats depth every time, especially when you're tired at rep 10.",
-    "warmup": "Spend 3 minutes doing bodyweight leg swings, hip circles, and slow air squats to 90 degrees. Finish with 10 glute bridges on the floor to activate the posterior chain before you load it.",
+    "tip": "If you only have time to focus on one thing today, nail your bracing. Before every rep, take a breath into your belly, hold it, and brace your core like you're about to take a punch. It protects your spine and makes every movement stronger.",
+    "warmup": "2 minutes of bodyweight squats and leg swings to open up the hips. Follow with 10 slow glute bridges on the floor, pausing at the top for two counts each.",
     "exercises": [
       {
-        "name": "Dumbbell Romanian Deadlift",
+        "name": "Goblet Squat",
         "sets": "3",
-        "reps": "10",
-        "notes": "Hinge at the hips, not the waist. Feel the hamstrings load before you drive back up. Keep the dumbbells close to your legs throughout."
+        "reps": "12",
+        "notes": "Hold one dumbbell vertically at your chest. Drive knees out, sit deep, and stand tall. Pause one count at the bottom to build control."
       },
       {
-        "name": "Goblet Squat with Pause",
+        "name": "Romanian Deadlift",
         "sets": "3",
         "reps": "10",
-        "notes": "Hold one dumbbell at your chest. Pause for 2 seconds at the bottom of each rep. This kills momentum and forces real quad and glute work."
+        "notes": "Hold dumbbells in front of your thighs. Hinge at the hips, keep a soft knee, and lower until you feel a stretch in the hamstrings. Drive hips forward to stand."
       },
       {
-        "name": "Reverse Lunge with Knee Drive",
+        "name": "Reverse Lunge",
         "sets": "3",
         "reps": "8 each leg",
-        "notes": "Step back and lower your rear knee toward the floor, then drive the rear knee forward as you return to standing. Works balance, glutes, and hip flexors in one shot."
+        "notes": "Step back, not forward. This is easier on the knees. Keep your front shin vertical and your torso upright. Hold dumbbells at your sides for added load."
+      },
+      {
+        "name": "Sumo Squat with Dumbbell",
+        "sets": "3",
+        "reps": "12",
+        "notes": "Wide stance, toes angled out at 45 degrees. Hold one dumbbell between your legs. Drive through your heels and squeeze your glutes at the top."
       },
       {
         "name": "Single-Leg Glute Bridge",
         "sets": "3",
-        "reps": "12 each leg",
-        "notes": "Lie on your back, one foot flat on the floor. Drive through that heel to lift your hips. Squeeze hard at the top for one second. Use a dumbbell across your hip for more resistance."
-      },
-      {
-        "name": "Dumbbell Sumo Squat",
-        "sets": "3",
-        "reps": "12",
-        "notes": "Wide stance, toes turned out 30 to 45 degrees. Hold one dumbbell with both hands between your legs. Drive your knees out and sit deep. Great for inner thighs and glutes."
+        "reps": "10 each leg",
+        "notes": "Lie on your back, one foot flat on the floor, the other extended. Drive through the heel to lift your hips. Pause one count at the top. No weight needed."
       }
     ],
     "exerciseText": "",
-    "cooldown": "Finish with 60 seconds of standing quad stretch per leg and a 90-second seated figure-four glute stretch on each side. Your hips will thank you tomorrow.",
-    "description": "Warmup: Spend 3 minutes doing bodyweight leg swings, hip circles, and slow air squats to 90 degrees. Finish with 10 glute bridges on the floor to activate the posterior chain before you load it. Dumbbell Romanian Deadlift: 3 sets x 10 — Hinge at the hips, not the waist. Feel the hamstrings load before you drive back up. Keep the dumbbells close to your legs throughout. Goblet Squat with Pause: 3 sets x 10 — Hold one dumbbell at your chest. Pause for 2 seconds at the bottom of each rep. This kills momentum and forces real quad and glute work. Reverse Lunge with Knee Drive: 3 sets x 8 each leg — Step back and lower your rear knee toward the floor, then drive the rear knee forward as you return to standing. Works balance, glutes, and hip flexors in one shot. Single-Leg Glute Bridge: 3 sets x 12 each leg — Lie on your back, one foot flat on the floor. Drive through that heel to lift your hips. Squeeze hard at the top for one second. Use a dumbbell across your hip for more resistance. Dumbbell Sumo Squat: 3 sets x 12 — Wide stance, toes turned out 30 to 45 degrees. Hold one dumbbell with both hands between your legs. Drive your knees out and sit deep. Great for inner thighs and glutes. Cooldown: Finish with 60 seconds of standing quad stretch per leg and a 90-second seated figure-four glute stretch on each side. Your hips will thank you tomorrow."
+    "cooldown": "Finish with a 60-second standing quad stretch on each side and a 90-second deep hip flexor stretch in a half-kneeling position. Breathe slowly and let it release.",
+    "description": "Warmup: 2 minutes of bodyweight squats and leg swings to open up the hips. Follow with 10 slow glute bridges on the floor, pausing at the top for two counts each. Goblet Squat: 3 sets x 12 — Hold one dumbbell vertically at your chest. Drive knees out, sit deep, and stand tall. Pause one count at the bottom to build control. Romanian Deadlift: 3 sets x 10 — Hold dumbbells in front of your thighs. Hinge at the hips, keep a soft knee, and lower until you feel a stretch in the hamstrings. Drive hips forward to stand. Reverse Lunge: 3 sets x 8 each leg — Step back, not forward. This is easier on the knees. Keep your front shin vertical and your torso upright. Hold dumbbells at your sides for added load. Sumo Squat with Dumbbell: 3 sets x 12 — Wide stance, toes angled out at 45 degrees. Hold one dumbbell between your legs. Drive through your heels and squeeze your glutes at the top. Single-Leg Glute Bridge: 3 sets x 10 each leg — Lie on your back, one foot flat on the floor, the other extended. Drive through the heel to lift your hips. Pause one count at the top. No weight needed. Cooldown: Finish with a 60-second standing quad stretch on each side and a 90-second deep hip flexor stretch in a half-kneeling position. Breathe slowly and let it release."
   },
   "meal": {
-    "id": "efb9898b-7a32-4c52-a799-a93409bcfc41",
-    "title": "Seared Tuna and Edamame Rice Bowl",
-    "description": "Canned solid albacore works just as well as fresh for this bowl on a busy weekday. Keep a few cans in your pantry and this goes from zero to done in under ten minutes.",
-    "meal_type": "lunch",
+    "id": "fc0be9e0-ea5b-4722-9d81-198f551a0d4a",
+    "title": "Beef Jerky & Sharp Cheddar Snack Pack",
+    "description": "Portable, shelf-stable protein and fat combo designed to fuel strength athletes between workouts or as a quick desk snack. The combination of beef jerky's concentrated protein and aged cheddar's calcium supports muscle maintenance and bone density.",
+    "meal_type": "snack",
     "macro_profile": "high_protein",
     "difficulty": "easy",
-    "cuisine": "",
-    "calories": 520,
-    "protein_g": 46,
-    "carbs_g": 42,
-    "fat_g": 14,
+    "cuisine": "american",
+    "calories": 180,
+    "protein_g": 22,
+    "carbs_g": 2,
+    "fat_g": 9,
     "fiber_g": 0,
-    "prep_minutes": 15,
+    "prep_minutes": 0,
     "cook_minutes": 0,
-    "ingredients": [],
-    "instructions": "Ingredients:\n2 sushi-grade or canned solid albacore tuna steaks (6 oz total) OR 2 cans solid white albacore tuna in water, drained\n1 cup cooked brown rice or jasmine rice\n1/2 cup shelled edamame (frozen and thawed)\n1/4 cucumber, thinly sliced\n1/4 avocado, sliced\n2 tbsp low-sodium soy sauce or tamari\n1 tsp sesame oil\n1 tsp rice vinegar\n1/2 tsp grated ginger (fresh or jarred)\n1 tsp sesame seeds\nOptional: red pepper flakes, sliced green onion\n\nInstructions:\n1. If using fresh tuna: pat dry and season lightly with salt. Heat a dry skillet over high heat, sear tuna 60 to 90 seconds per side until just opaque on the outside. Slice. If using canned tuna: drain well and flake. 2. Whisk together soy sauce, sesame oil, rice vinegar, and ginger in a small bowl to make the dressing. 3. Build the bowl: rice on the bottom, then tuna, edamame, cucumber, and avocado arranged on top. 4. Drizzle dressing over everything, finish with sesame seeds and optional toppings.",
-    "tip": "",
-    "goal_affinity": [],
+    "ingredients": [
+      "50g beef jerky (3-4 strips)",
+      "30g sharp aged cheddar (1 oz)"
+    ],
+    "instructions": "1. Open jerky package.\n2. Portion cheddar into a small container or wrap in parchment.\n3. Pack together for a grab-and-go snack.",
+    "tip": "Buy jerky in bulk from Costco or online to cut costs. Choose low-sugar varieties (under 4g per serving) to avoid unnecessary carbs between meals.",
+    "goal_affinity": [
+      "strength",
+      "general_fitness"
+    ],
     "image_url": ""
   }
 }
