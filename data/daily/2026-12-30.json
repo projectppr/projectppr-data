@@ -1,112 +1,131 @@
 {
   "date": "2026-12-30",
   "dateLabel": "Wednesday, December 30, 2026",
-  "generatedAt": "2026-12-30T18:25:04.189Z",
+  "generatedAt": "2026-12-30T20:37:51.649Z",
   "articles": [
     {
       "category": "SUPPLEMENTS",
-      "topic": "Creatine builds lean tissue independent of exercise",
-      "headline": "Creatine Alone Strengthens Middle-Aged Adults—Even Without the Gym",
-      "body": "A 12-week study from Texas A&M tracked 64 adults ages 45-65 taking creatine versus placebo. Those who took creatine without exercising gained about 2.4 pounds of lean tissue and improved bench press and leg press strength. When combined with exercise and diet, creatine users gained nearly three pounds of lean tissue while reducing body fat by over 3 percentage points—a first in research. The supplement works partly through cellular water retention, so not all the gain is new muscle. But the strength improvements suggest real benefits beyond the scale.",
-      "takeaway": "If you're sedentary and over 40, creatine can help preserve strength and lean tissue even without training. Combined with exercise, it amplifies fat loss and muscle gains.",
-      "source": "Journal of the International Society of Sports Nutrition, Texas A&M University",
-      "sourceUrl": "https://asweatlife.com/2026/12/creatine-without-exercise-study/",
-      "pexelsQuery": "creatine powder supplement scoop",
+      "topic": "Caffeine dosing timing endurance performance",
+      "headline": "Caffeine Works Best at 3–6 mg Per Kg. Here's Your Actual Timing Window.",
+      "body": "New 2026 research confirms what coaches have long suspected: caffeine's performance edge is real, but only if you get the dose and timing right. The sweet spot is 3–6 mg per kilogram of body weight, taken 45–60 minutes before exercise. Peak blood concentration hits that window, and benefits last 3–5 hours. The catch: endurance athletes see the most consistent gains (2–4% improvement in time trials), while strength athletes get less reliable results. Daily coffee drinkers don't lose the effect, but mega-doses above 9 mg/kg add side effects without extra speed.",
+      "takeaway": "Take 3–6 mg caffeine per kg of bodyweight about an hour before your hardest endurance work. Timing matters more than you think.",
+      "source": "Frontiers in Physiology",
+      "sourceUrl": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1871149/full",
+      "pexelsQuery": "coffee cup black athletic training",
       "product": {
-        "id": "sup-001",
-        "name": "Thorne Creatine Monohydrate",
-        "brand": "Thorne",
-        "asin": "B0013OQGO6",
-        "url": "https://www.amazon.com/dp/B0013OQGO6?tag=chrisolson04-20",
-        "category": "supplements",
+        "id": "nut-001",
+        "name": "Skratch Labs Hydration Mix",
+        "brand": "Skratch Labs",
+        "asin": "B075NDRY1C",
+        "url": "https://www.amazon.com/dp/B075NDRY1C?tag=chrisolson04-20",
+        "category": "nutrition",
         "price_range": "$$",
         "keywords": [
-          "creatine",
-          "strength",
-          "muscle",
-          "performance",
-          "supplement",
-          "brain",
-          "cognitive",
-          "aging",
-          "endurance"
+          "hydration",
+          "electrolytes",
+          "running",
+          "cycling",
+          "triathlon",
+          "endurance",
+          "sports drink",
+          "fueling"
         ],
-        "blurb": "The most researched supplement in history. Works for strength, brain health, and endurance."
+        "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/33921585/pexels-photo-33921585.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/33921585/pexels-photo-33921585.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Gupta Sahil",
-        "photographerUrl": "https://www.pexels.com/@gupta-sahil-140074270",
-        "photoPageUrl": "https://www.pexels.com/photo/creatine-monohydrate-supplement-in-kitchen-33921585/",
-        "avgColor": "#B49277"
+        "url": "https://images.pexels.com/photos/917654/pexels-photo-917654.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/917654/pexels-photo-917654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Andrea Piacquadio",
+        "photographerUrl": "https://www.pexels.com/@olly",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-in-red-scoop-neck-tank-top-holding-white-mug-917654/",
+        "avgColor": "#8E8077"
       }
     },
     {
-      "category": "RECOVERY",
-      "topic": "Cold water immersion reduces muscle soreness effectively",
-      "headline": "Cold Water Actually Works for Muscle Soreness—Here's the Temperature That Matters",
-      "body": "A July 2026 meta-analysis of 52 studies confirmed what athletes have suspected: cold water immersion reduces delayed-onset muscle soreness (DOMS). Water around 10-15°C for 15 minutes works best—significantly better than temperatures below 5°C. The cold numbs pain signals and reduces swelling, with effects strongest at 24-48 hours post-exercise. But researchers warn it won't eliminate soreness completely, and chronic use after strength training can blunt muscle growth. This isn't a replacement for training—it's a tool for the first few days when stairs feel impossible.",
-      "takeaway": "After hard workouts, immerse in 50-55°F water for 15 minutes within two hours. You'll feel better in 24 hours. Skip it if maximum muscle growth is your priority.",
-      "source": "Frontiers in Sports and Active Living, 2026 Meta-Analysis",
-      "sourceUrl": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1738075/full",
-      "pexelsQuery": "ice bath cold plunge recovery athlete",
+      "category": "TRAINING",
+      "topic": "Global trunk strength rowing power performance",
+      "headline": "Core Training Beats Isolation Drills for Young Rowers.",
+      "body": "A 2026 study comparing two approaches to trunk strength in adolescent rowers found global trunk training (GST) delivered bigger gains than isolated exercises. After six weeks, the GST group showed greater improvements in bench press, leg press, and actual rowing ergometer performance. Rowers aren't built by isolating muscles—they're built by training movement patterns that force the whole core to stabilize and transmit force from legs through upper body. The lesson applies beyond rowing: total-body, integrated training beats the isolation game.",
+      "takeaway": "Train your core as a system, not separate pieces. Compound movements transfer better to real performance.",
+      "source": "PLOS ONE",
+      "sourceUrl": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0343291&type=printable",
+      "pexelsQuery": "rowing machine athlete water sport",
       "product": {
-        "id": "rec-001",
-        "name": "TriggerPoint GRID Foam Roller",
-        "brand": "TriggerPoint",
-        "asin": "B0040EGNIU",
-        "url": "https://www.amazon.com/dp/B0040EGNIU?tag=chrisolson04-20",
-        "category": "recovery",
+        "id": "str-001",
+        "name": "Gymnastic Rings - Double Circle Wood",
+        "brand": "Double Circle",
+        "asin": "B076X32LFY",
+        "url": "https://www.amazon.com/dp/B076X32LFY?tag=chrisolson04-20",
+        "category": "strength",
         "price_range": "$",
         "keywords": [
-          "foam roller",
-          "recovery",
-          "muscle soreness",
-          "flexibility",
-          "mobility",
-          "IT band",
-          "running",
-          "triathlon"
+          "gymnastics",
+          "rings",
+          "strength",
+          "bodyweight",
+          "upper body",
+          "pull-ups",
+          "dips",
+          "core",
+          "home gym"
         ],
-        "blurb": "Five minutes of rolling saves hours of stiffness. Non-negotiable on hard training days."
+        "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/35342402/pexels-photo-35342402.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/35342402/pexels-photo-35342402.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Sebastien LOEILLOT",
-        "photographerUrl": "https://www.pexels.com/@sebastien-loeillot-2157627328",
-        "photoPageUrl": "https://www.pexels.com/photo/athletic-man-stretching-on-beach-sand-35342402/",
-        "avgColor": "#989085"
+        "url": "https://images.pexels.com/photos/3682409/pexels-photo-3682409.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3682409/pexels-photo-3682409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Patrick Case",
+        "photographerUrl": "https://www.pexels.com/@case-originals",
+        "photoPageUrl": "https://www.pexels.com/photo/people-paddling-on-white-row-boat-3682409/",
+        "avgColor": "#9B9D88"
+      }
+    },
+    {
+      "category": "SLEEP",
+      "topic": "Morning daylight deep sleep circadian rhythm",
+      "headline": "30 Minutes of Morning Light Cuts Sleep Latency by 8 Minutes. This Changes Everything.",
+      "body": "Night-shift workers who got at least 30 minutes of morning daylight exposure before 10 a.m. showed dramatic sleep improvements in a December 2026 study across 356 workers. Deep sleep increased from 14.2% to 18.6% of total sleep time. Sleep onset latency fell from 27 to 19 minutes. Total sleep time rose 24 minutes per night. The mechanism is simple: morning light resets the circadian clock, telling your body when to release melatonin at night. It works even on cloudy days—outdoor light is 10x brighter than indoor environments. This free intervention has measurable physiological effects.",
+      "takeaway": "Get outside for 30 minutes of natural light before 10 a.m. It's the single most effective lever for better sleep timing and depth.",
+      "source": "The Operator Magazine",
+      "sourceUrl": "https://theoperatormagazine.com/blog/morning-daylight-improves-deep-sleep-shift-workers-december-2026/",
+      "pexelsQuery": "sunrise morning light outdoor person",
+      "product": {
+        "id": "slp-002",
+        "name": "Manta Sleep Mask",
+        "brand": "Manta",
+        "asin": "B07PRG2CQY",
+        "url": "https://www.amazon.com/dp/B07PRG2CQY?tag=chrisolson04-20",
+        "category": "sleep",
+        "price_range": "$",
+        "keywords": [
+          "sleep",
+          "light blocking",
+          "blackout",
+          "travel",
+          "sleep quality",
+          "melatonin",
+          "recovery"
+        ],
+        "blurb": "Total darkness is one of the highest-leverage sleep improvements you can make."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/14772093/pexels-photo-14772093.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/14772093/pexels-photo-14772093.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Thượng Hy",
+        "photographerUrl": "https://www.pexels.com/@th-ng-hy-390169813",
+        "photoPageUrl": "https://www.pexels.com/photo/a-man-in-black-jacket-standing-on-mountain-while-taking-picture-14772093/",
+        "avgColor": "#3C3C48"
       }
     },
     {
       "category": "STRESS",
-      "topic": "Chronic loneliness significantly raises dementia risk",
-      "headline": "Chronic Loneliness Raises Dementia Risk by 38%—Occasional Isolation Doesn't",
-      "body": "A new 30-year study published in Aging & Mental Health found that older adults with chronic loneliness had a 38% higher dementia risk compared to those who never felt lonely. The key word: chronic. Researchers found no significant dementia risk from occasional loneliness. How it works: persistent loneliness triggers sustained inflammation through prolonged stress and immune activation. The body stays in a heightened threat state, wearing down neural defenses over decades. It's not just mood—it's biology. For busy professionals isolated by work, this is a wake-up call: your calendar is a health decision.",
-      "takeaway": "Chronic loneliness is modifiable. Prioritize regular, meaningful social connection—not just acquaintances, but people you trust. Your brain depends on it.",
-      "source": "Medical News Today, Aging & Mental Health Journal",
-      "sourceUrl": "https://www.medicalnewstoday.com/articles/chronic-loneliness-linked-38-higher-dementia-risk-30-year-study",
-      "pexelsQuery": "people connection friendship conversation group",
-      "photo": {
-        "url": "https://images.pexels.com/photos/10578913/pexels-photo-10578913.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/10578913/pexels-photo-10578913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "cottonbro studio",
-        "photographerUrl": "https://www.pexels.com/@cottonbro",
-        "photoPageUrl": "https://www.pexels.com/photo/smiling-man-and-women-at-party-10578913/",
-        "avgColor": "#75635F"
-      }
-    },
-    {
-      "category": "WEARABLES & TECH",
-      "topic": "FDA-cleared smartwatch clinical detection capabilities",
-      "headline": "Your Smartwatch Just Became a Legit Clinical Tool—Here's What It Can Actually Detect",
-      "body": "In 2026, smartwatches crossed a threshold: FDA-cleared clinical capabilities. Leading devices now detect atrial fibrillation, sleep apnea, blood pressure irregularities, and ECG abnormalities with clinically validated accuracy. Samsung launched blood pressure monitoring in March 2026. Apple's hypertension notification was cleared in September 2025. Smart rings like Oura Gen 4 added FDA-cleared sleep apnea detection. This isn't fitness tracking anymore—it's early warning. AI-driven analysis flags patterns weeks before symptoms appear. For people over 40, continuous passive monitoring catches cardiovascular drift you'd never feel. The tradeoff: accuracy improves with consistent wear, and some features require manual calibration.",
-      "takeaway": "If you're over 40, invest in an FDA-cleared smartwatch with ECG and continuous heart rate. Daily passive monitoring catches problems most annual physicals miss.",
-      "source": "Mindbowser, 2026 Wearable Healthcare Trends",
-      "sourceUrl": "https://www.mindbowser.com/future-wearable-tech-healthcare/",
-      "pexelsQuery": "smartwatch health monitoring fitness band wrist",
+      "topic": "Exercise acute stress physiological recovery",
+      "headline": "10 Minutes of Hard Exercise After Stress Drops Blood Pressure and Anxiety.",
+      "body": "A 2026 randomized controlled trial found that 10 minutes of aerobic exercise at 70% VO2max immediately after acute psychological stress significantly attenuated the stress response. Stressor-evoked blood pressure and heart rate were lower in the exercise group. Participants reported less somatic anxiety and tolerated the stress better. The mechanism appears to be a time-sensitive window: exercise flips stress-induced brain changes in hypothalamic neurons before they calcify into lasting threat sensitivity. Delayed exercise was less effective. The implication is radical: exercise isn't just recovery—it's active stress management when timed right.",
+      "takeaway": "If you face high stress, move hard within an hour. That window is when your nervous system is most responsive to exercise's reset effect.",
+      "source": "Psychophysiology",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.70353",
+      "pexelsQuery": "person running sprinting intensity workout",
       "product": {
         "id": "watch-001",
         "name": "Garmin Forerunner 255",
@@ -129,103 +148,109 @@
         "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/4498483/pexels-photo-4498483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/4498483/pexels-photo-4498483.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "kaboompics",
-        "photographerUrl": "https://www.pexels.com/@karola-g",
-        "photoPageUrl": "https://www.pexels.com/photo/anonymous-sportswoman-checking-smart-watch-and-sitting-on-mat-4498483/",
-        "avgColor": "#959BA1"
+        "url": "https://images.pexels.com/photos/36429592/pexels-photo-36429592.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/36429592/pexels-photo-36429592.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Willians Huerta",
+        "photographerUrl": "https://www.pexels.com/@willians-huerta-2157111846",
+        "photoPageUrl": "https://www.pexels.com/photo/athletic-male-runner-in-action-outdoors-36429592/",
+        "avgColor": "#7E756E"
       }
     }
   ],
   "quote": {
-    "text": "The ideal attitude is to be physically loose and mentally tight.",
-    "author": "Arthur Ashe",
-    "context": "Tennis legend and advocate for peak performance, speaking about the optimal state for athletic and life excellence."
+    "text": "We do not rise to the level of our expectations. We fall to the level of our training.",
+    "author": "Archilochus",
+    "context": "Ancient Greek soldier whose insight on how pressure reveals preparation has shaped military and sports training for millennia."
   },
   "workout": {
-    "id": "4bba45ab-9821-41f8-9b27-04cc0214d76e",
+    "id": "f3b77fe1-8308-4e67-8d07-a4ffafb8cc7c",
     "todayType": "LOWER",
     "type": "STRENGTH",
     "sport": "strength",
     "workoutType": "lower",
-    "title": "Squat, Hinge, Lunge: Lower-Body Power in 35",
-    "difficulty": "Intermediate",
-    "duration": "35 min",
+    "title": "Hinge and Hold: Beginner Lower Body Strength",
+    "difficulty": "Beginner",
+    "duration": "30 min",
     "equipment": [
       "dumbbells"
     ],
     "trainingZone": "mixed",
     "tags": [
+      "beginner_friendly",
       "hinge_dominant",
       "lower_body",
       "minimal_equipment",
-      "muscle_gain",
       "squat_dominant",
       "under_60_min"
     ],
-    "tip": "If you only have time to focus on one thing today, nail your bracing. Before every rep, take a breath into your belly, hold it, and brace your core like you're about to take a punch. It protects your spine and makes every movement stronger.",
-    "warmup": "2 minutes of bodyweight squats and leg swings to open up the hips. Follow with 10 slow glute bridges on the floor, pausing at the top for two counts each.",
+    "tip": "If you feel lower back strain on the Romanian deadlift, reduce the range of motion and focus on pushing your hips back rather than bending forward. A slight knee bend is fine.",
+    "warmup": "Start with 2 minutes of slow bodyweight squats to wake up your hips and knees. Follow with 10 leg swings each side and 10 hip circles to open up the hip joints before loading.",
     "exercises": [
       {
         "name": "Goblet Squat",
         "sets": "3",
         "reps": "12",
-        "notes": "Hold one dumbbell vertically at your chest. Drive knees out, sit deep, and stand tall. Pause one count at the bottom to build control."
+        "notes": "Hold one dumbbell vertically at your chest. Sit back and down, keeping your chest tall and knees tracking over your toes. Pause one second at the bottom."
       },
       {
-        "name": "Romanian Deadlift",
+        "name": "Romanian Deadlift (Dumbbell)",
         "sets": "3",
         "reps": "10",
-        "notes": "Hold dumbbells in front of your thighs. Hinge at the hips, keep a soft knee, and lower until you feel a stretch in the hamstrings. Drive hips forward to stand."
+        "notes": "Hold a dumbbell in each hand at your hips. Push hips back, keep back flat, and lower until you feel a stretch in your hamstrings. Drive hips forward to stand."
       },
       {
         "name": "Reverse Lunge",
         "sets": "3",
         "reps": "8 each leg",
-        "notes": "Step back, not forward. This is easier on the knees. Keep your front shin vertical and your torso upright. Hold dumbbells at your sides for added load."
+        "notes": "Step straight back, lower your back knee toward the floor without touching, then drive through your front heel to return. Keep your torso upright."
       },
       {
-        "name": "Sumo Squat with Dumbbell",
+        "name": "Glute Bridge",
         "sets": "3",
-        "reps": "12",
-        "notes": "Wide stance, toes angled out at 45 degrees. Hold one dumbbell between your legs. Drive through your heels and squeeze your glutes at the top."
+        "reps": "15",
+        "notes": "Lie on your back, feet flat on the floor hip-width apart. Drive through your heels, squeeze your glutes at the top, and hold for one second. Add a dumbbell across hips to progress."
       },
       {
-        "name": "Single-Leg Glute Bridge",
-        "sets": "3",
-        "reps": "10 each leg",
-        "notes": "Lie on your back, one foot flat on the floor, the other extended. Drive through the heel to lift your hips. Pause one count at the top. No weight needed."
+        "name": "Lateral Squat",
+        "sets": "2",
+        "reps": "8 each side",
+        "notes": "Stand with feet wide. Shift weight to one side, bending that knee while keeping the other leg straight. Push back to center. Bodyweight only is fine for beginners."
       }
     ],
     "exerciseText": "",
-    "cooldown": "Finish with a 60-second standing quad stretch on each side and a 90-second deep hip flexor stretch in a half-kneeling position. Breathe slowly and let it release.",
-    "description": "Warmup: 2 minutes of bodyweight squats and leg swings to open up the hips. Follow with 10 slow glute bridges on the floor, pausing at the top for two counts each. Goblet Squat: 3 sets x 12 — Hold one dumbbell vertically at your chest. Drive knees out, sit deep, and stand tall. Pause one count at the bottom to build control. Romanian Deadlift: 3 sets x 10 — Hold dumbbells in front of your thighs. Hinge at the hips, keep a soft knee, and lower until you feel a stretch in the hamstrings. Drive hips forward to stand. Reverse Lunge: 3 sets x 8 each leg — Step back, not forward. This is easier on the knees. Keep your front shin vertical and your torso upright. Hold dumbbells at your sides for added load. Sumo Squat with Dumbbell: 3 sets x 12 — Wide stance, toes angled out at 45 degrees. Hold one dumbbell between your legs. Drive through your heels and squeeze your glutes at the top. Single-Leg Glute Bridge: 3 sets x 10 each leg — Lie on your back, one foot flat on the floor, the other extended. Drive through the heel to lift your hips. Pause one count at the top. No weight needed. Cooldown: Finish with a 60-second standing quad stretch on each side and a 90-second deep hip flexor stretch in a half-kneeling position. Breathe slowly and let it release."
+    "cooldown": "Finish with a 60-second standing quad stretch each side, then a 60-second seated hamstring stretch with legs extended. Breathe slowly and let your heart rate come down.",
+    "description": "Warmup: Start with 2 minutes of slow bodyweight squats to wake up your hips and knees. Follow with 10 leg swings each side and 10 hip circles to open up the hip joints before loading. Goblet Squat: 3 sets x 12 — Hold one dumbbell vertically at your chest. Sit back and down, keeping your chest tall and knees tracking over your toes. Pause one second at the bottom. Romanian Deadlift (Dumbbell): 3 sets x 10 — Hold a dumbbell in each hand at your hips. Push hips back, keep back flat, and lower until you feel a stretch in your hamstrings. Drive hips forward to stand. Reverse Lunge: 3 sets x 8 each leg — Step straight back, lower your back knee toward the floor without touching, then drive through your front heel to return. Keep your torso upright. Glute Bridge: 3 sets x 15 — Lie on your back, feet flat on the floor hip-width apart. Drive through your heels, squeeze your glutes at the top, and hold for one second. Add a dumbbell across hips to progress. Lateral Squat: 2 sets x 8 each side — Stand with feet wide. Shift weight to one side, bending that knee while keeping the other leg straight. Push back to center. Bodyweight only is fine for beginners. Cooldown: Finish with a 60-second standing quad stretch each side, then a 60-second seated hamstring stretch with legs extended. Breathe slowly and let your heart rate come down."
   },
   "meal": {
-    "id": "fc0be9e0-ea5b-4722-9d81-198f551a0d4a",
-    "title": "Beef Jerky & Sharp Cheddar Snack Pack",
-    "description": "Portable, shelf-stable protein and fat combo designed to fuel strength athletes between workouts or as a quick desk snack. The combination of beef jerky's concentrated protein and aged cheddar's calcium supports muscle maintenance and bone density.",
-    "meal_type": "snack",
-    "macro_profile": "high_protein",
+    "id": "fed868bf-f822-446d-9e47-430744c43b7c",
+    "title": "Ground Turkey Tacos with Rice",
+    "description": "Seasoned turkey in corn tortillas with lettuce, cheddar and salsa, plus rice on the side.",
+    "meal_type": "dinner",
+    "macro_profile": "balanced",
     "difficulty": "easy",
-    "cuisine": "american",
-    "calories": 180,
-    "protein_g": 22,
-    "carbs_g": 2,
-    "fat_g": 9,
+    "cuisine": "",
+    "calories": 586,
+    "protein_g": 36,
+    "carbs_g": 70,
+    "fat_g": 19,
     "fiber_g": 0,
-    "prep_minutes": 0,
-    "cook_minutes": 0,
+    "prep_minutes": 5,
+    "cook_minutes": 15,
     "ingredients": [
-      "50g beef jerky (3-4 strips)",
-      "30g sharp aged cheddar (1 oz)"
+      "4½ oz 93% lean ground turkey",
+      "1 tsp chili powder (or taco seasoning)",
+      "3 corn tortillas (6\")",
+      "¾ cup cooked white rice",
+      "½ cup shredded lettuce",
+      "2 tbsp shredded cheddar",
+      "2 tbsp salsa",
+      "Lime, cilantro"
     ],
-    "instructions": "1. Open jerky package.\n2. Portion cheddar into a small container or wrap in parchment.\n3. Pack together for a grab-and-go snack.",
-    "tip": "Buy jerky in bulk from Costco or online to cut costs. Choose low-sugar varieties (under 4g per serving) to avoid unnecessary carbs between meals.",
+    "instructions": "1. Brown the turkey in a nonstick skillet 6–8 minutes, add the seasoning and a splash of water and simmer 2 minutes. 2. Warm the tortillas. 3. Fill with turkey, lettuce, cheddar and salsa; serve the rice on the side.",
+    "tip": "",
     "goal_affinity": [
-      "strength",
-      "general_fitness"
+      "general_fitness",
+      "endurance"
     ],
     "image_url": ""
   }
