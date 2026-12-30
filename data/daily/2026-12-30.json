@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday, December 30, 2026",
+  "generatedAt": "2026-12-30T11:01:57.156Z",
+  "articles": [
+    {
+      "category": "GUT HEALTH",
+      "topic": "gut bacteria stool cancer detection",
+      "headline": "A Stool Sample Can Catch Colorectal Cancer 90% of the Time",
+      "body": "Geneva researchers trained an AI model on detailed gut bacteria patterns and found it detected colorectal cancer in 90% of cases using just a stool sample. That rivals the 94% detection rate of colonoscopy and beats every other non-invasive method. The breakthrough used machine learning to identify subtle bacterial subspecies differences that standard species-level analysis misses. A clinical trial is next to see which cancer stages and lesions the method can catch.",
+      "takeaway": "A stool test based on gut bacteria analysis could soon offer a less invasive way to screen for colorectal cancer that's nearly as effective as colonoscopy.",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "pexelsQuery": "stool sample test laboratory",
+      "photo": {
+        "url": "https://images.pexels.com/photos/9628850/pexels-photo-9628850.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/9628850/pexels-photo-9628850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Ivan S",
+        "photographerUrl": "https://www.pexels.com/@ivan-s",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-shot-of-test-tubes-9628850/",
+        "avgColor": "#999592"
+      }
+    },
+    {
+      "category": "RECOVERY",
+      "topic": "caffeine post-exercise sleep impact",
+      "headline": "Caffeine Doesn't Help You Recover—It Might Hurt Your Sleep",
+      "body": "Randomized evidence does not show that acute caffeine accelerates recovery after exercise. A December 2026 systematic review found that caffeine may impair sleep, does not clearly improve perceptual or physiological recovery, and may impair sleep after evening workouts. The key finding: while caffeine might modestly boost functional performance during recovery, the sleep hit isn't worth it. If you're tempted by coffee after hard training, stick to morning sessions only.",
+      "takeaway": "Skip post-workout caffeine, especially before evening training. It won't speed recovery and will likely worsen your next night's sleep.",
+      "source": "Frontiers in Physiology",
+      "sourceUrl": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1960273/full",
+      "pexelsQuery": "coffee cup morning caffeine",
+      "photo": {
+        "url": "https://images.pexels.com/photos/12125694/pexels-photo-12125694.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/12125694/pexels-photo-12125694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Duygu  M",
+        "photographerUrl": "https://www.pexels.com/@duygu-m-3564360",
+        "photoPageUrl": "https://www.pexels.com/photo/a-close-up-shot-of-a-cup-of-coffee-12125694/",
+        "avgColor": "#403D36"
+      }
+    },
+    {
+      "category": "SUPPLEMENTS",
+      "topic": "selenium inflammation immune resolution",
+      "headline": "One Mineral Flips Your Immune System's \"Off\" Switch for Inflammation",
+      "body": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. When you get enough dietary selenium, your immune cells produce selenoprotein W, which triggers immune cells to clean up cellular debris left behind after inflammation. The discovery was made in mouse models and human immune cells. If your diet is low in selenium-rich foods like Brazil nuts, seafood, and eggs, it might be harder for your body to turn off the inflammatory switch.",
+      "takeaway": "Make sure you're getting adequate dietary selenium—it's essential for helping your body actually resolve inflammation, not just suppress it.",
+      "source": "Penn State / Science Advances",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "pexelsQuery": "brazil nuts seafood eggs food",
+      "product": {
+        "id": "sup-002",
+        "name": "Nordic Naturals Omega-3 Fish Oil",
+        "brand": "Nordic Naturals",
+        "asin": "B002CQU564",
+        "url": "https://www.amazon.com/dp/B002CQU564?tag=chrisolson04-20",
+        "category": "supplements",
+        "price_range": "$$",
+        "keywords": [
+          "fish oil",
+          "omega-3",
+          "heart health",
+          "brain health",
+          "inflammation",
+          "supplement",
+          "DHA",
+          "EPA",
+          "recovery"
+        ],
+        "blurb": "Not all fish oil is equal. Nordic Naturals is the standard."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/32655177/pexels-photo-32655177.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/32655177/pexels-photo-32655177.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Daigoro Folz",
+        "photographerUrl": "https://www.pexels.com/@daigofotos",
+        "photoPageUrl": "https://www.pexels.com/photo/delicious-brazilian-feijoada-with-sides-32655177/",
+        "avgColor": "#BB9F93"
+      }
+    },
+    {
+      "category": "STRESS",
+      "topic": "resilience building interventions adults",
+      "headline": "Resilience Training Actually Works—Here's the Evidence",
+      "body": "A systematic review and network meta-analysis of 150 randomized controlled trials with 13,657 participants showed an overall positive effect of interventions on resilience outcomes relative to controls. The interventions ranged from cognitive training to mindfulness to social support programs. Intervention type, training duration and training sessions emerged as significant moderators—meaning the right approach, done long enough, really sticks. If you're feeling overwhelmed, structured resilience work isn't just feel-good talk. It's proven.",
+      "takeaway": "Deliberate resilience training works. Find an approach that fits your life and commit to it consistently—that's what moves the needle.",
+      "source": "npj Mental Health Research",
+      "sourceUrl": "https://www.nature.com/articles/s44184-026-00262-x",
+      "pexelsQuery": "meditation mindfulness resilience training",
+      "photo": {
+        "url": "https://images.pexels.com/photos/8711309/pexels-photo-8711309.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8711309/pexels-photo-8711309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "RDNE Stock project",
+        "photographerUrl": "https://www.pexels.com/@rdne",
+        "photoPageUrl": "https://www.pexels.com/photo/thumb-touching-index-finger-8711309/",
+        "avgColor": "#C5BBB9"
+      }
+    }
+  ],
+  "quote": {
+    "text": "Mental will is a muscle that needs exercise, just like the muscles of the body.",
+    "author": "Lynn Jennings",
+    "context": "Olympic distance runner who won multiple national championships in cross-country and track."
+  },
+  "workout": {
+    "id": "af9f3777-6c73-4dc1-a767-eef345b48909",
+    "todayType": "LOWER",
+    "type": "STRENGTH",
+    "sport": "strength",
+    "workoutType": "lower",
+    "title": "Hinge, Squat & Press: Lower-Body Power in 30",
+    "difficulty": "Intermediate",
+    "duration": "30 min",
+    "equipment": [
+      "dumbbells"
+    ],
+    "trainingZone": "mixed",
+    "tags": [
+      "hinge_dominant",
+      "lower_body",
+      "minimal_equipment",
+      "muscle_gain",
+      "squat_dominant",
+      "under_30_min"
+    ],
+    "tip": "If your lower back rounds at the bottom of a Romanian deadlift, shorten your range of motion. Control beats depth every time, especially when you're tired at rep 10.",
+    "warmup": "Spend 3 minutes doing bodyweight leg swings, hip circles, and slow air squats to 90 degrees. Finish with 10 glute bridges on the floor to activate the posterior chain before you load it.",
+    "exercises": [
+      {
+        "name": "Dumbbell Romanian Deadlift",
+        "sets": "3",
+        "reps": "10",
+        "notes": "Hinge at the hips, not the waist. Feel the hamstrings load before you drive back up. Keep the dumbbells close to your legs throughout."
+      },
+      {
+        "name": "Goblet Squat with Pause",
+        "sets": "3",
+        "reps": "10",
+        "notes": "Hold one dumbbell at your chest. Pause for 2 seconds at the bottom of each rep. This kills momentum and forces real quad and glute work."
+      },
+      {
+        "name": "Reverse Lunge with Knee Drive",
+        "sets": "3",
+        "reps": "8 each leg",
+        "notes": "Step back and lower your rear knee toward the floor, then drive the rear knee forward as you return to standing. Works balance, glutes, and hip flexors in one shot."
+      },
+      {
+        "name": "Single-Leg Glute Bridge",
+        "sets": "3",
+        "reps": "12 each leg",
+        "notes": "Lie on your back, one foot flat on the floor. Drive through that heel to lift your hips. Squeeze hard at the top for one second. Use a dumbbell across your hip for more resistance."
+      },
+      {
+        "name": "Dumbbell Sumo Squat",
+        "sets": "3",
+        "reps": "12",
+        "notes": "Wide stance, toes turned out 30 to 45 degrees. Hold one dumbbell with both hands between your legs. Drive your knees out and sit deep. Great for inner thighs and glutes."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "Finish with 60 seconds of standing quad stretch per leg and a 90-second seated figure-four glute stretch on each side. Your hips will thank you tomorrow.",
+    "description": "Warmup: Spend 3 minutes doing bodyweight leg swings, hip circles, and slow air squats to 90 degrees. Finish with 10 glute bridges on the floor to activate the posterior chain before you load it. Dumbbell Romanian Deadlift: 3 sets x 10 — Hinge at the hips, not the waist. Feel the hamstrings load before you drive back up. Keep the dumbbells close to your legs throughout. Goblet Squat with Pause: 3 sets x 10 — Hold one dumbbell at your chest. Pause for 2 seconds at the bottom of each rep. This kills momentum and forces real quad and glute work. Reverse Lunge with Knee Drive: 3 sets x 8 each leg — Step back and lower your rear knee toward the floor, then drive the rear knee forward as you return to standing. Works balance, glutes, and hip flexors in one shot. Single-Leg Glute Bridge: 3 sets x 12 each leg — Lie on your back, one foot flat on the floor. Drive through that heel to lift your hips. Squeeze hard at the top for one second. Use a dumbbell across your hip for more resistance. Dumbbell Sumo Squat: 3 sets x 12 — Wide stance, toes turned out 30 to 45 degrees. Hold one dumbbell with both hands between your legs. Drive your knees out and sit deep. Great for inner thighs and glutes. Cooldown: Finish with 60 seconds of standing quad stretch per leg and a 90-second seated figure-four glute stretch on each side. Your hips will thank you tomorrow."
+  },
+  "meal": {
+    "id": "efb9898b-7a32-4c52-a799-a93409bcfc41",
+    "title": "Seared Tuna and Edamame Rice Bowl",
+    "description": "Canned solid albacore works just as well as fresh for this bowl on a busy weekday. Keep a few cans in your pantry and this goes from zero to done in under ten minutes.",
+    "meal_type": "lunch",
+    "macro_profile": "high_protein",
+    "difficulty": "easy",
+    "cuisine": "",
+    "calories": 520,
+    "protein_g": 46,
+    "carbs_g": 42,
+    "fat_g": 14,
+    "fiber_g": 0,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "ingredients": [],
+    "instructions": "Ingredients:\n2 sushi-grade or canned solid albacore tuna steaks (6 oz total) OR 2 cans solid white albacore tuna in water, drained\n1 cup cooked brown rice or jasmine rice\n1/2 cup shelled edamame (frozen and thawed)\n1/4 cucumber, thinly sliced\n1/4 avocado, sliced\n2 tbsp low-sodium soy sauce or tamari\n1 tsp sesame oil\n1 tsp rice vinegar\n1/2 tsp grated ginger (fresh or jarred)\n1 tsp sesame seeds\nOptional: red pepper flakes, sliced green onion\n\nInstructions:\n1. If using fresh tuna: pat dry and season lightly with salt. Heat a dry skillet over high heat, sear tuna 60 to 90 seconds per side until just opaque on the outside. Slice. If using canned tuna: drain well and flake. 2. Whisk together soy sauce, sesame oil, rice vinegar, and ginger in a small bowl to make the dressing. 3. Build the bowl: rice on the bottom, then tuna, edamame, cucumber, and avocado arranged on top. 4. Drizzle dressing over everything, finish with sesame seeds and optional toppings.",
+    "tip": "",
+    "goal_affinity": [],
+    "image_url": ""
+  }
+}
