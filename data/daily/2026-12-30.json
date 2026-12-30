@@ -1,131 +1,17 @@
 {
   "date": "2026-12-30",
   "dateLabel": "Wednesday, December 30, 2026",
-  "generatedAt": "2026-12-30T20:37:51.649Z",
+  "generatedAt": "2026-12-30T23:32:09.962Z",
   "articles": [
     {
-      "category": "SUPPLEMENTS",
-      "topic": "Caffeine dosing timing endurance performance",
-      "headline": "Caffeine Works Best at 3–6 mg Per Kg. Here's Your Actual Timing Window.",
-      "body": "New 2026 research confirms what coaches have long suspected: caffeine's performance edge is real, but only if you get the dose and timing right. The sweet spot is 3–6 mg per kilogram of body weight, taken 45–60 minutes before exercise. Peak blood concentration hits that window, and benefits last 3–5 hours. The catch: endurance athletes see the most consistent gains (2–4% improvement in time trials), while strength athletes get less reliable results. Daily coffee drinkers don't lose the effect, but mega-doses above 9 mg/kg add side effects without extra speed.",
-      "takeaway": "Take 3–6 mg caffeine per kg of bodyweight about an hour before your hardest endurance work. Timing matters more than you think.",
-      "source": "Frontiers in Physiology",
-      "sourceUrl": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1871149/full",
-      "pexelsQuery": "coffee cup black athletic training",
-      "product": {
-        "id": "nut-001",
-        "name": "Skratch Labs Hydration Mix",
-        "brand": "Skratch Labs",
-        "asin": "B075NDRY1C",
-        "url": "https://www.amazon.com/dp/B075NDRY1C?tag=chrisolson04-20",
-        "category": "nutrition",
-        "price_range": "$$",
-        "keywords": [
-          "hydration",
-          "electrolytes",
-          "running",
-          "cycling",
-          "triathlon",
-          "endurance",
-          "sports drink",
-          "fueling"
-        ],
-        "blurb": "Clean hydration without artificial junk. What Chris uses on long training days."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/917654/pexels-photo-917654.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/917654/pexels-photo-917654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Andrea Piacquadio",
-        "photographerUrl": "https://www.pexels.com/@olly",
-        "photoPageUrl": "https://www.pexels.com/photo/woman-in-red-scoop-neck-tank-top-holding-white-mug-917654/",
-        "avgColor": "#8E8077"
-      }
-    },
-    {
-      "category": "TRAINING",
-      "topic": "Global trunk strength rowing power performance",
-      "headline": "Core Training Beats Isolation Drills for Young Rowers.",
-      "body": "A 2026 study comparing two approaches to trunk strength in adolescent rowers found global trunk training (GST) delivered bigger gains than isolated exercises. After six weeks, the GST group showed greater improvements in bench press, leg press, and actual rowing ergometer performance. Rowers aren't built by isolating muscles—they're built by training movement patterns that force the whole core to stabilize and transmit force from legs through upper body. The lesson applies beyond rowing: total-body, integrated training beats the isolation game.",
-      "takeaway": "Train your core as a system, not separate pieces. Compound movements transfer better to real performance.",
-      "source": "PLOS ONE",
-      "sourceUrl": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0343291&type=printable",
-      "pexelsQuery": "rowing machine athlete water sport",
-      "product": {
-        "id": "str-001",
-        "name": "Gymnastic Rings - Double Circle Wood",
-        "brand": "Double Circle",
-        "asin": "B076X32LFY",
-        "url": "https://www.amazon.com/dp/B076X32LFY?tag=chrisolson04-20",
-        "category": "strength",
-        "price_range": "$",
-        "keywords": [
-          "gymnastics",
-          "rings",
-          "strength",
-          "bodyweight",
-          "upper body",
-          "pull-ups",
-          "dips",
-          "core",
-          "home gym"
-        ],
-        "blurb": "Chris trains on rings 2x per week. The most effective upper body tool that fits in a bag."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/3682409/pexels-photo-3682409.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/3682409/pexels-photo-3682409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Patrick Case",
-        "photographerUrl": "https://www.pexels.com/@case-originals",
-        "photoPageUrl": "https://www.pexels.com/photo/people-paddling-on-white-row-boat-3682409/",
-        "avgColor": "#9B9D88"
-      }
-    },
-    {
-      "category": "SLEEP",
-      "topic": "Morning daylight deep sleep circadian rhythm",
-      "headline": "30 Minutes of Morning Light Cuts Sleep Latency by 8 Minutes. This Changes Everything.",
-      "body": "Night-shift workers who got at least 30 minutes of morning daylight exposure before 10 a.m. showed dramatic sleep improvements in a December 2026 study across 356 workers. Deep sleep increased from 14.2% to 18.6% of total sleep time. Sleep onset latency fell from 27 to 19 minutes. Total sleep time rose 24 minutes per night. The mechanism is simple: morning light resets the circadian clock, telling your body when to release melatonin at night. It works even on cloudy days—outdoor light is 10x brighter than indoor environments. This free intervention has measurable physiological effects.",
-      "takeaway": "Get outside for 30 minutes of natural light before 10 a.m. It's the single most effective lever for better sleep timing and depth.",
-      "source": "The Operator Magazine",
-      "sourceUrl": "https://theoperatormagazine.com/blog/morning-daylight-improves-deep-sleep-shift-workers-december-2026/",
-      "pexelsQuery": "sunrise morning light outdoor person",
-      "product": {
-        "id": "slp-002",
-        "name": "Manta Sleep Mask",
-        "brand": "Manta",
-        "asin": "B07PRG2CQY",
-        "url": "https://www.amazon.com/dp/B07PRG2CQY?tag=chrisolson04-20",
-        "category": "sleep",
-        "price_range": "$",
-        "keywords": [
-          "sleep",
-          "light blocking",
-          "blackout",
-          "travel",
-          "sleep quality",
-          "melatonin",
-          "recovery"
-        ],
-        "blurb": "Total darkness is one of the highest-leverage sleep improvements you can make."
-      },
-      "photo": {
-        "url": "https://images.pexels.com/photos/14772093/pexels-photo-14772093.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/14772093/pexels-photo-14772093.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Thượng Hy",
-        "photographerUrl": "https://www.pexels.com/@th-ng-hy-390169813",
-        "photoPageUrl": "https://www.pexels.com/photo/a-man-in-black-jacket-standing-on-mountain-while-taking-picture-14772093/",
-        "avgColor": "#3C3C48"
-      }
-    },
-    {
-      "category": "STRESS",
-      "topic": "Exercise acute stress physiological recovery",
-      "headline": "10 Minutes of Hard Exercise After Stress Drops Blood Pressure and Anxiety.",
-      "body": "A 2026 randomized controlled trial found that 10 minutes of aerobic exercise at 70% VO2max immediately after acute psychological stress significantly attenuated the stress response. Stressor-evoked blood pressure and heart rate were lower in the exercise group. Participants reported less somatic anxiety and tolerated the stress better. The mechanism appears to be a time-sensitive window: exercise flips stress-induced brain changes in hypothalamic neurons before they calcify into lasting threat sensitivity. Delayed exercise was less effective. The implication is radical: exercise isn't just recovery—it's active stress management when timed right.",
-      "takeaway": "If you face high stress, move hard within an hour. That window is when your nervous system is most responsive to exercise's reset effect.",
-      "source": "Psychophysiology",
-      "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.70353",
-      "pexelsQuery": "person running sprinting intensity workout",
+      "category": "WEARABLES & TECH",
+      "topic": "Multimodal wearables detect health earlier",
+      "headline": "Combining Multiple Sensors Catches Disease Before You Feel Sick",
+      "body": "New research on multimodal wearable devices shows that combining different sensor data—heart rate, blood flow, movement patterns—catches health changes much earlier than single metrics alone. A December 2026 scoping review found that devices measuring multiple signals simultaneously can detect everything from stress to early signs of infection before symptoms appear. The catch: most studies still use small samples. But the trajectory is clear. Your next-gen smartwatch isn't just tracking steps anymore.",
+      "takeaway": "Wearables combining multiple sensor types outperform single-metric trackers for early disease detection, though larger studies are still needed.",
+      "source": "Journal of Medical Internet Research",
+      "sourceUrl": "https://www.jmir.org/2026/1/e98713/",
+      "pexelsQuery": "smartwatch wearable technology",
       "product": {
         "id": "watch-001",
         "name": "Garmin Forerunner 255",
@@ -148,109 +34,209 @@
         "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
       },
       "photo": {
-        "url": "https://images.pexels.com/photos/36429592/pexels-photo-36429592.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "squareUrl": "https://images.pexels.com/photos/36429592/pexels-photo-36429592.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "photographer": "Willians Huerta",
-        "photographerUrl": "https://www.pexels.com/@willians-huerta-2157111846",
-        "photoPageUrl": "https://www.pexels.com/photo/athletic-male-runner-in-action-outdoors-36429592/",
-        "avgColor": "#7E756E"
+        "url": "https://images.pexels.com/photos/267391/pexels-photo-267391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/267391/pexels-photo-267391.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Pixabay",
+        "photographerUrl": "https://www.pexels.com/@pixabay",
+        "photoPageUrl": "https://www.pexels.com/photo/person-in-blue-long-sleeve-shirt-using-smart-watch-267391/",
+        "avgColor": "#68919C"
+      }
+    },
+    {
+      "category": "STRESS",
+      "topic": "Nature therapy works better together",
+      "headline": "Walking Outdoors Plus Mindfulness Beats Either One Alone",
+      "body": "A 2026 randomized controlled trial found that combining nature therapy with mindfulness significantly improved positive mood, while doing either practice alone only reduced negative mood. The American College of Lifestyle Medicine formally added this combo to their stress-management pillars this year. The mechanism: nature regulates your nervous system while mindfulness keeps your attention anchored. Individually they work. Together they're more powerful. For busy professionals, this means a 20-minute walk outside with structured breathing—not aimless scrolling.",
+      "takeaway": "Nature exposure plus structured mindfulness together improves positive mood more than either intervention alone.",
+      "source": "American College of Lifestyle Medicine 2026 Guidelines",
+      "sourceUrl": "https://topdoctormagazine.com/doctor/stress-management-techniques-doctor-backed/",
+      "pexelsQuery": "person walking in nature forest",
+      "product": {
+        "id": "book-004",
+        "name": "80/20 Running - Matt Fitzgerald Audiobook",
+        "brand": "Matt Fitzgerald",
+        "asin": "B071D4481W",
+        "url": "https://www.amazon.com/dp/B071D4481W?tag=chrisolson04-20",
+        "category": "books",
+        "price_range": "$$",
+        "keywords": [
+          "running",
+          "training",
+          "zone 2",
+          "easy running",
+          "book",
+          "audiobook",
+          "marathon",
+          "performance"
+        ],
+        "blurb": "Why 80% of your running should be easy. The science behind training smarter."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/4238910/pexels-photo-4238910.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/4238910/pexels-photo-4238910.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Roman Kaiuk🇺🇦",
+        "photographerUrl": "https://www.pexels.com/@romakaiuk",
+        "photoPageUrl": "https://www.pexels.com/photo/person-in-black-coat-walking-on-pathway-between-trees-4238910/",
+        "avgColor": "#9B9290"
+      }
+    },
+    {
+      "category": "MOBILITY",
+      "topic": "Stretching still builds range of motion",
+      "headline": "If You Want Better Flexibility, Stretching Actually Works",
+      "body": "A December 2026 meta-analysis of 77 studies covering nearly 200 effect sizes confirms what coaches have always known: consistent stretching improves range of motion. Static stretching and proprioceptive neuromuscular facilitation (PNF) produced greater gains than ballistic or dynamic stretching. The improvements weren't dramatic in any single study, but they were consistent. One interesting finding: people who maintain mobility training into their sixties retain 85-90 percent of their young adult range. Neglect it and decline accelerates. The science backs the work.",
+      "takeaway": "Static stretching and PNF stretching produce moderate but reliable improvements in range of motion across healthy adults.",
+      "source": "Journal of Exercise Science and Fitness",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13914602/",
+      "pexelsQuery": "woman stretching flexibility training",
+      "product": {
+        "id": "rec-001",
+        "name": "TriggerPoint GRID Foam Roller",
+        "brand": "TriggerPoint",
+        "asin": "B0040EGNIU",
+        "url": "https://www.amazon.com/dp/B0040EGNIU?tag=chrisolson04-20",
+        "category": "recovery",
+        "price_range": "$",
+        "keywords": [
+          "foam roller",
+          "recovery",
+          "muscle soreness",
+          "flexibility",
+          "mobility",
+          "IT band",
+          "running",
+          "triathlon"
+        ],
+        "blurb": "Five minutes of rolling saves hours of stiffness. Non-negotiable on hard training days."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/3822452/pexels-photo-3822452.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/3822452/pexels-photo-3822452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Elina Fairytale",
+        "photographerUrl": "https://www.pexels.com/@elly-fairytale",
+        "photoPageUrl": "https://www.pexels.com/photo/woman-in-white-tank-top-and-gray-leggings-lying-on-floor-3822452/",
+        "avgColor": "#89776D"
+      }
+    },
+    {
+      "category": "HEART HEALTH",
+      "topic": "Heart's contraction blocks its own repair",
+      "headline": "Why Your Heart Struggles to Heal—and How to Change That",
+      "body": "A December 2026 study in Nature Cardiovascular Research reveals why adult hearts can't regenerate like younger ones: the act of beating itself suppresses repair genes. The mechanical stress of contraction prioritizes continuous function over healing, an evolutionary trade-off that worked fine until you got sick or injured. Using heart cells from stem cells, engineered tissue, and animal models, researchers showed that temporarily reducing contraction—or modulating energy production—restores regenerative capacity. It's not a treatment yet, but it's a direction. The heart evolved to perform, not to fix itself.",
+      "takeaway": "Muscle contraction mechanically suppresses heart cell regeneration; reducing contractile load could unlock the heart's latent repair capacity.",
+      "source": "Nature Cardiovascular Research",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+      "pexelsQuery": "heart health cardiovascular system",
+      "product": {
+        "id": "watch-001",
+        "name": "Garmin Forerunner 255",
+        "brand": "Garmin",
+        "asin": "B09WTYT878",
+        "url": "https://www.amazon.com/dp/B09WTYT878?tag=chrisolson04-20",
+        "category": "wearables",
+        "price_range": "$$$",
+        "keywords": [
+          "triathlon",
+          "running",
+          "cycling",
+          "swimming",
+          "gps",
+          "watch",
+          "heart rate",
+          "training load",
+          "garmin"
+        ],
+        "blurb": "The watch Chris trains with daily. Tracks every discipline without breaking the bank."
+      },
+      "photo": {
+        "url": "https://images.pexels.com/photos/5340284/pexels-photo-5340284.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/5340284/pexels-photo-5340284.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Puwadon Sang-ngern",
+        "photographerUrl": "https://www.pexels.com/@puwadon-sang-ngern-2168173",
+        "photoPageUrl": "https://www.pexels.com/photo/happy-woman-with-small-heart-near-face-5340284/",
+        "avgColor": "#CFC6BD"
       }
     }
   ],
   "quote": {
-    "text": "We do not rise to the level of our expectations. We fall to the level of our training.",
-    "author": "Archilochus",
-    "context": "Ancient Greek soldier whose insight on how pressure reveals preparation has shaped military and sports training for millennia."
+    "text": "What you are thinking, what shape your mind is in, is what makes the biggest difference of all.",
+    "author": "Willie Mays",
+    "context": "Baseball legend with 660 career home runs, speaking to the primacy of mental state in athletic performance."
   },
   "workout": {
-    "id": "f3b77fe1-8308-4e67-8d07-a4ffafb8cc7c",
+    "id": "53d1b1d3-6d14-4738-a7ec-dc7e301648f0",
     "todayType": "LOWER",
     "type": "STRENGTH",
     "sport": "strength",
     "workoutType": "lower",
-    "title": "Hinge and Hold: Beginner Lower Body Strength",
-    "difficulty": "Beginner",
-    "duration": "30 min",
+    "title": "Back Squat Strength Block: Max-Effort Lower-Body Power",
+    "difficulty": "Intermediate",
+    "duration": "55 min",
     "equipment": [
-      "dumbbells"
+      "barbell",
+      "squat rack",
+      "weight plates"
     ],
-    "trainingZone": "mixed",
+    "trainingZone": "z4",
     "tags": [
-      "beginner_friendly",
-      "hinge_dominant",
+      "barbell_required",
+      "gym_required",
       "lower_body",
-      "minimal_equipment",
-      "squat_dominant",
-      "under_60_min"
+      "muscle_gain"
     ],
-    "tip": "If you feel lower back strain on the Romanian deadlift, reduce the range of motion and focus on pushing your hips back rather than bending forward. A slight knee bend is fine.",
-    "warmup": "Start with 2 minutes of slow bodyweight squats to wake up your hips and knees. Follow with 10 leg swings each side and 10 hip circles to open up the hip joints before loading.",
+    "tip": "On every squat rep, take a full 360-degree brace before unracking — breathe into your belly, not your chest, and hold that tension through the entire descent and drive.",
+    "warmup": "10 min: 2 min walking or light bike; 10 hip circles each direction; 10 glute bridges with 2-sec hold; 10 bodyweight squats with slow 3-sec descent; 1 set × 8 reps goblet squat with light dumbbell; 1 set × 5 reps barbell back squat at 40% 1RM; 1 set × 3 reps at 60% 1RM; 1 set × 2 reps at 72% 1RM — 90 sec rest between buildup sets",
     "exercises": [
       {
-        "name": "Goblet Squat",
-        "sets": "3",
-        "reps": "12",
-        "notes": "Hold one dumbbell vertically at your chest. Sit back and down, keeping your chest tall and knees tracking over your toes. Pause one second at the bottom."
+        "name": "Back Squat",
+        "sets": "5",
+        "reps": "3–5 @ 82–85% 1RM",
+        "notes": "Set 1–2 aim for 5 reps; sets 3–5 aim for 3–4 reps as fatigue accumulates. Break at hips and knees simultaneously, keep chest tall, drive through mid-foot on the way up. Rest 3–4 min between sets — this is a strength session, not conditioning. If bar speed slows dramatically on rep 3, terminate the set."
       },
       {
-        "name": "Romanian Deadlift (Dumbbell)",
+        "name": "Romanian Deadlift",
         "sets": "3",
-        "reps": "10",
-        "notes": "Hold a dumbbell in each hand at your hips. Push hips back, keep back flat, and lower until you feel a stretch in your hamstrings. Drive hips forward to stand."
+        "reps": "8 @ RPE 7–8",
+        "notes": "Load moderately — approximately 55–60% of your deadlift 1RM. Push hips back as a hinge, not a squat. Lower until you feel a deep hamstring stretch, then drive hips through to full lockout. Keep a neutral spine throughout. Rest 90 sec between sets."
       },
       {
-        "name": "Reverse Lunge",
-        "sets": "3",
-        "reps": "8 each leg",
-        "notes": "Step straight back, lower your back knee toward the floor without touching, then drive through your front heel to return. Keep your torso upright."
-      },
-      {
-        "name": "Glute Bridge",
-        "sets": "3",
-        "reps": "15",
-        "notes": "Lie on your back, feet flat on the floor hip-width apart. Drive through your heels, squeeze your glutes at the top, and hold for one second. Add a dumbbell across hips to progress."
-      },
-      {
-        "name": "Lateral Squat",
+        "name": "Goblet Squat Tempo Hold",
         "sets": "2",
-        "reps": "8 each side",
-        "notes": "Stand with feet wide. Shift weight to one side, bending that knee while keeping the other leg straight. Push back to center. Bodyweight only is fine for beginners."
+        "reps": "8 @ 3-sec descent, 2-sec pause at bottom",
+        "notes": "Use a moderate dumbbell (35–55 lb). This is an accessory finisher to reinforce squat depth and bracing patterns without taxing the CNS further. Focus on knee tracking and maintaining an upright torso at the bottom position."
       }
     ],
     "exerciseText": "",
-    "cooldown": "Finish with a 60-second standing quad stretch each side, then a 60-second seated hamstring stretch with legs extended. Breathe slowly and let your heart rate come down.",
-    "description": "Warmup: Start with 2 minutes of slow bodyweight squats to wake up your hips and knees. Follow with 10 leg swings each side and 10 hip circles to open up the hip joints before loading. Goblet Squat: 3 sets x 12 — Hold one dumbbell vertically at your chest. Sit back and down, keeping your chest tall and knees tracking over your toes. Pause one second at the bottom. Romanian Deadlift (Dumbbell): 3 sets x 10 — Hold a dumbbell in each hand at your hips. Push hips back, keep back flat, and lower until you feel a stretch in your hamstrings. Drive hips forward to stand. Reverse Lunge: 3 sets x 8 each leg — Step straight back, lower your back knee toward the floor without touching, then drive through your front heel to return. Keep your torso upright. Glute Bridge: 3 sets x 15 — Lie on your back, feet flat on the floor hip-width apart. Drive through your heels, squeeze your glutes at the top, and hold for one second. Add a dumbbell across hips to progress. Lateral Squat: 2 sets x 8 each side — Stand with feet wide. Shift weight to one side, bending that knee while keeping the other leg straight. Push back to center. Bodyweight only is fine for beginners. Cooldown: Finish with a 60-second standing quad stretch each side, then a 60-second seated hamstring stretch with legs extended. Breathe slowly and let your heart rate come down."
+    "cooldown": "8 min: 60-sec standing quad stretch each leg; 60-sec kneeling hip flexor stretch each side; 60-sec supine hamstring pull with strap or towel each leg; 60-sec figure-four glute stretch each side; 30-sec deep squat hang (bodyweight, hands on rack)",
+    "description": "This session is built for the strength phase, anchored by heavy back squats at 82–85% 1RM across 5 working sets of 3–5 reps. The goal is maximal force production, neural drive, and lower-body structural strength. Romanian deadlifts follow as a posterior chain accessory to reinforce hip hinge mechanics and hamstring hypertrophy under load."
   },
   "meal": {
-    "id": "fed868bf-f822-446d-9e47-430744c43b7c",
-    "title": "Ground Turkey Tacos with Rice",
-    "description": "Seasoned turkey in corn tortillas with lettuce, cheddar and salsa, plus rice on the side.",
-    "meal_type": "dinner",
-    "macro_profile": "balanced",
+    "id": "fe8c75c1-40c0-44a2-8f7f-614905f1db1a",
+    "title": "Date & Cashew Butter Energy Bites",
+    "description": "No-bake bites made from Medjool dates, cashew butter, and a pinch of cinnamon—pure carb and fat fuel in handheld form. Endurance athletes love these for reliable energy that's easy to digest 45 minutes before a long effort.",
+    "meal_type": "pre_workout",
+    "macro_profile": "high_carb",
     "difficulty": "easy",
-    "cuisine": "",
-    "calories": 586,
-    "protein_g": 36,
-    "carbs_g": 70,
-    "fat_g": 19,
-    "fiber_g": 0,
-    "prep_minutes": 5,
-    "cook_minutes": 15,
+    "cuisine": "american",
+    "calories": 203,
+    "protein_g": 3,
+    "carbs_g": 39,
+    "fat_g": 6,
+    "fiber_g": 3,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
     "ingredients": [
-      "4½ oz 93% lean ground turkey",
-      "1 tsp chili powder (or taco seasoning)",
-      "3 corn tortillas (6\")",
-      "¾ cup cooked white rice",
-      "½ cup shredded lettuce",
-      "2 tbsp shredded cheddar",
-      "2 tbsp salsa",
-      "Lime, cilantro"
+      "8 Medjool dates",
+      "3 tbsp natural cashew butter",
+      "1/4 tsp ground cinnamon",
+      "pinch of sea salt"
     ],
-    "instructions": "1. Brown the turkey in a nonstick skillet 6–8 minutes, add the seasoning and a splash of water and simmer 2 minutes. 2. Warm the tortillas. 3. Fill with turkey, lettuce, cheddar and salsa; serve the rice on the side.",
-    "tip": "",
+    "instructions": "1. Remove pits from dates and chop roughly.\n2. Blend or food-process dates and cashew butter until sticky and well combined.\n3. Fold in cinnamon and salt.\n4. Roll into 6 equal balls (approximately 2 bites per ball).\n5. Store in an airtight container in the fridge for up to 5 days.",
+    "tip": "Make a full batch on Sunday—grab one 30–45 minutes before any endurance session. Dates are nature's performance fuel; the natural sugars digest fast without the artificial taste of most energy gels.",
     "goal_affinity": [
-      "general_fitness",
-      "endurance"
+      "endurance",
+      "marathon",
+      "triathlon"
     ],
     "image_url": ""
   }
