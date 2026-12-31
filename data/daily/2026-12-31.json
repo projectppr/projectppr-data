@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-31",
+  "dateLabel": "Thursday, December 31, 2026",
+  "generatedAt": "2026-12-31T11:02:02.793Z",
+  "articles": [
+    {
+      "category": "SLEEP",
+      "topic": "Bedtime consistency beats total hours for heart health",
+      "headline": "Skip the Extra Hour. Lock In Your Bedtime.",
+      "body": "A new study tracking over 10,000 adults found that consistency matters more than duration for heart health. People with irregular bedtimes—shifting by as little as 29 minutes night-to-night—had a 24% higher risk of serious cardiac events. Night-to-night changes in timing were linked to 20-23% increased risk of heart problems, while sleep duration itself showed no significant association. The research challenges the common belief that eight hours is the golden standard. If you can't control the total hours, focus on what you can: going to bed at the same time.",
+      "takeaway": "Consistency in sleep timing matters three times more for heart health than hitting a specific hour count. Lock in your bedtime and wake time.",
+      "source": "Circulation: Population Health and Outcomes",
+      "sourceUrl": "https://thebayareabrief.com/articles/sleep-consistency-regular-bedtime-heart-health-study-1-million-nights-all-of-us-circulation-heart-attack-stroke-risk-explained-dec-16-2026",
+      "pexelsQuery": "person sleeping in bed alarm clock bedside",
+      "photo": {
+        "url": "https://images.pexels.com/photos/8346006/pexels-photo-8346006.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8346006/pexels-photo-8346006.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Anastasiya Vragova",
+        "photographerUrl": "https://www.pexels.com/@anastasiya-vragova-22991246",
+        "photoPageUrl": "https://www.pexels.com/photo/an-alarm-clock-on-bedside-near-a-sleeping-woman-8346006/",
+        "avgColor": "#CFCFCF"
+      }
+    },
+    {
+      "category": "GUT HEALTH",
+      "topic": "Coffee reshapes gut bacteria and boosts cognition",
+      "headline": "Your Daily Coffee Is Rewiring Your Brain. Here's How.",
+      "body": "A 2026 Nature Communications study of 62 adults found that habitual coffee consumption fundamentally changes your gut microbiome composition. When coffee drinkers stopped for two weeks, their stress and mood markers shifted. When they reintroduced either caffeinated or decaffeinated coffee, both produced measurable changes in gut bacteria and metabolites linked to attention and memory. The effect wasn't pure caffeine—decaf coffee produced cognitive benefits too, suggesting polyphenols and other compounds work alongside caffeine. The connection runs through the gut-brain axis, where microbial metabolites directly influence mood and cognition.",
+      "takeaway": "Both caffeinated and decaf coffee reshape your gut bacteria in ways tied to lower stress, better focus, and improved memory. The benefits run deeper than just caffeine.",
+      "source": "Nature Communications",
+      "sourceUrl": "https://www.koffeekult.com/blogs/blog/coffee-gut-health-and-mood-what-the-2026-research-actually-says",
+      "pexelsQuery": "cup of coffee morning routine focus",
+      "photo": {
+        "url": "https://images.pexels.com/photos/5238167/pexels-photo-5238167.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/5238167/pexels-photo-5238167.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "kaboompics",
+        "photographerUrl": "https://www.pexels.com/@karola-g",
+        "photoPageUrl": "https://www.pexels.com/photo/hands-with-spoon-in-coffee-5238167/",
+        "avgColor": "#C4B6AB"
+      }
+    },
+    {
+      "category": "GENETICS",
+      "topic": "Six HLA gene variants lower odds of becoming a healthy centenarian",
+      "headline": "Your DNA Already Knows If You'll Reach 100. Here's What It's Saying.",
+      "body": "Researchers examined HLA genes from 353 cognitively healthy centenarians and 3,279 middle-aged controls. Six specific HLA alleles showed consistently reduced odds of becoming a healthy centenarian, with the strongest effect on Alzheimer's disease risk. The finding reveals that immunity isn't one-size-fits-all—your immune system's genetic wiring either protects or leaves you vulnerable to the diseases that most often stop people before 100. The connection runs both ways: genes associated with autoimmune protection in midlife can carry disease risk later. This suggests personalized strategies for age-related diseases might start with understanding your genetic immunity profile.",
+      "takeaway": "Six HLA variants consistently reduce the chance of reaching 100 in good cognitive health. Knowing your immune genetic profile could inform personalized prevention strategies.",
+      "source": "Nature Aging",
+      "sourceUrl": "https://www.fightaging.org/archives/2026/12/some-hla-variants-correlate-with-a-shorter-life-expectancy",
+      "pexelsQuery": "DNA double helix medical genetics science",
+      "photo": {
+        "url": "https://images.pexels.com/photos/18069421/pexels-photo-18069421.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/18069421/pexels-photo-18069421.png?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Google DeepMind",
+        "photographerUrl": "https://www.pexels.com/@googledeepmind",
+        "photoPageUrl": "https://www.pexels.com/photo/an-artist-s-illustration-of-artificial-intelligence-ai-this-image-depicts-how-ai-could-assist-in-genomic-studies-and-its-applications-it-was-created-by-artist-nidia-dias-as-part-of-the-18069421/",
+        "avgColor": "#CED6D3"
+      }
+    },
+    {
+      "category": "LONGEVITY",
+      "topic": "Chemical DNA marks and biological aging clocks",
+      "headline": "How Your DNA Is Literally Getting Old (And What You Can Do About It)",
+      "body": "A new synthesis of 30 years of research reveals how chemical marks on your DNA—reversible changes called epigenetic modifications—actually control how fast your cells age. These marks don't change your genes; they change whether genes turn on or off. Researchers have now developed multiple epigenetic clocks that predict biological age better than chronological years. The breakthrough: these marks are influenced by lifestyle. Diet quality, sleep, exercise, and stress management can literally rewrite how fast your DNA ages. Unlike your genetic code, your epigenetic marks respond to what you do today.",
+      "takeaway": "Your biological aging is written in reversible chemical marks on DNA, not in your genes. Lifestyle choices measurably reshape these marks and slow your biological clock.",
+      "source": "Genes and Environment",
+      "sourceUrl": "https://www.bioscience.com.pk/en/subject/genetics/scientists-reviewed-30-years-of-aging-research-but-chemical-dna-marks-still-defy-one-rule",
+      "pexelsQuery": "scientist laboratory DNA research microscope",
+      "photo": {
+        "url": "https://images.pexels.com/photos/8326741/pexels-photo-8326741.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "squareUrl": "https://images.pexels.com/photos/8326741/pexels-photo-8326741.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "photographer": "Kindel Media",
+        "photographerUrl": "https://www.pexels.com/@kindelmedia",
+        "photoPageUrl": "https://www.pexels.com/photo/close-up-view-of-a-man-looking-into-the-microscope-8326741/",
+        "avgColor": "#85869B"
+      }
+    }
+  ],
+  "quote": {
+    "text": "The difference between a successful person and others is not a lack of strength, not a lack of knowledge, but rather a lack in will.",
+    "author": "Vince Lombardi",
+    "context": "Legendary football coach known for building a dynasty through discipline and mental toughness"
+  },
+  "workout": {
+    "id": "f915ebef-ed2d-4079-b3bf-12f9e886e5d8",
+    "todayType": "PULL",
+    "type": "STRENGTH",
+    "sport": "strength",
+    "workoutType": "pull",
+    "title": "Band-Assisted Pull-Up Foundation: Scapular Strength & Lat Activation",
+    "difficulty": "Beginner",
+    "duration": "35 min",
+    "equipment": [
+      "pull-up_bar",
+      "resistance_bands",
+      "dumbbells"
+    ],
+    "trainingZone": "z3",
+    "tags": [
+      "beginner_friendly",
+      "gym_required",
+      "muscle_gain",
+      "pull_dominant",
+      "under_60_min",
+      "upper_body"
+    ],
+    "tip": "Before pulling, practice 5 dead hangs (5–10 seconds each) to activate your lats and shoulders. Think 'elbows to hips' rather than 'hands to chest' — this cue locks in proper lat recruitment and prevents arm dominance.",
+    "warmup": "5 min: 10 arm circles forward & backward, 10 band pull-aparts (light resistance), 5 scapular pulls on bar (no leg drive), 10 shoulder rolls, 3 assisted dead hangs (3–5 sec each)",
+    "exercises": [
+      {
+        "name": "Band-Assisted Pull-Ups",
+        "sets": "4",
+        "reps": "6–8",
+        "notes": "Loop medium or heavy band under feet; grip shoulder-width, pull elbows down and back, pause 1 sec at top. Band reduces load while you build strength. If too difficult, use thicker band; if too easy, use thinner band next week."
+      },
+      {
+        "name": "Dumbbell Single-Arm Row (Tempo)",
+        "sets": "3",
+        "reps": "10 each side",
+        "notes": "2-second eccentric (lower), row to hip, squeeze scapula at top. This unilateral work corrects imbalances and reinforces single-side lat activation. Keep torso stable—don't twist."
+      },
+      {
+        "name": "Face Pulls with Resistance Band",
+        "sets": "3",
+        "reps": "15",
+        "notes": "Anchor band at eye level, pull elbows high and wide, externally rotate shoulders at end range. This strengthens rear delts and upper back, critical for posture correction and shoulder health."
+      },
+      {
+        "name": "Scapular Pulls (Dead Hang Activation)",
+        "sets": "2",
+        "reps": "12",
+        "notes": "Hang on bar, depress scapula (pull shoulders down), then elevate (shrug). No leg drive, no full pull-up—just scapular movement. Builds foundational lat and rhomboid control."
+      }
+    ],
+    "exerciseText": "",
+    "cooldown": "5 min: dead hang 15 sec, chest doorway stretch 20 sec each side, lat stretch (arm overhead, gentle side bend) 20 sec each side, shoulder external rotation (band or towel) 15 sec each side",
+    "description": "A beginner-friendly pull progression using band assistance to build scapular stability, lat engagement, and pulling mechanics. This session teaches proper shoulder positioning and progressively reduces dependency on band support through targeted lat rows and activation drills. Perfect for busy professionals establishing a solid pulling foundation before advancing to harder progressions."
+  },
+  "meal": {
+    "id": "f505b8c4-3c56-4de9-86c6-edb6f0cc96c2",
+    "title": "Pork Tenderloin & Sweet Potato Toast",
+    "description": "A carb-forward lunch combining lean pork with roasted sweet potato for glycogen replenishment after endurance training. The natural sweetness and quick-digesting carbs make this ideal for recovery-focused eating.",
+    "meal_type": "lunch",
+    "macro_profile": "high_carb",
+    "difficulty": "medium",
+    "cuisine": "american",
+    "calories": 408,
+    "protein_g": 29,
+    "carbs_g": 31,
+    "fat_g": 19,
+    "fiber_g": 4,
+    "prep_minutes": 8,
+    "cook_minutes": 18,
+    "ingredients": [
+      "120g pork tenderloin, sliced thin",
+      "1 large sweet potato",
+      "1 tbsp olive oil",
+      "½ tsp smoked paprika",
+      "¼ tsp garlic powder",
+      "Salt and pepper",
+      "Fresh cilantro"
+    ],
+    "instructions": "1. Slice sweet potato lengthwise into ¼-inch thick planks.\n2. Brush both sides lightly with half the olive oil and roast at 425°F for 12–14 minutes until tender and slightly crispy at edges.\n3. Meanwhile, season pork slices with paprika, garlic powder, salt, and pepper.\n4. Heat remaining olive oil in a skillet over medium-high heat.\n5. Cook pork for 3–4 minutes per side until cooked through.\n6. Arrange sweet potato planks on a plate, top with pork, and garnish with cilantro.\n7. Serve warm.",
+    "tip": "Meal prep by cooking both components on Sunday and eating cold or reheated. Pork is leaner than beef and digests quickly, making this perfect for endurance athletes who need to refill glycogen without excess fat.",
+    "goal_affinity": [
+      "endurance",
+      "recovery"
+    ],
+    "image_url": ""
+  }
+}
